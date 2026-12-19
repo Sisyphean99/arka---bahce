@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Berke&#39;yle Dişin Arka Bahçesi</title>
+<meta name="apple-mobile-web-app-title" content="Arka Bahçe">
+<meta name="application-name" content="Arka Bahçe">
+<meta name="claude:search" content="Diş hekimleri için telefonda açılan bir tedavi ve komplikasyon kılavuzu. Cerrahi, endodonti, protez, tıbbi acil durumlar ve sistemik hastalıklı hasta konularında adım adım akışlar, ilaç dozları, lokal anestezik maksimum doz hesaplayıcı ve favoriler sunar. Beyaz zemin üzerinde koyu petrol mavisi başlık ve kırmızı acil butonlarıyla bir mobil uygulama görünümündedir.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f8f9,#0a1416);--ink:light-dark(#0d1b1e,#e6f1f2);--mute:light-dark(#5a6b70,#93a9ad);--teal:light-dark(#0e7c86,#1a8f99);--mint:light-dark(#e2f3f2,#12302f);--line:light-dark(#dbe6e8,#21363a);--red:light-dark(#d4202f,#ff5a66);--redbg:light-dark(#fde8ea,#3a1216);--card:light-dark(#ffffff,#112024)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+a{color:var(--teal)}
+:root[data-theme=dark] a{color:#5fd3dc}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) a{color:#5fd3dc}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px))}
+</style>
+</head>
+<body>
+
+<style>
+#app{min-height:100%;display:flex;flex-direction:column;padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+header{background:linear-gradient(135deg,light-dark(#0f8a8f,#0e6a72),light-dark(#1f5fa8,#173f72));color:#fff;padding-top:max(10px,env(safe-area-inset-top,0px));border-radius:0 0 20px 20px;box-shadow:0 6px 20px rgba(14,90,120,.2)}
+header .wrap{padding-bottom:12px}
+.top{display:flex;align-items:center;gap:10px}
+.top svg{flex:none;width:30px;height:30px}
+.avatar{flex:none;margin-left:auto;width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,.85)}
+header h1{font-size:clamp(17px,4.6vw,24px);font-weight:800;letter-spacing:-.02em;line-height:1.15}
+header p{margin:2px 0 10px;opacity:.75;font-size:12.5px}
+.search{position:relative;display:block}
+.search input{width:100%;height:42px;border:0;border-radius:12px;padding:0 14px 0 40px;font-size:16px;background:rgba(255,255,255,.96);color:#0d1b1e}
+.search svg{position:absolute;left:12px;top:11px;width:20px;height:20px}
+.back{background:rgba(255,255,255,.14);border:0;color:#fff;padding:0 12px 0 6px;min-height:36px;border-radius:99px;display:inline-flex;align-items:center;gap:4px;font-weight:600;font-size:15px}
+</style>
+<div id="app">
+<header>
+ <div class="wrap">
+  <div id="hdr">
+   <div class="top">
+    <svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 6c-6 0-9 5-9 11 0 7 3 10 4 17 1 6 3 9 6 9 4 0 3-12 9-12s5 12 9 12c3 0 5-3 6-9 1-7 4-10 4-17 0-6-3-11-9-11-4 0-6 2-10 2S18 6 14 6z" fill="#fff"/><path d="M19 12c-3 0-5 2-5 5" stroke="#7fe0e6" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+    <div><h1>Berke'yle Dişin Arka Bahçesi</h1></div>
+   </div>
+   <p>Komplikasyon ve tedavi akışları, protez, ilaç dozları</p>
+   <label class="search"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" stroke="#0e7c86" stroke-width="2.5" fill="none"/><path d="M15 15l6 6" stroke="#0e7c86" stroke-width="2.5" stroke-linecap="round"/></svg>
+    <input id="q" type="search" placeholder="Ara: alveolit, DOAC, anafilaksi…" autocomplete="off" aria-label="Kılavuzda ara"></label>
+  </div>
+ </div>
+</header>
+
+<style>
+main{flex:1;padding-top:14px}
+.cats{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.cat{flex:none;border:1px solid var(--line);border-radius:99px;padding:0 12px;min-height:36px;background:var(--card);display:inline-flex;align-items:center;white-space:nowrap;transition:background .15s,color .15s}
+.cat b{font-size:14px;font-weight:600}
+.cat span{display:none}
+.cat.on{background:var(--teal);color:#fff;border-color:var(--teal);box-shadow:0 3px 10px rgba(14,124,134,.25)}
+h2{font-size:18px;font-weight:800;letter-spacing:-.01em;margin:4px 0 8px}
+.list{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.row{display:flex;align-items:center;gap:10px;padding:10px 14px;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;min-height:52px;width:100%}
+.row:last-child{border-bottom:0}
+.row:active{background:var(--mint)}
+.row::after{content:"";flex:none;width:7px;height:7px;border-right:2px solid var(--mute);border-top:2px solid var(--mute);transform:rotate(45deg);opacity:.5;margin:0 2px}
+.row .t{flex:1}
+.row b{display:block;font-weight:600;font-size:15.5px;line-height:1.3}
+.row small{color:var(--mute);font-size:12.5px;display:block}
+.tag{font-size:11.5px;padding:2px 8px;border-radius:99px;background:var(--mint);white-space:nowrap;font-weight:600}
+.tag.acil{background:var(--redbg);color:var(--red);font-weight:700}
+.empty{color:var(--mute);padding:16px 0}
+.note{font-size:12px;color:var(--mute);border-left:2px solid var(--line);padding:2px 0 2px 10px;margin:18px 0;line-height:1.45}
+</style>
+<style>
+.btn.pri{background:var(--teal);color:#fff;border-color:var(--teal)}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px;margin-bottom:10px}
+.vcard{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:0;overflow:hidden;text-align:left;display:block;width:100%}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line);aspect-ratio:2/1}
+.ba div{position:relative;background:var(--mint);display:grid;place-items:center;color:var(--mute);font-size:13px}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba i{position:absolute;left:6px;bottom:6px;font-style:normal;font-size:12px;font-weight:600;background:rgba(0,0,0,.6);color:#fff;padding:1px 7px;border-radius:99px}
+.vt{padding:8px 12px 10px}.vt b{display:block;font-size:15.5px}.vt small{color:var(--mute);font-size:12.5px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:12px}
+.chips button{flex:none;border:1px solid var(--line);background:var(--bg);border-radius:99px;min-height:36px;padding:0 12px;font-size:14px}
+.chips button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.cmp{position:relative;overflow:hidden;border-radius:16px;background:#000;touch-action:pan-y;user-select:none;-webkit-user-select:none;margin-bottom:10px;max-height:70vh}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.cmp .hd{position:absolute;top:0;bottom:0;width:3px;background:#fff;transform:translateX(-50%);pointer-events:none;box-shadow:0 0 4px rgba(0,0,0,.5)}
+.cmp .hd::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:#fff;color:#0e7c86;display:grid;place-items:center;font-weight:800;box-shadow:0 1px 6px rgba(0,0,0,.4)}
+.cmp .lb{position:absolute;top:10px;font-size:13px;font-weight:700;background:rgba(0,0,0,.6);color:#fff;padding:2px 9px;border-radius:99px;pointer-events:none}
+.side{display:grid;gap:10px;margin-bottom:10px}
+.side figure{margin:0;position:relative}.side img{width:100%;border-radius:14px;display:block}
+.side figcaption{position:absolute;left:10px;top:10px;font-size:13px;font-weight:700;background:rgba(0,0,0,.6);color:#fff;padding:2px 9px;border-radius:99px}
+.vf{display:flex;flex-direction:column;gap:12px}
+.vf label{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--mute)}
+.vf input:not([type=file]),.vf select,.vf textarea{min-height:48px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font:inherit;font-size:16px;background:var(--bg);color:var(--ink)}
+.vf textarea{min-height:96px;resize:vertical}
+.ph{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pick{position:relative;border:2px dashed var(--line);border-radius:14px;aspect-ratio:3/4;display:grid;place-items:center;text-align:center;color:var(--mute);font-size:14px;overflow:hidden;background:var(--card);cursor:pointer}
+.pick b{display:block;color:var(--ink);font-size:16px}
+.pick img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pick input{position:absolute;width:1px;height:1px;opacity:0}
+.pick .x{position:absolute;right:6px;top:6px;z-index:2;border:0;border-radius:99px;background:rgba(0,0,0,.65);color:#fff;min-height:32px;padding:0 10px;font-size:13px}
+.vmsg{font-size:14px;color:var(--teal);font-weight:600;min-height:20px}
+.btn.del{color:var(--red);border-color:var(--red)}
+[hidden]{display:none!important}
+.gcam{position:relative;width:min(100%,52vh);aspect-ratio:3/4;margin:0 auto 10px;border-radius:16px;overflow:hidden;background:#000}
+.gcam video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gcam video.mir{transform:scaleX(-1)}
+.gcam svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.gwait{position:absolute;left:16px;right:16px;top:42%;margin:0;text-align:center;color:#fff;font-size:15px;text-shadow:0 1px 3px #000}
+.shot{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);width:70px;height:70px;border-radius:50%;border:5px solid #fff;background:rgba(255,255,255,.35)}
+.shot:active{background:#fff}
+.gflip{position:absolute;right:10px;top:10px;border:0;border-radius:99px;background:rgba(0,0,0,.6);color:#fff;min-height:36px;padding:0 12px;font-size:13px}
+.gcv{display:block;margin:0 auto 10px;border-radius:14px;background:#000;touch-action:none;max-width:100%}
+.gfl{display:inline-flex;align-items:center;position:relative;overflow:hidden}
+.gfl input{position:absolute;width:1px;height:1px;opacity:0}
+.gban{display:flex;align-items:center;gap:12px;width:100%;border:0;border-radius:16px;background:var(--teal);color:#fff;padding:14px 16px;text-align:left;margin-bottom:14px;min-height:64px}
+.gban svg{flex:none}.gban b{display:block;font-size:17px}.gban small{opacity:.85;font-size:14px}
+</style>
+<main class="wrap" id="view"></main>
+
+<style>
+nav{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--bg) 82%,transparent);-webkit-backdrop-filter:blur(16px) saturate(1.6);backdrop-filter:blur(16px) saturate(1.6);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding-bottom:env(safe-area-inset-bottom,0px);z-index:5}
+nav button{background:none;border:0;min-height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font-size:10.5px;color:var(--mute)}
+nav button.on{color:var(--teal);font-weight:800}
+:root[data-theme=dark] nav button.on{color:#5fd3dc}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) nav button.on{color:#5fd3dc}}
+nav button.sos{color:var(--red)}
+nav svg{width:20px;height:20px;box-sizing:content-box;padding:3px 12px;border-radius:99px;transition:background .15s}
+nav button.on svg{background:var(--mint)}
+</style>
+<nav aria-label="Bölümler">
+ <button id="n-home" data-tab="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16M4 12h16M4 19h10"/></svg>Kılavuz</button>
+ <button id="n-acil" data-tab="acil" class="sos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 4v16M4 12h16"/></svg>Acil</button>
+ <button id="n-ilac" data-tab="ilac"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="9" width="18" height="7" rx="3.5" transform="rotate(-35 12 12.5)"/><path d="M10 7l5 7"/></svg>İlaçlar</button>
+ <button id="n-rec" data-tab="rec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h6M9 15h6M9 19h3"/></svg>Reçete</button>
+ <button id="n-vaka" data-tab="vaka"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Vakalar</button>
+ <button id="n-fav" data-tab="fav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Favoriler</button>
+</nav>
+</div>
+
+<style>
+.det h2{font-size:clamp(21px,5.4vw,27px);margin:8px 0 6px;letter-spacing:-.02em}
+.det .sum{font-size:15.5px;margin:0 0 12px}
+.bar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:99px;min-height:38px;padding:0 14px;font-weight:600;font-size:14px}
+.btn.fav-on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.call{background:var(--red);color:#fff;border:0;border-radius:12px;padding:11px 16px;font-weight:800;font-size:16px;display:block;text-decoration:none;margin-bottom:12px;text-align:center;box-shadow:0 4px 12px rgba(212,32,47,.25)}
+.call,.call:visited{color:#fff!important}
+ol.steps{list-style:none;padding:0;margin:0 0 18px;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 12px 38px;min-height:32px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:26px;height:26px;font-size:13px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;display:grid;place-items:center}
+ol.steps li:not(:last-child)::after{content:"";position:absolute;left:12px;top:28px;bottom:4px;width:2px;background:var(--line)}
+.box{border-radius:14px;padding:12px 14px;margin:0 0 12px}
+.box h3{font-size:15px;margin-bottom:4px}
+.box ul{margin:0;padding-left:20px}
+.box.red{background:var(--redbg)}.box.red h3{color:var(--red)}
+.box.mint{background:var(--mint)}
+.dose{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.dose b{font-weight:600}.dose span{font-weight:800;text-align:right}
+.dose small{grid-column:1/-1;color:var(--mute);font-size:12.5px}
+.src{font-size:12.5px;color:var(--mute)}
+.src a{word-break:break-word}
+.rx{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 14px;background:var(--card)}
+.rxh{font-family:Georgia,serif;font-style:italic;font-size:24px;font-weight:700;color:var(--teal);margin-bottom:6px}
+:root[data-theme=dark] .rxh{color:#5fd3dc}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .rxh{color:#5fd3dc}}
+.rx ol{margin:0 0 12px;padding-left:22px}
+.rx li{margin-bottom:10px}
+.rx li b{display:block;font-weight:800}
+.rx li span{display:block;color:var(--mute);font-size:14px}
+.rx li em{display:block;font-style:normal;font-weight:600}
+</style>
+
+<style>
+.calc{background:var(--mint);border-radius:16px;padding:14px;margin-bottom:16px}
+.calc h2{margin-top:0}
+.f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.f label{display:flex;flex-direction:column;font-size:14px;color:var(--mute);gap:4px}
+.f .w{grid-column:1/-1}
+.f input,.f select{height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font-size:16px;background:var(--bg);color:var(--ink)}
+.res{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.res div{background:var(--bg);border-radius:14px;padding:12px}
+.res b{display:block;font-size:28px;font-weight:800;line-height:1.05;color:var(--teal)}
+:root[data-theme=dark] .res b{color:#5fd3dc}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .res b{color:#5fd3dc}}
+.res small{color:var(--mute);font-size:12.5px}
+.sec{margin:0 0 18px}
+.sos-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:16px}
+.sos-grid button{border:0;border-radius:14px;background:var(--redbg);color:var(--ink);padding:11px 12px;text-align:left;min-height:66px}
+.sos-grid b{display:block;font-size:15px;color:var(--red);line-height:1.25}
+.sos-grid small{color:var(--mute);font-size:12px;line-height:1.35;display:block;margin-top:2px}
+</style>
+
+<script>
+{
+const S=(t,u)=>({t,u});
+const SRC={
+ sdAnti:S("SDCEP – Antikoagülan/antiplatelet kullanan hastalar, hızlı başvuru (2022)","https://www.sdcep.org.uk/media/imrflqss/sdcep-anticoagulants-quick-reference-guide-2nd-edition.pdf"),
+ sdDoac:S("SDCEP – DOAC önerileri","https://companion.sdcep.org.uk/management-of-dental-patients-taking-anticoagulants-or-antiplatelet-drugs/treatment-recommendations/direct-oral-anticoagulants-doacs/recommendations/"),
+ sdAna:S("SDCEP Dental Prescribing – Anafilaksi","https://www.sdcepdentalprescribing.nhs.scot/guidance/medical-emergencies/anaphylaxis/"),
+ sdHipo:S("SDCEP Dental Prescribing – Hipoglisemi","https://www.sdcepdentalprescribing.nhs.scot/guidance/medical-emergencies/hypoglycaemia/"),
+ sdKalp:S("SDCEP Dental Prescribing – Angina ve MI","https://www.sdcepdentalprescribing.nhs.scot/guidance/medical-emergencies/cardiac-emergencies/angina-myocardial-infarction/"),
+ sdAstim:S("SDCEP Dental Prescribing – Astım","https://www.sdcepdentalprescribing.nhs.scot/guidance/medical-emergencies/asthma/"),
+ sdEpi:S("SDCEP Dental Prescribing – Epilepsi","https://www.sdcepdentalprescribing.nhs.scot/guidance/medical-emergencies/epilepsy/"),
+ sdBay:S("SDCEP Dental Prescribing – Bayılma","https://www.sdcepdentalprescribing.nhs.scot/guidance/medical-emergencies/faint/"),
+ sdAmox:S("SDCEP Dental Prescribing – Dental apse, amoksisilin","https://www.sdcepdentalprescribing.nhs.scot/guidance/bacterial-infections/dental-abscess/first-line-antibiotics/amoxicillin/"),
+ sd2021:S("SDCEP Drug Prescribing for Dentistry – Haziran 2021 güncellemesi","https://www.sdcep.org.uk/media/ckgfnx3w/sdcep-drug-prescribing-ed-3-update-june-2021.pdf"),
+ cgd:S("CGDent – Antimicrobial Prescribing in Dentistry, chairside özet","https://cgdent.uk/wp-content/uploads/securepdfs/2022/11/Antimicrobial-Prescribing-in-Dentistry-chairside-synopsis-version-1.0.pdf"),
+ aha:S("AHA 2021 – Viridans streptokok endokarditinin önlenmesi","https://pubmed.ncbi.nlm.nih.gov/33853363/"),
+ ahaCard:S("AHA – Endokardit cüzdan kartı (rejimler)","https://www.heart.org/en/-/media/Files/Health-Topics/Infective-Endocarditis/Infective-Endocarditis-Wallet-Card.pdf"),
+ adaPro:S("ADA – Dental işlemler öncesi antibiyotik profilaksisi","https://www.ada.org/resources/research/science-and-research-institute/oral-health-topics/antibiotic-prophylaxis"),
+ mronj:S("SDCEP – MRONJ riski olan hastaların yönetimi (kısa rehber)","https://www.sdcep.org.uk/media/xzffda1g/sdcep-mronj-guidance-in-brief-extant-2024.pdf"),
+ la:S("Int Dent J 2021 – Lokal anestezik maksimum dozları (Kanada)","https://pmc.ncbi.nlm.nih.gov/articles/PMC9275172/"),
+ iapd:S("IAPD 2022 – Pediatrik diş hekimliğinde lokal anestezi","https://iapdworld.org/wp-content/uploads/2022/08/2022_15_local-anaesthesia-in-pediatric-dentistry.pdf"),
+ ao:S("StatPearls – Alveolar osteitis","https://www.statpearls.com/point-of-care/131900"),
+ aoRev:S("Taberner-Vallverdú ve ark. – Alveolit tedavisi, sistematik derleme","https://pmc.ncbi.nlm.nih.gov/articles/PMC4598935"),
+ naocl:S("BDJ 2014 – NaOCl taşma yaralanmalarının yönetimi","https://pubmed.ncbi.nlm.nih.gov/25525012/"),
+ naocl2:S("Pai 2025 – NaOCl kazaları, derleme","https://dmp.umw.edu.pl/en/article/2025/62/1/173/"),
+ resus:S("Resuscitation Council UK – Anafilaksi acil tedavisi","https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment"),
+ sdMet:S("SDCEP Dental Prescribing – Dental apse, metronidazol","https://www.sdcepdentalprescribing.nhs.scot/guidance/bacterial-infections/dental-abscess/first-line-antibiotics/metronidazole/"),
+ sdIbu:S("SDCEP Dental Prescribing – İbuprofen","https://sdcepdentalprescribing.nhs.scot/guidance/odontogenic-pain/analgesics/ibuprofen/"),
+ sdPara:S("SDCEP Dental Prescribing – Parasetamol","https://sdcepdentalprescribing.nhs.scot/guidance/odontogenic-pain/analgesics/paracetamol/"),
+ sdCaut:S("SDCEP – Analjezik ve antibiyotik uyarıları eki (2021)","https://www.sdcep.org.uk/media/zewdoe0d/sdcep-prescribing-cautions-and-contraindications-supplement-may-2021.pdf"),
+ sdChx:S("SDCEP Dental Prescribing – Klorheksidin gargara","https://sdcepdentalprescribing.nhs.scot/guidance/viral-infections/herpes-simplex/chlorhexidine/"),
+ chxSpc:S("Corsodyl %0,2 gargara – Kısa ürün bilgisi (İngiltere)","https://www.medicines.org.uk/emc/product/529/smpc"),
+ sdMic:S("SDCEP Dental Prescribing – Mikonazol","https://sdcepdentalprescribing.nhs.scot/guidance/fungal-infections/candidosis/miconazole/"),
+ sdCand:S("SDCEP Dental Prescribing – Kandidiyaz","https://sdcepdentalprescribing.nhs.scot/guidance/fungal-infections/candidosis/"),
+ micSpc:S("Mikonazol oral jel – Kısa ürün bilgisi (İngiltere)","https://www.medicines.org.uk/emc/product/14746/smpc"),
+ kubMet:S("TİTCK – Flagyl 500 mg film tablet KÜB","https://titck.gov.tr/storage/kubKtAttachments/ccde4f7431642.pdf"),
+ kubAmox:S("TİTCK – Largopen 500 mg kapsül KÜB","https://titck.gov.tr/storage/kubKtAttachments/FaNKXVmPEmhj9.pdf"),
+ cemCheck:S("Augusta University – Simantasyon kontrol listesi","https://www.augusta.edu/dcg/academics/departments/general/portfolio/cementation-checklist.php"),
+ cerTbl:S("Soares ve ark. – Seramik türüne göre yüzey hazırlığı (tablo)","https://pmc.ncbi.nlm.nih.gov/articles/PMC3652364/table/t1-ccide-4-009"),
+ zrSR:S("Materials 2021 – Zirkonyaya adezyon, sistematik derleme","https://doaj.org/article/8f8ae3b85bdc4f168b181d7af0a8f1b9"),
+ cerDT:S("Dentistry Today – Seramik restorasyonların simantasyonu","https://www.dentistrytoday.com/ceramic-restorations-guidlines-cementing-bonding/"),
+ sbuTG:S("3M – Scotchbond Universal teknik rehberi","https://multimedia.3m.com/mws/media/1454171O/3m-scotchbond-universal-adhesive-technique-guide.pdf"),
+ sbuP:S("3M – Scotchbond Universal Plus kullanım talimatı","https://multimedia.3m.com/mws/media/2122587O/3m-scotchbond-universal-plus-adhesive-instructions-for-use.pdf"),
+ sb2:S("3M – Adper Single Bond 2 kullanım talimatı","https://www.adamdental.com.au/Documents/3M%20IFU/Adper%20Single%20Bond%202%20IFU.pdf"),
+ se2:S("Kuraray – Clearfil SE Bond 2 kullanım talimatı","https://cdn.shopify.com/s/files/1/0136/0828/8320/files/clearfil_se_bond_2_bottles_ifu.pdf"),
+ ubq:S("Kuraray – Clearfil Universal Bond Quick akış şeması","https://cdn.shopify.com/s/files/1/0136/0828/8320/files/Kuraray_CLEARFIL-Universal-Bond-Quick_Flowchart-sm.pdf"),
+ gp:S("GC – G-Premio Bond kullanım talimatı","https://gc.dental/europe/sites/europe.gc.dental/files/products/downloads/repairkit/ifu/8360_IFU_G-Premio_BOND_E.pdf"),
+ obfl:S("Kerr – OptiBond FL kullanım talimatı","https://cdn.shopify.com/s/files/1/1625/1631/files/OptiBond-FL_IFU_41204_20180130_Rev03_16_Multi-Language.pdf"),
+ obsp:S("Kerr – OptiBond Solo Plus kullanım talimatı","https://www.adamdental.com.au/Documents/Brand%20Management/Kerr/Optibond/OptiBond%20Solo%20Plus/OptiBond%20Solo%20Plus%20IFU.pdf"),
+ obu:S("Kerr – OptiBond Universal kullanım talimatı","https://www.adamdental.com.au/Documents/Brand%20Management/Kerr/Optibond/OptiBond%20Universal/OptiBond%20Universal%20IFU.pdf"),
+ pbu:S("Dentsply Sirona – Prime&Bond universal kullanım talimatı","https://r2dkmedia.dentalkart.com/media/catalog/product/attachment/thumbnail/3dd7d9b7-7e80-48b5-aae8-457bc7ea5983.pdf"),
+ pba:S("Dentsply Sirona – Prime&Bond active kullanım talimatı","https://med-dent24.com/Anleitungen/PrimeBond_active_20220203_INT.pdf"),
+ adu:S("Ivoclar – Adhese Universal kullanım talimatı","https://www.med-dent24.com/Anleitungen/Adhese_Universal_20210903_INT.pdf"),
+ bondStudy:S("Bond uygulama protokolleri tablosu (Tetric N-Bond Universal dahil)","https://pmc.ncbi.nlm.nih.gov/articles/PMC7528309/table/tbl5"),
+ fbu:S("VOCO – Futurabond U kullanım talimatı","https://www.adamdental.com.au/Documents/Brand%20Management/Voco/Web%20Docs/futurabond-u_ifu_e1.pdf"),
+ abu:S("Bisco – All-Bond Universal kullanım talimatı","https://bisco.com/assets/1/22/All-Bond_Universal_Rev_10-21.pdf"),
+ abuStudy:S("Bond uygulama protokolleri tablosu (All-Bond Universal dahil)","https://pmc.ncbi.nlm.nih.gov/articles/PMC8158842/table/tbl4"),
+ strBLT:S("Straumann – BLT temel cerrahi bilgiler","https://media.skill.straumann.com/straumann/TrainingTemplates/27177/AssociatedFiles/Straumann%20basic%20information%20BLT.pdf"),
+ strMat:S("Straumann – BLT yerleştirme kartı","https://straumann.com/content/dam/media-center/straumann/en-us/documents/letter/NAMLIT.1629-Straumann-BLT-Implant-Placement-Place-Mat.pdf"),
+ nobA:S("Nobel Biocare – NobelActive TiUltra cerrahi kılavuzu","https://www.nobelbiocare.com/en-be/system/files/gmt_import/Surgical%20Procedures%20manual_NobelActive%20TiUltra%20-%20US_GMT72260.pdf"),
+ ossCat:S("Osstem – Avrupa ürün kataloğu 2025–26 (Taper KIT)","https://osstem.eu/wp-content/uploads/2025/08/2025-08-01_Product-Catalog_Europe-2025-26_v1.1_Web.pdf"),
+ ossOG:S("Osstem – OneGuide KIT cerrahi kılavuzu","https://osstem.eu/wp-content/uploads/2026/04/Surgical-Manual-EU_Kits_OneGuide-Kit_en_web.pdf"),
+ oss485:S("Osstem – 485 KIT cerrahi kılavuzu","https://osstem.eu/wp-content/uploads/2026/04/Surgical-Manual-EU_Kits_485-Kit_en.pdf"),
+ ossOld:S("Osstem – TSIII taper frez hızlı kılavuzu (eski)","https://www.maxfac.no/file/kataloger/hurtigguider/osstemdrillguides.pdf"),
+ megAR:S("MegaGen – AnyRidge kataloğu","https://imegagen.pt/downloads/AnyRidge_engweb_v3.pdf"),
+ megHelp:S("MegaGen – Frez protokolü (yardım sayfası)","https://megagendigital.zendesk.com/hc/en-us/articles/47120883439636-Where-do-I-find-the-drilling-protocol"),
+ ibu:S("Kulzer – iBond Universal adım adım rehber","https://www.kulzer.com/media/product-downloads/international-en-int2/ibond/ibond-universal/ibond-step-by-step-guide-web-1.pdf")
+};
+
+const CATS=[
+ {id:"cer",n:"Cerrahi / çekim",d:"Kanama, alveolit, sinüs, sinir"},
+ {id:"endo",n:"Endodonti",d:"NaOCl, alet kırılması, perforasyon"},
+ {id:"acil",n:"Acil durumlar",d:"Anafilaksi, senkop, LA toksisitesi"},
+ {id:"sis",n:"Sistemik hasta",d:"Antikoagülan, endokardit, MRONJ"},
+ {id:"pro",n:"Protez",d:"Aşamalar, preparasyon, siman seçimi, simantasyon"},
+ {id:"bond",n:"Bondlar",d:"Marka marka uygulama adımları"},
+ {id:"imp",n:"İmplant",d:"Marka marka frez sıraları"}
+];
+
+const T=[
+/* ---------- CERRAHİ ---------- */
+{id:"kanama",c:"cer",n:"Çekim sonrası kanama",k:"hemoraji kanama durmuyor postoperatif",s:"Önce kaynağı bul: yumuşak doku mu, kemik mi? Çoğu kanama basınç ve lokal önlemlerle durur.",
+steps:["Hastayı oturt, sakinleştir; ağzı aspire et, pıhtı artıklarını temizle ve kanama kaynağını gör.","Nemli gazlı bezle sokete 15–20 dakika kesintisiz ısırma basıncı uygula.","Durmazsa vazokonstriktörlü lokal anestezik infiltre et.","Sokete hemostatik ajan yerleştir (oksitlenmiş selüloz, jelatin sünger, kolajen).","Soket kenarlarını yaklaştıran sütür at (ör. çapraz/8 dikiş).","Kemik içi kanamada kemik mumu veya ezme ile kontrol dene.","Kanama sürerse: vital bulguları kontrol et, ilaç öyküsünü yeniden sorgula (antikoagülan, antiplatelet, alkol, karaciğer hastalığı) ve hastaneye yönlendir."],
+red:["Kontrol edilemeyen veya nabız/tansiyon değişikliği yapan kanama → 112","Yutulan kanla bulantı, bilinç bulanıklığı","Bilinen kanama bozukluğu veya ağır karaciğer hastalığı"],
+tip:"Antikoagülan kullanan hastada işlemi günün ve haftanın erken saatine planla, alanı sınırla ve hastaya yazılı post-op talimat ver.",
+src:["sdAnti"]},
+
+{id:"alveolit",c:"cer",n:"Alveolit (dry socket)",k:"kuru soket alveolar osteit ağrı",s:"Çekimden birkaç gün sonra başlayan, analjeziğe zor yanıt veren şiddetli zonklayıcı ağrı; boş ya da kısmen boş soket, açıkta kemik.",
+steps:["Tanıyı doğrula: ağrı genellikle 2–3. gün başlar, 3–5. gün arasında zirve yapar; soket boş, kötü koku olabilir.","Gerekirse lokal anestezi uygula.","Soketi ılık serum fizyolojik ile nazikçe irrige et; yiyecek artıklarını uzaklaştır. Agresif küretaj yapma.","Obtüran pansuman yerleştir (ör. Alvogyl veya ZOE içerikli pansuman).","Düzenli analjezik planla (ibuprofen ± parasetamol); bkz. İlaçlar.","Antibiyotik rutin değildir; sistemik enfeksiyon bulgusu yoksa verme.","2–3 gün sonra kontrole çağır; gerekirse pansumanı yenile."],
+red:["Ateş, yayılan şişlik, trismus → enfeksiyonu düşün","2–3 haftadan uzun süren iyileşmeme: MRONJ, malignite, sekestr açısından değerlendir"],
+tip:"Alt üçüncü molar bölgesinde belirgin şekilde daha sık görülür. Sigara ve oral kontraseptif kullanımı bilinen risk faktörleridir.",
+src:["ao","aoRev"]},
+
+{id:"oroantral",c:"cer",n:"Oroantral iletişim",k:"sinüs perforasyonu OAİ fistül burun valsalva",s:"Üst molar/premolar çekiminde soket ile maksiller sinüs arasında açıklık.",
+steps:["Şüphede burun–üfleme testini (Valsalva) dikkatli yap veya soketten hava/kan kabarcığı çıkışını gözle. Sondla zorlama yapma.","Küçük açıklıklarda (yaklaşık 2 mm altı) pıhtı oluşumunu koru, soket kenarlarını sütürle yaklaştır.","Daha büyük açıklıklarda primer kapama planla (ör. bukkal ilerletme flebi) veya cerraha yönlendir.","Sinüs önlemlerini anlat: 1–2 hafta burun sümkürmek yok, ağız açık hapşırmak, pipet ve sigara yok.","Gerektiğinde dekonjestan ve antibiyotik değerlendir.","1 hafta içinde kontrol et; kapanmazsa ağız cerrahisine yönlendir."],
+red:["Kök ucu veya diş sinüse kaçtıysa → bkz. ‘Kök/diş sinüse kaçması’","Kronik fistül veya sinüzit bulguları → sevk"],
+tip:"Ölçüler kaynağa göre değişir; klinik karar ve görüntülemeyle birlikte değerlendir.",
+src:[]},
+
+{id:"kok",c:"cer",n:"Kök/diş sinüse kaçması",k:"kök ucu sinüs yer değiştirme aspirasyon",s:"Kök parçası veya diş maksiller sinüse ya da çevre dokulara itildi.",
+steps:["Kör aramayla parçayı daha derine itme; işlemi durdur.","Hastayı bilgilendir ve kaydı tut.","Parçanın yerini radyografiyle belirle (periapikal, panoramik; gerekirse KIBT).","Kolay ulaşılabiliyorsa ve deneyimin varsa uzaklaştır; değilse oroantral açıklığı kapat ve ağız cerrahisine yönlendir.","Sinüs önlemlerini ve gerekli ilaç tedavisini başlat."],
+red:["Parça hava yoluna kaçtıysa (öksürük, stridor) → bkz. Acil: Aspirasyon"],
+tip:"",src:[]},
+
+{id:"sinir",c:"cer",n:"Sinir hasarı (IAN / lingual)",k:"parestezi uyuşukluk alt dudak dil hissizlik inferior alveolar",s:"Anestezi geçtikten sonra devam eden uyuşma, karıncalanma veya yanma.",
+steps:["Etkilenen alanı haritalandır (dudak, çene, dil) ve fotoğrafla; hafif dokunma ve iki nokta ayrımı gibi basit testleri kaydet.","Hastayı dürüstçe bilgilendir, endişesini kayda geç.","İmplant veya kanal dolgusu sinire bası yapıyorsa, erken çıkarım için hemen uzmana danış.","Erken dönemde ağız-yüz cerrahisi / sinir uzmanına yönlendir; geç sevk sonucu kötüleştirebilir.","Düzenli aralıklarla kontrol et ve her seferinde haritayı güncelle."],
+red:["Ağrılı nöropati (yanma, elektrik çarpması)","İmplant veya dolgu maddesinin kanala taştığı görüntüleme"],
+tip:"Riskli üçüncü molarlarda çekim öncesi kök–kanal ilişkisini görüntülemeyle değerlendir ve aydınlatılmış onamda bu riski belirt.",
+src:[]},
+
+{id:"tuber",c:"cer",n:"Tüber fraktürü",k:"maksiller tuberozite kırık üst molar",s:"Üst son molar çekiminde tüberin dişle birlikte hareket etmesi.",
+steps:["Hareket fark edildiğinde kuvveti hemen durdur.","Fragman küçük ve periosttan ayrılmışsa çıkar, kenarları düzelt ve sütürle kapat.","Fragman büyük ve periosta bağlıysa: dişi ve tüberi splintle, birkaç hafta sonra cerrahi olarak çıkar veya sevk et.","Oroantral iletişimi kontrol et.","Hastayı bilgilendir ve kaydı tut."],
+red:["Büyük kemik kaybı, ciddi kanama"],tip:"",src:[]},
+
+{id:"trismus",c:"cer",n:"Trismus ve hematom",k:"ağız açamama morarma şişlik",s:"İnjeksiyon ya da cerrahi sonrası ağız açıklığında kısıtlılık veya morarma.",
+steps:["Enfeksiyonu ekarte et: ateş, artan şişlik, yutma güçlüğü var mı?","İlk 24 saatte soğuk, sonra ılık kompres öner.","Analjezik/antiinflamatuar planla.","Nazik ağız açma egzersizleri ver.","Birkaç gün içinde düzelme yoksa yeniden değerlendir."],
+red:["Ağız tabanında şişlik, yutma veya nefes güçlüğü → acil sevk"],tip:"",src:[]},
+
+/* ---------- ENDO ---------- */
+{id:"naocl",c:"endo",n:"NaOCl kazası",k:"hipoklorit taşma ödem yanma irrigasyon",s:"İrrigasyon sırasında ani şiddetli ağrı, hızla gelişen şişlik, ekimoz veya kanama: hipoklorit apeksten taştı.",
+steps:["İrrigasyonu hemen durdur.","Kanalı serum fizyolojik ile nazikçe yıka ve aspire et.","Gerekirse rejyonal blok ile ağrıyı kontrol et.","Hava yolunu kontrol et: hızla yayılan ödemde dil, ağız tabanı veya boğaz etkileniyorsa 112.","İlk saatlerde soğuk kompres, ertesi günlerde ılık kompres öner.","Analjezik ver; doku nekrozu veya enfeksiyon riskine göre antibiyotik değerlendir.","Kanalı geçici kapat, hastayı bilgilendir, olayı kaydet ve 24 saat içinde kontrol et. Ağır vakalarda ağız-yüz cerrahisine yönlendir."],
+red:["Hava yolu tehlikesi, ses değişikliği, yutma güçlüğü → 112","Göze sıçrama → hemen bol suyla yıka, acil göz değerlendirmesi"],
+tip:"Önleme: lastik örtü, uzunluğu bilinen yan delikli iğne, iğneyi kanala sıkıştırmamak ve yavaş, basınçsız irrigasyon.",
+src:["naocl","naocl2"]},
+
+{id:"alet",c:"endo",n:"Kanal aleti kırılması",k:"eğe kırılması separe file kırık alet",s:"Eğe veya alet kanal içinde kırıldı.",
+steps:["Dur ve periapikal radyografiyle parçanın yerini ve uzunluğunu belirle.","Hastayı bilgilendir ve kaydı tut.","Seçenekleri değerlendir: parçayı baypas etme, çıkarma (ultrasonik/mikroskop) ya da bırakıp parçanın koronalini temizleyip doldurma.","Kurve ötesinde veya apikal üçlüde zor çıkarımlarda kök kaybı riskini düşün; endodontiste yönlendir.","Takipte periapikal iyileşmeyi kontrol et."],
+red:["Parça apeksten taştıysa veya sinire yakınsa"],tip:"Kanala giriş yolunu düzleştirmek, eğeyi yeniden kullanmamak ve kilitlenmeyi zorlamamak riski azaltır.",src:[]},
+
+{id:"perf",c:"endo",n:"Perforasyon",k:"furkasyon perforasyon strip kök delinmesi",s:"Ani kanama, hastanın ağrı hissetmesi veya apeks bulucunun beklenmedik ölçümü perforasyonu düşündürür.",
+steps:["Yerini doğrula: radyografi, apeks bulucu, mikroskop.","Kanamayı serum veya kalsiyum hidroksit ile kontrol et.","Mümkün olan en kısa sürede biyoseramik/MTA ile kapat; kontaminasyon süresi uzadıkça prognoz kötüleşir.","Hastayı bilgilendir ve kaydı tut.","Büyük veya kemik krestine yakın perforasyonlarda endodontiste yönlendir."],
+red:["Kreste yakın büyük perforasyon → periodontal yıkım riski"],tip:"",src:[]},
+
+{id:"flare",c:"endo",n:"Flare-up / akut apikal apse",k:"seanslar arası ağrı şişlik apse drenaj",s:"Kanal tedavisi seansları arasında ortaya çıkan şiddetli ağrı veya şişlik.",
+steps:["Hava yolu ve sistemik bulguları değerlendir (ateş, trismus, yutma güçlüğü, ağız tabanı şişliği).","Drenaj sağla: kanaldan, fluktuan şişlikte insizyonla.","Kanalı yeniden temizle ve irrige et; kalsiyum hidroksit koy.","Okluzal temasta ise oklüzyonu hafiflet.","Analjezik planla.","Antibiyotiği yalnızca yayılan enfeksiyon veya sistemik tutulumda drenajla birlikte ver; bkz. İlaçlar."],
+red:["Ağız tabanında şişlik, belirgin trismus veya nefes güçlüğü → hastaneye acil sevk"],
+tip:"Tek başına antibiyotik, drenaj sağlanmadan apse tedavisi değildir.",src:["cgd","sd2021"]},
+
+{id:"yutma",c:"endo",n:"Alet yutma / aspirasyon",k:"eğe yutma solunum yoluna kaçma öksürük",s:"Küçük alet, kron veya eğe ağızdan kayboldu.",
+steps:["Hastayı öne eğik oturt, dik pozisyona getir; ağzı kontrol et ve aspirasyonla çıkarmayı dene.","Öksürüyorsa öksürmeye teşvik et.","Nefes yolu tıkanıklığı varsa: bkz. Acil → Hava yolu tıkanıklığı.","Yer belirlenemediyse, belirti olmasa bile göğüs ve batın grafisi için hastaneye yönlendir.","Olayı kaydet ve hastayı takip et."],
+red:["Stridor, siyanoz, konuşamama → 112"],tip:"Lastik örtü bu olayların neredeyse tamamını önler.",src:[]},
+
+/* ---------- ACİL ---------- */
+{id:"anafilaksi",c:"acil",n:"Anafilaksi",k:"alerji şok adrenalin epinefrin ürtiker",e:1,s:"Ani gelişen hava yolu, solunum veya dolaşım sorunu; çoğu zaman cilt bulgularıyla.",
+steps:["Hastayı değerlendir (ABCDE) ve hemen 112'yi ara: hastaneye transfer önceliklidir.","Hava yolunu aç. Hastayı düz yatır, bacaklarını kaldır (solunum sıkıntısı varsa yarı oturur pozisyon).","Biliniyorsa tetikleyiciyi uzaklaştır.","%100 oksijen, 15 L/dk.","Adrenalin 1:1000 (1 mg/ml) IM, uyluk ön-yan yüzüne. Yetişkin 0,5 ml. Yanıt yoksa 5 dakika sonra tekrarla.","Kardiyak arrest gelişirse temel yaşam desteğine başla, mümkünse erken defibrilasyon."],
+doses:[["Yetişkin ve 12 yaş üstü","0,5 ml (500 µg)","Küçük veya ergenlik öncesi çocukta 0,3 ml"],["6–11 yaş","0,3 ml (300 µg)",""],["6 ay–5 yaş","0,15 ml (150 µg)",""]],
+red:["Sadece cilt/mukoza bulguları tek başına anafilaksi değildir","Hastanın kendi otoenjektörü acil dozdan daha az içerebilir"],
+tip:"",src:["sdAna","resus"]},
+
+{id:"senkop",c:"acil",n:"Senkop (bayılma)",k:"bayılma vazovagal baş dönmesi",e:1,s:"En sık görülen acil durum. Solukluk, terleme, bulantı, yavaş nabız, bilinç kaybı.",
+steps:["Hastayı değerlendir.","Düz yatır; nefes darlığı yoksa ayaklarını kaldır.","Boyundaki sıkı giysileri gevşet.","Bilinç dönene kadar %100 oksijen, 15 L/dk.","Hızla düzelmezse başka nedenleri düşün (hipoglisemi, kardiyak olay) ve 112'yi ara."],
+red:["Birkaç dakikada düzelmeyen bilinç kaybı","Göğüs ağrısı, aritmi veya nöbetle birlikte bayılma"],tip:"",src:["sdBay"]},
+
+{id:"hipoglisemi",c:"acil",n:"Hipoglisemi",k:"şeker düşmesi diyabet glukagon glukoz",e:1,s:"Diyabetli hastada titreme, terleme, saldırganlık, konfüzyon, bilinç kaybı.",
+steps:["Bilinç açık ve koopere ise ağızdan glukoz: yetişkin 15–20 g. Gerekirse 15 dakika sonra tekrarla.","Bilinç kapalı veya koopere değilse: glukagon IM. Yetişkin 1 mg.","Bilinç dönünce ağızdan glukoz ver.","%100 oksijen, 15 L/dk.","Yanıt yoksa veya güçlük varsa 112'yi ara."],
+doses:[["Oral glukoz – yetişkin","15–20 g",""],["Oral glukoz – 12–17 yaş","15 g",""],["Oral glukoz – 5–11 yaş","10 g",""],["Oral glukoz – 5 yaşa kadar","5 g",""],["Glukagon IM – yetişkin, 9–17 yaş (≥25 kg)","1 mg",""],["Glukagon IM – 2–8 yaş (<25 kg)","0,5 mg",""]],
+red:[],tip:"Bilinci kapalı hastaya ağızdan bir şey verme.",src:["sdHipo"]},
+
+{id:"kalp",c:"acil",n:"Angina / miyokard infarktüsü",k:"göğüs ağrısı kalp krizi GTN nitrogliserin aspirin",e:1,s:"Göğüste baskı tarzı ağrı; kol, boyun veya çeneye yayılabilir.",
+steps:["İşlemi durdur, hastayı rahat pozisyonda oturt.","%100 oksijen, 15 L/dk.","GTN sprey 2 puf (400 µg/puf) dil altı. Ağrı sürerse 5 dakika sonra tekrarla.","GTN'ye yanıt yoksa 112'yi ara.","Aspirin 300 mg çiğnetilerek veya suda dağıtılarak oral; hastaneye not gönder.","Bilinç kaybolursa solunum ve dolaşımı kontrol et; yaşam belirtisi yoksa temel yaşam desteği ve erken defibrilasyon."],
+red:["Çocuklarda aspirin kullanılmaz (Reye sendromu)"],tip:"",src:["sdKalp"]},
+
+{id:"astim",c:"acil",n:"Akut astım",k:"nefes darlığı hırıltı salbutamol ventolin",e:1,s:"Nefes darlığı, hırıltı, konuşmakta güçlük.",
+steps:["Hastayı dik oturt.","%100 oksijen, 15 L/dk.","Salbutamol 100 µg/puf: geniş hacimli spacer ile 30–60 saniyede bir 1 puf, her doz ayrı solutularak, en fazla 10 puf. Gerekirse tekrarla.","5 dakika içinde bronkodilatöre yanıt yoksa hastaneye acil transfer.","Hayatı tehdit eden bulgularda hemen 112: siyanoz, solunum sayısı <8/dk, nabız <50/dk, yorgunluk, konfüzyon, bilinç azalması."],
+red:["Konuşamama, sessiz akciğer, siyanoz"],tip:"2–17 yaş çocuklarda aynı uygulama; gerekirse 10–20 dakika arayla tekrarlanır.",src:["sdAstim"]},
+
+{id:"epilepsi",c:"acil",n:"Epileptik nöbet",k:"nöbet havale konvülsiyon midazolam",e:1,s:"Tonik-klonik kasılmalar; çoğu nöbet birkaç dakikada kendiliğinden geçer.",
+steps:["Hastayı değerlendir. Kasılmaları engellemeye çalışma; yaralanmasını önle, hava yolunu koru.","%100 oksijen, 15 L/dk.","Nöbet 5 dakika veya daha uzun sürerse ya da tekrarlarsa: bukkal midazolam (5 mg/ml oromukozal).","Kasılmalar durunca derlenme pozisyonu, hava yolu kontrolü. Tam düzelmeden eve gönderme.","112: 5 dakikayı geçen veya art arda tekrarlayan nöbet, ilk nöbet, atipik nöbet, yaralanma, izlem güçlüğü."],
+doses:[["Yetişkin, 10–17 yaş","10 mg (2 ml)",""],["5–9 yaş","7,5 mg",""],["1–4 yaş","5 mg",""],["6–11 ay","2,5 mg",""]],
+red:[],tip:"",src:["sdEpi"]},
+
+{id:"lat",c:"acil",n:"Lokal anestezik toksisitesi",k:"LA toksisitesi LAST aşırı doz dil uyuşması nöbet",e:1,s:"Ağız çevresinde uyuşma, metalik tat, kulak çınlaması, huzursuzluk, konfüzyon; nöbet ve kardiyak arreste ilerleyebilir.",
+steps:["Enjeksiyonu hemen durdur ve yardım çağır.","Hava yolunu koru, %100 oksijen ver.","Nöbet olursa → bkz. Epileptik nöbet.","Monitörize et (nabız, tansiyon) ve 112'yi ara.","Kardiyak arrest gelişirse temel yaşam desteği, erken defibrilasyon. Lipid emülsiyonu tedavisi hastanede uygulanır."],
+red:["Bilinç değişikliği, nöbet, aritmi"],tip:"Önleme: aspirasyonlu yavaş enjeksiyon ve kiloya göre maksimum doz hesabı. İlaçlar sekmesindeki hesaplayıcıyı kullan.",src:["la"]},
+
+{id:"tikanma",c:"acil",n:"Hava yolu tıkanıklığı",k:"boğulma yabancı cisim choking heimlich",e:1,s:"Yabancı cisim aspirasyonu; konuşamama, etkisiz öksürük, siyanoz.",
+steps:["Öksürük etkiliyse öksürmeye teşvik et, izle.","Öksürük etkisizse ve hasta bilinçliyse: 5 sırt vuruşu, ardından 5 karın baskısı (Heimlich). Döngüyü sürdür.","Bilinç kaybolursa 112'yi ara ve temel yaşam desteğine başla.","Cisim çıksa bile göğüs grafisi için değerlendirme gerekebilir."],
+red:[],tip:"",src:[]},
+
+{id:"arrest",c:"acil",n:"Kardiyak arrest",k:"kalp durması CPR TYD defibrilatör",e:1,s:"Yanıtsız ve normal solumayan hasta.",
+steps:["Güvenliği sağla, yanıtı kontrol et, yardım çağır ve 112'yi ara.","Defibrilatör (OED) getirilmesini iste.","30 göğüs basısı : 2 solunum; dakikada 100–120 bası, yaklaşık 5–6 cm derinlik.","OED gelince hemen bağla ve sesli talimatlara uy.","Ekip gelene kadar kesintisiz devam et."],
+red:[],tip:"",src:[]},
+
+/* ---------- SİSTEMİK ---------- */
+{id:"doac",c:"sis",n:"DOAC kullanan hasta",k:"apiksaban rivaroksaban dabigatran edoksaban eliquis xarelto",s:"Doz atlama veya erteleme kararı işlemin kanama riskine bağlıdır.",
+steps:["İşlemin kanama riskini belirle (bkz. ‘Kanama riski sınıflaması’).","Düşük risk: DOAC'ı kesmeden tedavi et. İlk alanı sınırla (ör. tek çekim) ve devam etmeden önce kanamayı değerlendir.","Yüksek risk – apiksaban veya dabigatran (günde 2 kez): tedavi günü sabah dozunu atla, akşam dozunu her zamanki gibi al.","Yüksek risk – rivaroksaban veya edoksaban (günde 1 kez, sabah alınan): sabah dozunu ertele, hemostaz sağlandıktan 4 saat sonra al.","Akşam alınan günlük tek dozlu DOAC: her zamanki akşam dozunu al, hemostazdan en az 4 saat sonra.","Tedaviyi günün ve haftanın erken saatine planla; hemostatik önlem, gerekirse sütür ve tampon kullan."],
+red:["Mekanik kapak, son 3 ayda PE/DVT veya kardiyoversiyon için antikoagülasyon: ilacı kesme, hekime danış","Başka kanama riski yaratan hastalık veya ilaç varsa hekime danış"],
+tip:"Genellikle en fazla bir dozun atlanması veya birkaç saat ertelenmesi önerilir; bu çoğu durumda hekime danışmayı gerektirmez.",src:["sdDoac","sdAnti"]},
+
+{id:"varfarin",c:"sis",n:"Varfarin kullanan hasta",k:"coumadin INR K vitamini antagonisti",s:"Karar INR değerine göre verilir.",
+steps:["INR'yi ideal olarak işlemden önceki 24 saat içinde kontrol et (stabil hastada 72 saate kadar kabul edilebilir).","INR < 4: ilacı kesmeden tedavi et.","INR ≥ 4: invaziv tedaviyi ertele; acilse sevk et.","Lokal hemostatik önlemler, sütür ve tampon kullan.","Reçete edeceğin ilaçların etkileşimini kontrol et (ör. bazı antibiyotikler INR'yi yükseltebilir)."],
+red:["INR ≥ 4","Mekanik kapakta hedef INR daha yüksek olabilir; ilacı kesme"],tip:"",src:["sdAnti"]},
+
+{id:"antiplatelet",c:"sis",n:"Antiplatelet ve DMAH",k:"aspirin klopidogrel tikagrelor prasugrel plavix ikili antiplatelet enoksaparin heparin",s:"Antiplatelet ilaçlar genellikle kesilmez; kanamanın daha uzun sürmesini bekle.",
+steps:["Aspirin tek başına: kesmeden tedavi et, alanı sınırla, geniş işlemleri bölerek yap, lokal hemostatik önlem kullan.","Klopidogrel, prasugrel, tikagrelor veya dipiridamol (tek ya da aspirinle ikili): kesmeden tedavi et, uzun kanamaya hazırlıklı ol, sütür ve tampon kullanmayı güçlü şekilde düşün.","DMAH profilaktik doz: kesmeden tedavi et, alanı sınırla, sütür ve tamponu düşün.","DMAH tedavi dozu veya doz belirsizse: reçete eden hekime danış."],
+red:["Koroner stentli hastada antiplatelet tedaviyi kesme"],tip:"",src:["sdAnti"]},
+
+{id:"kanamarisk",c:"sis",n:"Kanama riski sınıflaması",k:"işlem kanama riski tablo düşük yüksek",s:"SDCEP'in dental işlemleri kanama riskine göre gruplaması.",
+groups:[["Kanama beklenmez",["İnfiltrasyon, intraligamenter veya mental blok","Basit periodontal muayene, supragingival temizlik","Supragingival restorasyon","Ölçü ve protetik işlemler","Ortodontik aparey takılması"]],["Düşük risk",["İnferior alveolar ve diğer rejyonal bloklar","Kanal tedavisi","1–3 dişin basit çekimi (sınırlı yara)","Ağız içi şişliğin insizyon ve drenajı","Kök yüzeyi düzleştirme","Altı noktalı detaylı periodontal muayene"]],["Yüksek risk",["Subgingival restorasyonlar","Komplike çekim veya aynı anda 3'ten fazla çekim","Flep işlemleri: cerrahi çekim, periodontal, preprotetik, periradiküler cerrahi, kron boyu uzatma, implant","Gingival şekillendirme","Biyopsi"]]],
+steps:[],red:[],tip:"İşlemin genişliği ve invazivliğine göre klinik yargı her zaman gerekir.",src:["sdAnti"]},
+
+{id:"endokardit",c:"sis",n:"Endokardit profilaksisi",k:"enfektif endokardit protez kapak antibiyotik profilaksi amoksisilin",s:"Profilaksi yalnızca en yüksek risk grubundaki hastalarda ve dişeti manipülasyonu, periapikal bölge veya mukoza perforasyonu içeren işlemlerde önerilir (AHA).",
+steps:["Hasta yüksek risk grubunda mı? Protez kalp kapağı (transkateter dahil) veya kapak tamirinde protez materyal; geçirilmiş enfektif endokardit; belirli konjenital kalp hastalıkları; kapak hastalığı olan kalp nakli hastası.","İşlem dişeti manipülasyonu, periapikal bölge veya mukoza perforasyonu içeriyor mu? Rutin anestezi (enfekte olmayan doku), radyografi, hareketli protez/ortodontik aparey takılması gibi işlemlerde gerekmez.","İkisi de evetse işlemden 30–60 dakika önce tek doz ver.","Hasta kardiyoloğunun önerisine uy; ülkeler arasında öneriler farklıdır (ör. NICE rutin profilaksi önermez)."],
+doses:[["Amoksisilin (oral)","2 g","Çocuk 50 mg/kg"],["Penisilin alerjisi: sefaleksin (oral)","2 g","Çocuk 50 mg/kg. Anafilaksi, anjiyoödem veya ürtiker öyküsünde sefalosporin verme"],["Penisilin alerjisi: azitromisin veya klaritromisin","500 mg","Çocuk 15 mg/kg"],["Penisilin alerjisi: doksisiklin","100 mg","45 kg altı çocukta 2,2 mg/kg"],["Oral alamıyorsa: ampisilin IM/IV","2 g","Çocuk 50 mg/kg"],["Oral alamıyorsa: sefazolin veya seftriakson IM/IV","1 g","Çocuk 50 mg/kg"]],
+red:["Klindamisin 2021 AHA güncellemesinde artık önerilmiyor"],tip:"",src:["aha","ahaCard","adaPro"]},
+
+{id:"eklem",c:"sis",n:"Protez eklemli hasta",k:"kalça diz protezi antibiyotik profilaksi",s:"Rutin antibiyotik profilaksisi önerilmez.",
+steps:["Protez eklem tek başına profilaksi gerekçesi değildir (ADA).","Eklem cerrahisiyle ilgili komplikasyon öyküsü varsa ortopedistle birlikte karar ver.","Profilaksi gerekecekse rejimi tercihen ortopedist önersin ve reçetelesin."],
+red:[],tip:"",src:["adaPro"]},
+
+{id:"mronj",c:"sis",n:"Bifosfonat / MRONJ riski",k:"bifosfonat denosumab osteonekroz zoledronik alendronat",s:"Antirezorptif (bifosfonat, denosumab) veya antianjiyojenik ilaç kullanan hastada çene osteonekrozu riski küçüktür ama ciddidir.",
+steps:["Riski belirle. Daha düşük risk: osteoporoz için kısa süreli oral/IV bifosfonat ya da denosumab, steroid kullanımı yok. Daha yüksek risk: kanser tedavisinde bu ilaçlar, uzun süreli kullanım, sistemik steroid veya geçirilmiş MRONJ.","Hastayı küçük ama gerçek bir risk olduğu konusunda bilgilendir; ağız hijyenini ve önleyici bakımı güçlendir.","Temizlik, basit restorasyon ve kontroller rutin şekilde yapılabilir.","Kemiği etkileyen işlemlerde (çekim, cerrahi) önce alternatifleri düşün (ör. kök bırakılarak kanal tedavisi).","Çekim gerekiyorsa riski konuşup onam al ve atravmatik çalış.","İyileşmeyi takip et: soket 8 haftada iyileşmediyse ve MRONJ'den şüpheleniyorsan ağız cerrahisine yönlendir.","Kendiliğinden gelişen açık kemik görürsen uzmana sevk et."],
+red:["8 haftayı aşan açık kemik","Kanser hastasında IV antirezorptif"],tip:"Mümkünse ilaç başlanmadan önce ağız sağlığını tamamla.",src:["mronj"]},
+
+{id:"diyabet",c:"sis",n:"Diyabetli hasta",k:"diyabet şeker insülin HbA1c",s:"Asıl acil risk hipoglisemidir; kontrolsüz diyabet iyileşmeyi ve enfeksiyon yanıtını bozar.",
+steps:["Randevuyu sabah, öğünden sonra ver; hastanın yemek yiyip yemediğini ve ilacını alıp almadığını sor.","Mümkünse işlem öncesi kan şekerini ölç.","Uzun işlemlerde ara ver; glukoz kaynağını hazır tut.","Kontrolsüz diyabette elektif cerrahiyi ertele ve hekimle iş birliği yap.","Enfeksiyon belirtilerini daha yakından izle."],
+red:["Hipoglisemi bulguları → bkz. Acil: Hipoglisemi"],tip:"",src:["sdHipo"]},
+
+{id:"hipertansiyon",c:"sis",n:"Hipertansiyonlu hasta",k:"tansiyon yüksek kan basıncı adrenalin",s:"İşlem öncesi tansiyon ölçümü ve stres azaltma önemlidir.",
+steps:["İşlem öncesi kan basıncını ölç ve kaydet.","Çok yüksek değerlerde (sıklıkla ≥180/110 mmHg sınırı kullanılır) elektif tedaviyi ertele ve hekime yönlendir.","Belirtisi olan (baş ağrısı, göğüs ağrısı, görme bozukluğu, nörolojik bulgu) çok yüksek tansiyonda acil değerlendirme gerekir.","İyi anestezi ve kısa randevularla stresi azalt; aspirasyonlu enjeksiyon yap.","Kardiyovasküler hastada vazokonstriktör miktarını en düşük etkili dozda tut."],
+red:["Göğüs ağrısı veya nörolojik bulguyla birlikte çok yüksek tansiyon → 112"],tip:"",src:[]},
+
+/* ---------- PROTEZ ---------- */
+{id:"p-siman",c:"pro",n:"Siman seçimi: hangi protez, hangi siman",k:"siman seçimi simantasyon cam iyonomer rmgic self adeziv rezin siman çinko fosfat tablo",s:"Siman, restorasyonun materyaline ve preparasyonun retansiyonuna göre seçilir. Cam seramikler adeziv simantasyon ister; metal-seramik ve zirkonya, retansiyonu yeterli preparasyonda geleneksel simanla da simante edilebilir.",
+groups:[["Geleneksel siman (cam iyonomer, RMGIC, çinko fosfat)",["Metal-seramik kron ve köprü","Retansiyonu yeterli (yüksek, paralele yakın duvarlı) zirkonya kron/köprü","Lityum disilikat tam kron: yalnızca retansiyon iyiyse ve kalınlık en az 1,5 mm ise","Metal döküm post-kor"]],["Self-adeziv rezin siman",["Zirkonya: kısa veya konik preparasyonda ilk tercih","Metal-seramik: retansiyonu zayıf preparasyon","Fiber post","İmplant üstü simante kronlar (fazlası iyi temizlenebiliyorsa)"]],["Adeziv rezin siman (asit + adeziv + rezin siman)",["Feldspatik ve lösit cam seramik: zorunlu","Laminate veneer: ışıkla sertleşen rezin siman","İnley / onley / overley","Lityum disilikat kron: kalınlık 1–1,5 mm ise veya retansiyon zayıfsa"]]],
+steps:[],red:["Kalıcı simantasyonu rezin simanla yapacaksan geçici simanda öjenol kullanma; rezinin sertleşmesini bozar","Feldspatik seramiği geleneksel simanla simante etme; kırılır","RMGIC nem çekip genleşebilir; ince cam seramiklerde tercih etme"],tip:"Lityum disilikat için üreticiler adeziv simantasyonda en az 1 mm, cam iyonomer/RMGIC ile simantasyonda en az 1,5 mm kalınlık önerir.",src:["cerDT","cemCheck"]},
+
+{id:"p-yuzey",c:"pro",n:"Seramik iç yüzey hazırlığı",k:"hf hidroflorik asit silan kumlama mdp primer emax empress feldspatik zirkonya iç yüzey",s:"Silika içeren seramikler asitlenip silanlanır; zirkonya asitle pürüzlenmez, kumlanıp MDP içeren primerle hazırlanır.",
+groups:[["Lityum disilikat (e.max)",["%5 HF, 20 saniye","Bol suyla yıka, kurut","Silan veya Monobond Plus: 60 saniye beklet, hava ile kurut"]],["Lösit (Empress) ve feldspatik",["Lösit: %5 HF, 60 saniye","Feldspatik: %9,5 HF, yaklaşık 90 saniye","Yıka, kurut; artıkları temizlemek için %37 fosforik asitle 20 saniye ovala, yıka","Silan: 60 saniye beklet, kurut"]],["Zirkonya",["HF etkisizdir, kullanma","Laboratuvarda yapılmadıysa 30–50 µm alüminyum oksitle düşük basınçta kumla","Provadan sonraki tükürük kontaminasyonunu temizleyici pasta (ör. Ivoclean) veya kumlamayla gider; fosforik asit kullanma","MDP içeren primer uygula ya da MDP içeren rezin siman kullan"]]],
+steps:[],red:["HF çok tehlikelidir: yalnızca ağız dışında, eldiven ve gözlükle; deriye temas ederse bol suyla yıka ve kalsiyum glukonat jel uygula","Asit süreleri ve konsantrasyonlar ürüne göre değişir; üreticinin talimatına uy"],tip:"Cam seramikte prova sonrası tükürük kontaminasyonu olduysa asitleme işlemini provadan sonra yap.",src:["cemCheck","cerTbl","zrSR"]},
+
+{id:"p-adeziv",c:"pro",n:"Adeziv simantasyon adım adım",k:"adeziv simantasyon rezin siman dual cure bonding emax lamina kron yapıştırma",s:"Cam seramik kron, inley-onley ve laminate veneerler için. İzolasyon başarının en kritik parçasıdır.",
+steps:["Geçici restorasyonu çıkar; dişi florsuz pomza ile temizle, geçici siman artıklarını tamamen uzaklaştır.","Restorasyonu dene: önce tek tek uyum ve temas noktaları, sonra renk için suda çözünen prova pastası (try-in) ile. Oklüzyonu simantasyondan önce ayarlama.","Prova pastasını yıka; restorasyon iç yüzeyini hazırla (bkz. ‘Seramik iç yüzey hazırlığı’).","İzolasyon: mümkünse lastik örtü, değilse retraksiyon ipi + pamuk rulo + aspiratör.","Dişi hazırla: minede %37 fosforik asit 15–30 sn (seçici mine asitleme veya total etch), yıka, hafif kurut; adezivi üreticinin talimatına göre uygula.","Simanı restorasyona koy ve hafif basınçla yerine oturt. Kronlarda dual, lamina ve ince restorasyonlarda ışıkla sertleşen siman kullan.","2–4 saniyelik kısa ışık (tack cure) ver; jel kıvamındaki fazlayı sond ve diş ipiyle temizle.","Kenarlara gliserin jel sür (oksijen inhibisyonunu önler) ve her yüzeyden ayrı ayrı tam polimerizasyon yap.","Kalan siman artıklarını bistüri ile temizle; oklüzyonu kontrol et, ayarlanan yeri cilala. Kontrol radyografisi al."],
+red:["Kanama veya tükürük kontaminasyonu bağlanmayı bozar; olursa yüzey işlemini tekrarla","Dual simanın kendiliğinden sertleşmesi tek başına yeterli değildir; ışık ver"],tip:"Laminate veneerlerde önce orta kesicileri, sonra yan kesici ve kaninleri simante et; teması kontrol ederek ilerle.",src:["cemCheck","cerDT"]},
+
+{id:"p-zr",c:"pro",n:"Zirkonya kron/köprü simantasyonu",k:"zirkonya zirkon simantasyon mdp self adeziv kumlama ivoclean",s:"Zirkonya güçlü bir materyaldir; adeziv simantasyon cam seramiklerdeki kadar zorunlu değildir, ancak kısa preparasyonda bağlanma retansiyonu artırır.",
+steps:["Uyumu, temas noktalarını ve oklüzyonu kontrol et; zirkonyayı ağızda ayarladıysan ayarlanan yeri cilala.","İç yüzeyi tükürükten temizle: temizleyici pasta (ör. Ivoclean) veya düşük basınçta kumlama. Fosforik asit kullanma; fosfat zirkonyaya bağlanıp yapışmayı düşürür.","Simanı seç: retansiyon iyiyse cam iyonomer veya RMGIC; kısa/konik preparasyonda MDP içeren self-adeziv veya adeziv rezin siman.","Rezin siman kullanacaksan iç yüzeye MDP içeren primer uygula (simanda MDP varsa gerekmeyebilir).","Dişi temizle, kurut (fazla kurutma), simanı koy ve yerine oturt.","Fazlayı jel aşamasında temizle; geleneksel simanda tam sertleşene kadar hastaya baskı yaptır veya pamuk rulo ısırt.","Proksimalleri diş ipiyle kontrol et, oklüzyonu kontrol et."],
+red:["Zirkonyaya HF uygulama; etkisizdir","Kumlamada yüksek basınç yüzeyde hasar oluşturabilir"],tip:"",src:["zrSR","cemCheck"]},
+
+{id:"p-mk",c:"pro",n:"Metal-seramik kron/köprü aşamaları",k:"metal seramik porselen kron köprü pfm aşamalar preparasyon metal prova",s:"Sabit protezin klasik akışı: preparasyon, ölçü, metal prova, seramik prova, simantasyon.",
+steps:["Teşhis ve planlama: radyografi, vitalite, periodontal durum. Gerekirse önce kanal tedavisi ve kor/post-kor.","Preparasyon: okluzalde 1,5–2 mm (fonksiyonel tüberküllerde 2 mm), aksiyelde 1,2–1,5 mm. Vestibülde 1–1,5 mm basamak (shoulder), lingualde chamfer. Duvarlar arası toplam açı yaklaşık 10–20°.","Geçici kron/köprü yap ve öjenolsüz geçici simanla simante et.","Retraksiyon (çift ip tekniği) ve ölçü: ilave tip silikon veya polieter; dijital ölçü de kullanılabilir. Kapanış kaydı ve renk seçimi.","Metal altyapı provası: marjinal uyum, köprüde pasif oturma (sallanma yok), seramik için yeterli yer (yaklaşık 1–1,5 mm).","Seramik (bisküvi) provası: form, temas noktaları, oklüzyon, renk ve fonetik. Gerekli düzeltmeler sonra glaze.","Simantasyon: genellikle cam iyonomer veya RMGIC; retansiyon zayıfsa self-adeziv rezin siman. Fazla simanı temizle, kontrol radyografisi al.","Hijyen eğitimi: köprü altı için süper floss veya ara yüz fırçası."],
+red:["Köprü metali pasif oturmuyorsa kesip lehimletmeyi veya yeniden ölçüyü düşün","Subgingival marjinde biyolojik genişliği ihlal etme"],tip:"Ön bölgede estetik için vestibülde metal yaka yerine seramik basamak (porselen omuz) istenebilir.",src:[]},
+
+{id:"p-tamser",c:"pro",n:"Tam seramik kron aşamaları (zirkonya, e.max)",k:"tam seramik zirkonya emax lityum disilikat kron preparasyon cad cam monolitik",s:"Akış metal-seramiğe benzer; farklar preparasyon formu, kalınlıklar ve simantasyondadır.",
+steps:["Planlama: materyali seç. Arka bölgede ve köprüde zirkonya, ön bölgede estetik için lityum disilikat sık tercih edilir.","Preparasyon: keskin köşe bırakma, iç açıları yuvarlat. Bitim çizgisi derin chamfer veya yuvarlatılmış basamak.","Monolitik zirkonya: okluzalde yaklaşık 1–1,5 mm, aksiyelde 0,5–1 mm.","Lityum disilikat kron: okluzalde yaklaşık 1,5–2 mm, aksiyelde 1–1,5 mm, basamak yaklaşık 1 mm.","Geçici; retraksiyon ve ölçü (geleneksel veya dijital), kapanış kaydı, renk seçimi. Kök rengi koyuysa güdük rengini de laboratuvara bildir.","Prova: uyum, temaslar, oklüzyon, renk (cam seramikte prova pastası ile).","Simantasyon: bkz. ‘Zirkonya simantasyonu’ veya ‘Adeziv simantasyon’."],
+red:["Yetersiz kalınlık seramiğin kırılmasının en sık nedenidir","Bruksizmde ön bölge dışında cam seramikle dikkatli ol; gece plağı öner"],tip:"Kalınlıklar üreticiye göre değişir; laboratuvarın kullandığı materyalin minimum değerlerini sor.",src:["cerDT"]},
+
+{id:"p-lamina",c:"pro",n:"Laminate veneer aşamaları",k:"lamina laminate veneer yaprak porselen mock up wax up gülüş tasarımı",s:"Minimal invaziv estetik restorasyon. Başarı, preparasyonun minede kalmasına ve adeziv simantasyona bağlıdır.",
+steps:["Planlama: fotoğraf, gülüş analizi, diagnostik wax-up.","Mock-up: wax-up'tan alınan silikon anahtar ile ağızda geçici materyalle deneme yap; hastanın onayını al.","Preparasyon mock-up üzerinden: derinlik kılavuz frezleriyle servikalde yaklaşık 0,3 mm, orta ve insizalde 0,5–0,7 mm. İnsizal örtme gerekiyorsa 1–1,5 mm kısalt.","Mümkün olduğunca minede kal; dentin açığa çıktıysa hemen dentin örtüleme (immediate dentin sealing) düşün.","Retraksiyon ve ölçü; geçici lamina (mock-up anahtarıyla, nokta asitleme ile tutturulur).","Prova: önce tek tek uyum, sonra hepsi birlikte; renk için prova pastası.","Adeziv simantasyon ışıkla sertleşen rezin simanla (bkz. ‘Adeziv simantasyon’).","Oklüzyon ve protrüzyon hareketlerini kontrol et; kenarları cilala."],
+red:["Şiddetli bruksizm, derin kapanış ve geniş dentin yüzeyi başarıyı düşürür","Mineye bağlanma dentine göre çok daha güvenilirdir"],tip:"Renk değişikliği fazla olan dişlerde daha derin preparasyon gerekebilir; bunu mock-up aşamasında hastayla konuş.",src:["cerTbl"]},
+
+{id:"p-post",c:"pro",n:"Post-kor (fiber post) simantasyonu",k:"fiber post kor güdük ferrule post boşluğu kanal sonrası restorasyon",s:"Geniş madde kaybı olan kanal tedavili dişte koru tutmak için. Postun görevi kor retansiyonudur, dişi güçlendirmez.",
+steps:["Kanal dolgusunun kaliteli olduğunu radyografiyle doğrula.","Post boşluğu hazırla: apikalde en az 4–5 mm güta-perka bırak.","Ferrule planla: kor altında 1,5–2 mm sağlam diş dokusu çevresel olarak kalmalı.","Postu dene, uzunluğunu ayarla. Yüzeyini alkolle temizle, silan uygula.","Kanalı yıka ve kağıt konilerle kurut.","Dual veya self-adeziv rezin siman ile postu simante et; kanal içine siman uygulama ucuyla koy.","Koru kompozit (core build-up) ile oluştur ve preparasyonu tamamla."],
+red:["Ferrule yoksa kron ve post başarısızlık riski belirgin artar; kron boyu uzatma veya ortodontik ekstrüzyon düşün","Öjenollü kanal patı rezin simanın bağlanmasını bozabilir"],tip:"Metal döküm post-kor genellikle cam iyonomer veya çinko fosfatla simante edilir.",src:[]},
+
+{id:"p-imp",c:"pro",n:"İmplant üstü protez: simante ve vidalı",k:"implant üstü kron abutment tork vida simante vidalı peri implantitis siman fazlası",s:"Simante protezde en büyük risk kalan siman fazlasıdır; peri-implantitis nedenlerinden biridir. Vidalı protez geri alınabilirlik sağlar.",
+steps:["Abutmentı yerleştir ve kontrol radyografisiyle oturduğunu doğrula.","Vidayı üreticinin belirttiği torkla sık (sistemlere göre değişir). Birkaç dakika sonra tekrar torkla.","Vidalı protezde: kanalı teflon bantla kapat, üzerini kompozitle kapat; oklüzyonu kontrol et.","Simante protezde: vida kanalını teflon bantla kapat.","Siman fazlasını azalt: kronun içine az siman koy veya kronu ağız dışında abutment kopyasına (replika) oturtup fazlayı akıt, sonra ağza yerleştir.","Marjinin dişeti altında 1 mm'den derin olmamasına dikkat et; derinse vidalı protezi tercih et.","Siman artıklarını dikkatle temizle ve kontrol radyografisi al.","Oklüzyonu hafif tut: sıkı ısırmada hafif temas, yan hareketlerde temas yok."],
+red:["Kalan siman peri-implantitise yol açabilir","Tekrarlayan vida gevşemesi oklüzal aşırı yük veya uyumsuzluğa işaret eder"],tip:"Geri alınabilirlik istiyorsan geçici veya yarı kalıcı implant simanı kullan.",src:[]},
+
+{id:"p-tam",c:"pro",n:"Tam protez aşamaları",k:"total protez tam protez dişsiz ölçü bireysel kaşık kenar şekillendirme dikey boyut sentrik ilişki diş dizimi",s:"Dişsiz hastada klasik akış: anatomik ölçü, fonksiyonel ölçü, çene ilişkisi, prova, teslim.",
+steps:["Muayene ve anatomik ölçü: stok kaşık ve aljinat. Laboratuvardan bireysel kaşık iste.","Bireysel kaşıkla kenar şekillendirme (modelaj mumu veya stent) ve fonksiyonel ölçü (çinko oksit öjenol pat, polieter veya akıcı silikon).","Kaide plağı ve mum duvarlarla çene ilişkisi: üst mum duvarı dudak desteği ve gülme hattına göre ayarla.","Dikey boyutu belirle: istirahat pozisyonundan 2–4 mm interoklüzal mesafe bırak; konuşma ve yüz görünümüyle kontrol et.","Sentrik ilişkiyi kaydet; orta hat, gülme hattı ve kanin hatlarını mum duvarına işaretle. Diş rengi ve formunu seç.","Mum prova: estetik, dudak desteği, fonetik (‘f/v’ seslerinde üst kesiciler alt dudağa değmeli, ‘s’ seslerinde dişler çok yakın ama temassız), oklüzyon ve dikey boyut.","Teslim: basınç gösterici pasta ile baskı noktalarını tespit et ve azalt, oklüzyonu dengele, kenarları kontrol et.","Kullanım ve hijyen eğitimi: protezi gece çıkar, her gün temizle.","Kontrol: 24 saat sonra, sonra 1 hafta içinde; yara noktalarını düzelt."],
+red:["Yüksek dikey boyut ağrı, kas yorgunluğu ve ‘tak tak’ ses yapar; düşük dikey boyut yaşlı görünüm ve ağız köşesi çatlakları (angular keilit) yapar","Protez altında iyileşmeyen yara: 2–3 hafta içinde düzelmezse biyopsi açısından değerlendir"],tip:"Teslimde hastaya ilk haftalarda konuşma ve yemekte uyum süresi olacağını anlat; yumuşak gıdalarla ve küçük lokmalarla başlamasını öner.",src:[]},
+
+{id:"p-iskelet",c:"pro",n:"Bölümlü (iskelet) protez aşamaları",k:"bölümlü protez iskelet protez metal destekli parsiyel kennedy paralelometre tırnak yuvası kroşe",s:"Metal iskeletli hareketli bölümlü protez. Tasarım ve ağız hazırlığı, ölçüden önce yapılır.",
+steps:["Muayene, radyografi ve anatomik ölçü; çalışma modelini paralelometrede (survey) incele.","Tasarımı yap: ana bağlayıcı, kroşeler, tırnak (rest) yerleri, rehber düzlemler. Kennedy sınıflamasını kaydet.","Ağız hazırlığı: gerekli dolgu ve kronları bitir; rehber düzlemleri ve tırnak yuvalarını hazırla.","Son ölçü (aljinat veya silikon); tasarımı laboratuvara çizilmiş model üzerinde gönder.","Metal iskelet provası: zorlamadan tam oturmalı, tırnaklar yuvalarına oturmalı, oklüzyonda engel olmamalı.","Serbest sonlanan vakalarda gerekirse kaide bölgesi için düzeltilmiş model (altered cast) ölçüsü al.","Çene ilişkisi kaydı, diş seçimi ve mum prova.","Teslim: baskı noktalarını ve oklüzyonu ayarla; takıp çıkarma ve temizlik eğitimi ver. 24 saat ve 1 hafta sonra kontrol."],
+red:["Tırnak yuvası olmadan protez dişetine gömülür ve destek dişlere zarar verir","Kötü hijyende destek dişlerde çürük ve periodontal yıkım hızlanır"],tip:"",src:[]},
+
+{id:"p-gecici",c:"pro",n:"Geçici kron ve geçici simantasyon",k:"geçici kron provizyonel bisakril geçici siman öjenolsüz temp bond",s:"Geçici kron pulpayı korur, dişeti ve diş pozisyonunu sabit tutar, estetiği ve oklüzyonu dener.",
+steps:["Preparasyondan önce silikon anahtar al (ya da hazır kron veya laboratuvar geçicisi kullan).","Bis-akril veya akrilik materyalle geçiciyi yap; elastik aşamada çıkarıp ağız dışında sertleşmesini bekle.","Marjinleri düzelt, temas noktaları ve oklüzyonu ayarla, iyice cilala.","Kalıcı simantasyon rezin simanla yapılacaksa öjenolsüz geçici siman kullan.","Simanı kenarlara ince sür, yerleştir, fazlayı ve ara yüzleri tamamen temizle.","Hastaya ara yüzü diş ipiyle temizlerken ipi yukarı değil yana çekerek çıkarmasını ve yapışkan yiyeceklerden kaçınmasını söyle."],
+red:["Kötü uyumlu geçici dişeti iltihabına ve ölçüde kanamaya yol açar","Geçici düşerse diş kayabilir ve kalıcı kron oturmayabilir; hastanın hemen gelmesini iste"],tip:"",src:[]},
+
+{id:"p-dusme",c:"pro",n:"Kron düşmesi (desimantasyon)",k:"kron düştü desimantasyon tekrar simantasyon retansiyon kaybı",s:"Düşen kronu tekrar simante etmeden önce nedenini bul.",
+steps:["Dişi muayene et: çürük, kırık, güdük kaybı var mı? Gerekirse radyografi al.","Kronun içini incele: içinde diş parçası varsa güdük kırılmıştır.","Eski simanı diş ve kron iç yüzeyinden tamamen temizle.","Kronun uyumunu ve oklüzyonunu dene.","Sağlamsa uygun simanla yeniden simante et; retansiyon zayıfsa rezin siman düşün.","Çürük, kırık veya uyumsuzluk varsa yeni restorasyon planla."],
+red:["Altta çürük varken kronu tekrar simante etme","Tekrarlayan düşme: preparasyon çok konik veya kısa olabilir, oklüzyonu da kontrol et"],tip:"",src:[]},
+
+{id:"p-kirik",c:"pro",n:"Seramik kırığı (chipping) tamiri",k:"seramik kırığı porselen kırıldı chipping ağız içi tamir kompozit",s:"Küçük kırıklar cilalanır, orta büyüklükteki kırıklar ağız içinde kompozitle tamir edilebilir, büyük kırıklarda restorasyon yenilenir.",
+steps:["Kırığın büyüklüğünü ve nedenini değerlendir (oklüzal aşırı yük, bruksizm, yetersiz kalınlık).","Küçük ve estetiği bozmayan kırıkta keskin kenarları düzelt ve cilala.","Ağız içi tamirde izole et; kırık yüzeyi elmas frezle pürüzlendir veya ağız içi kumlama yap.","Silika içeren seramik yüzeye silan uygula; metal açığa çıktıysa metal primer ve opak kompozit kullan; zirkonyada MDP primer kullan.","Adeziv uygula, kompozitle tabakalayarak tamamla, oklüzyonu ayarla ve cilala.","Nedeni ortadan kaldır: oklüzyonu düzelt, gerekirse gece plağı ver."],
+red:["Ağız içinde HF kullanma; yumuşak dokuya zarar verir","Büyük kırıklarda tamir kalıcı çözüm değildir"],tip:"",src:[]},
+
+/* ---------- İMPLANT ---------- */
+{id:"i-genel",c:"imp",n:"Frez sırası: genel kurallar",k:"implant frez sırası frezleme osteotomi kemik yoğunluğu d1 d2 d3 d4 tork isq under preparation",s:"Her markada mantık aynıdır: dar frezle eksen ve derinlik, kademeli genişletme, kemik yoğunluğuna göre son frezi ayarlama.",
+steps:["Frezlemeyi aralıklı yap ve bol, soğuk serum fizyolojikle irrige et; kemiği ısıtma.","İlk (pilot) frezden sonra paralel pin veya derinlik ölçerle eksen ve derinliği kontrol et; düzeltme en kolay bu aşamada yapılır.","Frezler implanttan biraz uzundur (markaya göre yaklaşık 0,5–1 mm). Kanala veya sinüse yakın çalışırken bu farkı hesaba kat.","Yumuşak kemikte yuvayı implant çapının altında bırak (under-preparation); bazı markalarda son frez yalnızca kortikal kemikte kullanılır.","Sert kemikte kortikal/profil frez ve gerekirse vida tapı ekle; aşırı tork kemiği ezer.","Yerleştirme torkunu ve varsa ISQ değerini kaydet; anında yükleme kararı bunlara göre verilir."],
+red:["Tork üreticinin üst sınırını aşacaksa zorlama: implantı geri çıkar, yuvayı genişlet veya tap kullan","Frez sıraları markaya, implant serisine ve kite göre değişir. Bu sayfalar hızlı bakış içindir; kendi kitinin kartıyla karşılaştır"],tip:"",src:["nobA","strBLT","megAR"]},
+
+{id:"i-str",c:"imp",n:"Straumann BLT",k:"straumann blt bone level tapered velodrill pilot profil frez tap loxim",s:"Bone Level Tapered implant. Pilot ve VeloDrill frezlerle implant çapına kadar genişletilir; profil frez ve tap kemik tipine göre eklenir.",dh:"Özet",doses:[["Pilot ve VeloDrill","800 rpm",""],["Profil frez","300 rpm",""],["Tap","15 rpm",""],["İmplant yerleştirme","En fazla 15 rpm","Motor veya cırcır"]],
+groups:[["Ø2,9 (SC)",["İğne frez Ø1,6 – tüm kemiklerde","X Pilot VeloDrill Ø2,2 – tüm kemiklerde","Profil frez Ø2,9 – sert ve orta kemikte; yumuşakta yalnızca kortikal yoğunsa","BLT tap Ø2,9 – yalnızca sert kemikte, en fazla 12 mm derinliğe"]],["Ø3,3 (NC)",["X Pilot VeloDrill Ø2,2","X VeloDrill Ø2,8","Profil frez Ø3,3","BLT tap Ø3,3"]],["Ø4,1 (RC)",["X Pilot VeloDrill Ø2,2","X VeloDrill Ø2,8","X VeloDrill Ø3,5","Profil frez Ø4,1","BLT tap Ø4,1"]],["Ø4,8 (RC)",["X Pilot VeloDrill Ø2,2","X VeloDrill Ø2,8","X VeloDrill Ø3,5","X VeloDrill Ø4,2","Profil frez Ø4,8","BLT tap Ø4,8"]]],
+steps:["Gerekirse kreti rond frezle düzelt ve implant yerini işaretle (800 rpm).","Pilot frezle derinlik ve ekseni oluştur; paralel pinle kontrol et.","Çapa göre VeloDrill frezlerle sırayla genişlet.","Kemik tipine göre profil frez ve tap ekle (aşağıdaki Dikkat kısmına bak).","İmplantı en fazla 15 rpm ile yerleştir. Son pozisyona gelmeden tork 35 Ncm'yi geçerse yuvayı kontrol et; kemiği ezmemek için gerekirse profil frez veya tap kullan."],
+red:["Profil frez ve tap kemik tipine bağlıdır. Straumann'ın Ø2,9 tablosunda profil frez sert ve orta kemikte, yumuşak kemikte yalnızca kortikal yoğunsa; tap yalnızca sert kemikte kullanılır. Diğer çaplarda kemik tipi eşleştirmesi için kutundaki kartı kontrol et","Loxim taşıyıcı 80 Ncm'de kırılacak şekilde tasarlanmıştır","Bu sayfa BLT içindir; BLX ve TLX'in protokolü farklıdır"],tip:"",src:["strBLT","strMat"]},
+
+{id:"i-nob",c:"imp",n:"Nobel Biocare NobelActive",k:"nobel biocare nobelactive twist step drill screw tap np rp wp tiultra",s:"Kemik yoğunluğuna göre değişen twist ve twist step frez sırası. Parantez içindeki frez yalnızca kortikal kemiği genişletmek içindir, tam derinliğe inilmez.",dh:"Özet",doses:[["Frezler","En fazla 2000 rpm","Bol serum fizyolojikle"],["Vida tapı","25 rpm",""],["İmplant yerleştirme","En fazla 25 rpm",""],["Maksimum yerleştirme torku","70 Ncm","Ø3,0 implantta 45 Ncm"],["Anında yükleme için tork","35–70 Ncm","Ø3,0 implantta 35–45 Ncm"]],
+groups:[["Ø3,0",["Yumuşak (tip IV): 1,5","Orta (tip II–III): 2,0","Sert (tip I): 2,0 → 2,4/2,8"]],["NP Ø3,5",["Yumuşak: 2,0 → (2,4/2,8)","Orta: 2,0 → 2,4/2,8 → (2,8/3,2)","Sert: 2,0 → 2,4/2,8 → 2,8/3,2"]],["RP Ø4,3",["Yumuşak: 2,0 → 2,4/2,8 → (2,8/3,2)","Orta: 2,0 → 2,4/2,8 → 3,2/3,6","Sert: 2,0 → 2,4/2,8 → 3,2/3,6 → (3,8/4,2)"]],["RP Ø5,0",["Yumuşak: 2,0 → 2,4/2,8 → 3,2/3,6","Orta: 2,0 → 2,4/2,8 → 3,2/3,6 → 3,8/4,2","Sert: 2,0 → 2,4/2,8 → 3,2/3,6 → 3,8/4,2 → (4,2/4,6)"]],["WP Ø5,5",["Yumuşak: 2,0 → 2,4/2,8 → 3,2/3,6 → (3,8/4,2)","Orta: 2,0 → 2,4/2,8 → 3,2/3,6 → 3,8/4,2 → 4,2/4,6 → (4,2/5,0)","Sert: 2,0 → 2,4/2,8 → 3,2/3,6 → 3,8/4,2 → 4,2/5,0 → vida tapı"]]],
+steps:[],
+red:["Twist ve twist step frezler yerine oturmuş implanttan 1 mm'ye kadar uzundur; anatomik yapılara yakınken hesaba kat","Sert kemikte standart protokolle implant maksimum torku aşmadan oturmuyorsa vida tapı kullan; tapı tanımlı derinliğe ilerletip geri çevirerek çıkar","Bu sayfa NobelActive içindir; NobelParallel CC'de kortikal frez kullanılır ve protokolü farklıdır"],tip:"",src:["nobA"]},
+
+{id:"i-oss",c:"imp",n:"Osstem TSIII (Taper KIT)",k:"osstem tsiii ts3 taper kit taper drill kortikal frez hiossen",s:"Taper KIT'in mantığı: normal kemikte implant çapındaki taper frezle bitir, yumuşak kemikte bir küçük frezde dur, sert kemikte aynı çaplı taper kortikal frez ekle.",dh:"Özet",doses:[["Başlangıç frezi","800–1200 rpm","Ø2,2 twist"],["Yerleştirme torku","40 Ncm veya altı",""],["Tap (sert kemik)","25 rpm","Veya tork anahtarı"],["Yerleştirme derinliği","Normal kemik: kemiğin 1 mm altı","Yumuşak kemik: kemik seviyesinde"]],
+groups:[["Ø3,5",["Ø2,2 twist (başlangıç)","Ø3,0 twist","F3,5 taper – yumuşak ve normal kemikte son frez","Sert kemik: + F3,5 taper kortikal frez"]],["Ø4,0",["Ø2,2 twist","F3,5 taper – yumuşak kemikte son frez","F4,0 taper – normal kemikte son frez","Sert kemik: + F4,0 taper kortikal frez"]],["Ø4,5",["Ø2,2 twist","F3,5 taper","F4,0 taper – yumuşak kemikte son frez","F4,5 taper – normal kemikte son frez","Sert kemik: + F4,5 taper kortikal frez"]],["Ø5,0",["Ø2,2 twist","F3,5 taper","F4,5 taper – yumuşak kemikte son frez","F5,0 taper – normal kemikte son frez","Sert kemik: + F5,0 taper kortikal frez"]]],
+steps:[],
+red:["Kortikal frezden sonra tork hâlâ yüksekse aynı çaplı implant tapı kullan","Eski kitlerde başlangıç frezi Ø2,0'dır; bazı kitlerde Ø3,5 implant için ayrı bir yumuşak kemik frezi (F3,5 Soft) bulunur","Kaynak katalogların frez tabloları metin olarak okunamadı; bu dizilim üreticinin ‘yumuşakta bir küçük, sertte kortikal frez’ kuralına ve eski hızlı kılavuza göre kuruldu. Kendi kitinin kartıyla mutlaka karşılaştır"],tip:"",src:["ossCat","ossOG","oss485","ossOld"]},
+
+{id:"i-meg",c:"imp",n:"MegaGen AnyRidge",k:"megagen anyridge knife thread bıçak yiv lance stopper drill kortikal frez",s:"AnyRidge'ın sabit bir frez protokolü yoktur. Yuva kemik yoğunluğuna göre açılır, implant çapına sonra karar verilir. Bıçak (knife) yivler dar yuvada bile yüksek stabilite sağlar.",dh:"Özet",doses:[["Frezleme","500–800 rpm",""],["Yerleştirme","Motor 40 Ncm","Son kısım cırcırla"],["Platform","Kretin 0,5–1 mm altı",""]],
+steps:["Lance (mızrak) frezle kortikal kemikte başlangıç noktasını işaretle.","Stopper frezlerle önce uzunluğu, sonra genişliği hazırla: dar frezle tam derinliğe in, ardından çapı artır.","Yumuşak kemikte (D4) yuvayı küçük tut. Örnek: Lance → Ø2,8 stopper → Ø5,0 implant; Ø5,0 implant 2,9 mm'lik yuvada bile çok iyi stabilite verebilir.","Daha yoğun kemik örneği (Ø4,0 implant): Lance → Ø2,8 → Ø3,3 stopper → Ø3,8 işaretleme frezi → implant.","Sert kemikte yuva implant çapına yaklaşmalı, yoksa implant yolda sıkışır. Gerekirse kortikal frezle krestal bölgeyi genişlet.","İmplantı motorla 40 Ncm'de yerleştir. Motor implant kretin 1 mm üstündeyken durursa kalan kısmı cırcırla tamamla.","Platformu kretin 0,5–1 mm altına yerleştir."],
+red:["Sert alt çene kemiğinde implant kretin 1 mm'den fazla üstünde sıkışırsa zorlama: implantı çıkar, kortikal frezle genişlet ve aynı implantı tekrar yerleştir","İmplantın gerçek boyu yazılandan kısadır: çekirdek Ø3,3–4,3'te 0,8 mm, Ø4,8'de 0,6 mm"],tip:"MegaGen'in planlama yazılımı (R2GATE), seçilen kemik yoğunluğuna göre implanta özel frez sırası raporu verebilir.",src:["megAR","megHelp"]},
+
+/* ---------- BONDLAR ---------- */
+{id:"b-genel",c:"bond",n:"Bond sistemleri: hangisi hangi teknik?",k:"bond adeziv bonding total etch self etch universal seçici mine asitleme jenerasyon",s:"Bondlar üç gruba ayrılır: total etch (asitle-yıka), self-etch ve universal. Universal bondlar üç teknikle de kullanılabilir.",
+groups:[["Total etch (asitle-yıka)",["3 adım (asit + primer + bond): OptiBond FL","2 adım (asit + tek şişe): Adper Single Bond 2, OptiBond Solo Plus","Dentin nemli bırakılır, aşırı kurutulmaz"]],["Self-etch",["2 adım (primer + bond): Clearfil SE Bond, Clearfil SE Bond 2","Kesilmemiş minede ayrıca fosforik asit önerilir"]],["Universal",["Scotchbond / Single Bond Universal (Plus), Clearfil Universal Bond Quick, G-Premio Bond, Prime&Bond universal/active, Adhese / Tetric N-Bond Universal, OptiBond Universal, Futurabond U, All-Bond Universal, iBond Universal","Self-etch, seçici mine asitleme veya total etch modunda kullanılır"]]],
+steps:["Pratikte en güvenli yol: universal bondla seçici mine asitleme. Yalnızca mineye %35–37 fosforik asit 15 sn uygula, yıka, kurut; sonra bondu hem mineye hem dentine sür.","Dentini asitleyeceksen 15 saniyeyi geçme.","Total etch bondlarda dentini ıslak ama su birikmemiş halde bırak (nemli bonding).","Ovalama süresini kısaltma; self-etch etkisi bu sürede oluşur.","Çözücüyü iyice buharılaştır: yüzey parlak olmalı ve hava üflendiğinde bond hareket etmemeli. Birikinti (pooling) bırakma.","Işık süresi cihazın gücüne göre değişir; cihazının çıkışını bil ve prospektüse bak."],
+red:["Farklı markaların primer ve bondunu birbirine karıştırma","Dual veya kendiliğinden sertleşen siman/kor ile bazı bondlar aktivatör ister; ilgili marka sayfasına bak","Şişenin kapağını hemen kapat; çözücü buharlaşırsa bağlanma düşer"],tip:"Silan içeren universal bond olsa bile cam seramik iç yüzeyinde ayrı silan kullanmak daha güvenilir kabul edilir.",src:["sbuTG","gp"]},
+
+{id:"b-sbu",c:"bond",n:"3M Scotchbond Universal / Single Bond Universal (Plus)",k:"3m scotchbond universal single bond universal plus sbu solventum espe",s:"Universal bond. Scotchbond Universal ile Single Bond Universal aynı üründür, bölgeye göre adı değişir. Plus versiyonu da aynı adımlarla uygulanır.",dh:"Özet",doses:[["Uygulama","20 sn ovala",""],["Kurutma","~5 sn hafif hava","Çözücü buharlaşana kadar"],["Işık","10 sn",""]],
+steps:["Teknik seç: self-etch, seçici mine asitleme veya total etch (asit 15 sn, yıka, fazla suyu al).","Bondu tüm yüzeye sür ve 20 saniye ovalayarak uygula.","Yaklaşık 5 saniye hafif havayla çözücüyü buharlaştır.","10 saniye ışık ver.","Restorasyon iç yüzeyine uygulayacaksan: 20 sn uygula, 5 sn kurut, ışık verme; sonra simantasyona geç."],
+red:["Scotchbond Universal (Plus olmayan) dual veya kendiliğinden sertleşen siman/kor ile kullanılacaksa eşit miktarda dual cure aktivatör (DCA) ile karıştırılır","Plus versiyonu ayrı aktivatör gerektirmez"],tip:"Aynı bond cam iyonomer dolguların üzerine koruyucu vernik olarak da sürülebilir.",src:["sbuTG","sbuP"]},
+
+{id:"b-sb2",c:"bond",n:"3M Adper Single Bond 2",k:"3m adper single bond 2 single bond plus scotchbond 1 xt total etch",s:"Total etch, iki adımlı (asit + tek şişe) bond. Nemli dentine uygulanır.",dh:"Özet",doses:[["Asit","15 sn, 10 sn yıka","Mine ve dentin"],["Uygulama","2–3 kat, 15 sn","Hafif ovalayarak"],["Kurutma","~5 sn hafif hava",""],["Işık","10 sn",""]],
+steps:["Mine ve dentine asit uygula, 15 saniye bekle, 10 saniye yıka.","Fazla suyu pamuk pelet veya süngerle al: yüzey parlak olmalı, su birikmemeli. Dentini kurutma.","Hemen ardından bonda doymuş fırçayla 2–3 katı art arda, 15 saniye hafif ovalayarak uygula.","Hafif havayla incelt (yaklaşık 5 sn).","10 saniye ışık ver."],
+red:["Asitleme bu bond için zorunludur; self-etch olarak kullanılmaz","Dentini aşırı kurutmak bağlanmayı düşürür ve hassasiyet yapar"],tip:"Adper Single Bond Plus ve Scotchbond 1 XT aynı bondun farklı bölge adlarıdır.",src:["sb2"]},
+
+{id:"b-se",c:"bond",n:"Kuraray Clearfil SE Bond / SE Bond 2",k:"kuraray clearfil se bond 2 self etch primer mdp altin standart",s:"İki adımlı self-etch bond (primer + bond). MDP içerir. Self-etch bondlar içinde klinik kanıtı en güçlü olanlardan biridir.",dh:"Özet",doses:[["Primer","20 sn beklet","Yıkama"],["Kurutma","≥5 sn hafif hava","Primer hareket etmeyene kadar"],["Bond","Sür, hafif havayla incelt",""],["Işık","10 sn",""]],
+steps:["İstersen önce yalnızca mineyi fosforik asitle asitle, yıka ve kurut (seçici mine asitleme).","Primeri tüm kavite duvarına sür ve 20 saniye bırak. Bu sürede tükürük veya kan temas etmemeli.","Hafif havayla primer hareket etmeyene kadar kurut. Yıkama.","Bondu sür ve hafif hava akımıyla eşit bir film haline getir.","10 saniye ışık ver."],
+red:["Primeri yıkama","Kuvvetli hava bondu dağıtır ve bağlanmayı bozar","Bond ünit ışığı altında jelleşebilir; uygularken ışığı ağızdan uzaklaştır"],tip:"Yalnız primer kesilmemiş mineyi yeterince pürüzlendirmeyebilir; bu durumda mineyi ayrıca asitle.",src:["se2"]},
+
+{id:"b-ubq",c:"bond",n:"Kuraray Clearfil Universal Bond Quick (2)",k:"kuraray clearfil universal bond quick 2 ubq bekleme yok",s:"Universal bond. Bekleme süresi yoktur: sür, kurut, ışık ver.",dh:"Özet",doses:[["Uygulama","Ovalayarak sür, bekleme yok",""],["Kurutma",">5 sn hafif hava","Bond hareket etmeyene kadar"],["Işık","10 sn","1500 mW/cm² üstü LED ile 5 sn"]],
+steps:["Teknik seç: self-etch, seçici mine asitleme veya total etch.","Bondu ovalama hareketiyle sür; beklemeden devam et.","Hafif havayla 5 saniyeden uzun, bond hareket etmeyene kadar kurut.","Işık ver: halojen veya 800–1400 mW/cm² LED ile 10 sn, 1500 mW/cm² üstü LED ile 5 sn."],
+red:["Kurutma yetersiz kalırsa bağlanma bozulur; bu bondda asıl kritik adım kurutmadır","Dual cure siman veya kor ile CLEARFIL DC Activator karışımı gerekebilir; prospektüse bak"],tip:"Bekleme süresi olmadığı için nem kontrolünün zor olduğu durumlarda (çocuk hasta, servikal kavite) pratiktir.",src:["ubq"]},
+
+{id:"b-gp",c:"bond",n:"GC G-Premio Bond",k:"gc g premio bond g-premio universal maksimum hava",s:"Universal bond. Farklı noktası kurutmanın maksimum hava basıncıyla yapılmasıdır.",dh:"Özet",doses:[["Uygulama","Sür, 10 sn beklet",""],["Kurutma","5 sn MAKSİMUM hava","Aspiratörle sıçramayı önle"],["Işık","10 sn","700 mW/cm² cihaz, uç <10 mm"]],
+steps:["Teknik seç: self-etch, seçici mine asitleme (yalnız mine 10–15 sn) veya total etch (10–15 sn); asitten sonra 5 sn yıka ve kurut.","Bondu mine ve dentine sür, 10 saniye dokunmadan bırak.","Yağsız havayla 5 saniye maksimum basınçta kurut; aspiratör kullan.","Işık ver: 700 mW/cm² cihazla uç 10 mm'den yakınsa 10 sn, uzaksa 20 sn; 1200 mW/cm² üstü cihazla 5 sn (uzaksa 10 sn)."],
+red:["Hafif havayla kurutmak bu bondda yetersizdir","Cam seramik veya hibrit seramik tamirinde önce G-Multi PRIMER (veya Ceramic Primer II) kullan"],tip:"",src:["gp"]},
+{id:"b-obfl",c:"bond",n:"Kerr OptiBond FL",k:"kerr optibond fl total etch 3 adım primer adhesive altın standart",s:"Üç adımlı total etch bond (asit + primer + adeziv). Total etch bondlar içinde klinik kanıtı en güçlü olanlardan biridir.",dh:"Özet",doses:[["Asit","15 sn, ~15 sn yıka","Mine ve dentin, %37,5 fosforik asit"],["Primer","15 sn ovala, ~5 sn hafif hava","Dentin hafif parlak görünmeli"],["Adeziv","15 sn ovala (Unidose) veya ince tek kat",""],["Işık","Cihaza göre","Kerr Demi: 5 sn; diğer cihazlarda kendi talimatı"]],
+steps:["İzole et ve kaviteyi kurut.","Mine ve dentine fosforik asit uygula, 15 saniye bekle; asit tamamen gidene kadar yaklaşık 15 saniye yıka.","Birkaç saniye hafif havayla kurut; dentini aşırı kurutma.","Primeri (sarı) 15 saniye hafif ovalayarak sür, yaklaşık 5 saniye hafif havayla kurut. Dentin hafifçe parlak görünmeli.","Aynı fırçayla adezivi (siyah) sür: Unidose'da 15 saniye ovala, şişede ince ve eşit bir kat bırak.","Gerekirse hafif havayla incelt.","Işık ver: Kerr Demi/Demi Plus ve L.E.Demetron II ile 5 sn, L.E.Demetron I ile 10 sn. Başka cihazda o cihazın talimatına uy."],
+red:["Primer ile adezivin sırasını karıştırma; birden fazla dişte önce hepsine primer sür, sonra adeziv","Adezive değen fırçayı primer kabına geri sokma","Işık süreleri bazı ülkelerin prospektüslerinde farklı (ör. 20 sn); kendi kutundaki prospektüse bak"],tip:"Birden fazla adım olduğu için teknik hassasiyeti yüksektir ama dentine bağlanmada en güvenilir seçeneklerden biri kabul edilir.",src:["obfl"]},
+
+{id:"b-obsp",c:"bond",n:"Kerr OptiBond Solo Plus",k:"kerr optibond solo plus total etch iki adım tek şişe",s:"Total etch, iki adımlı (asit + tek şişe) bond.",dh:"Özet",doses:[["Asit","15 sn, iyice yıka","Mine ve dentin"],["Uygulama","15 sn hafif fırçala",""],["İnceltme","3 sn hava",""],["Işık","20 sn",""]],
+steps:["Mine ve dentine %37,5 fosforik asit uygula, 15 saniye bekle; asit tamamen gidene kadar yıka.","Dentini kurutmadan hafifçe kurut.","Şişeyi kısaca çalkala, bir damlayı kaba koy.","Bondu mine ve dentine 15 saniye hafif fırçalama hareketiyle sür.","3 saniye havayla incelt.","20 saniye ışık ver."],
+red:["Asitleme bu bond için zorunludur; self-etch olarak kullanılmaz","Kendiliğinden sertleşen materyallerle kullanırken o materyalin talimatına uy"],tip:"Prospektüste Kerr ışıklarına göre daha kısa süreler de verilmiş (ör. Demi ile 5 sn); emin değilsen 20 sn ver.",src:["obsp"]},
+
+{id:"b-obu",c:"bond",n:"Kerr OptiBond Universal",k:"kerr optibond universal",s:"Universal bond. Self-etch, seçici mine asitleme veya total etch modunda kullanılır.",dh:"Özet",doses:[["Uygulama","20 sn ovala","Bol miktarda"],["Kurutma","≥5 sn, önce hafif sonra orta hava","Yüzey parlak ve eşit olmalı"],["Işık","10 sn","Kerr Demi ile 5 sn"]],
+steps:["Kaviteyi yıka, dentini kurutmadan hafifçe kurut.","Teknik seç: seçici mine asitleme (yalnız mine, 15 sn) veya total etch (mine ve dentin, 15 sn); iyice yıka ve kurutmadan hafifçe kurut. Self-etch'te bu adımı atla.","Şişeyi kısaca çalkala (ilk kullanımda 10 sn kuvvetlice). 2–3 damla koy, kapağı hemen kapat.","Bol miktarda sür ve 20 saniye fırçalayarak ovala.","Önce hafif, sonra orta basınçta yağsız havayla en az 5 saniye kurut. Yüzey parlak ve eşit değilse son iki adımı tekrarla.","10 saniye ışık ver, sonra kompozite geç."],
+red:["Işığın ulaşmadığı yerlerde Kerr, kendi dual simanı NX3 veya Maxcem Elite'i öneriyor; başka dual simanla uyumu için o simanın prospektüsüne bak","Kor yapımında ilk katmanı her zaman ışıkla sertleştir"],tip:"",src:["obu"]},
+
+{id:"b-pbu",c:"bond",n:"Dentsply Prime&Bond universal / active",k:"dentsply sirona prime bond universal active pba pbu sca self cure activator",s:"Universal bondlar. Prime&Bond active ve universal aynı adımlarla uygulanır.",dh:"Özet",doses:[["Uygulama","20 sn hafif hareketle",""],["Kurutma","≥5 sn orta hava","Parlak ve eşit tabaka"],["Işık","10 sn","≥800 mW/cm²; 550–800 mW/cm² ise 20 sn"]],
+steps:["Mümkünse lastik örtüyle izole et; dişi pomzayla temizle, yıka, dentini kurutmadan hafifçe kurut.","Teknik seç: self-etch (asit yok), seçici mine asitleme (minede en az 15 sn) veya total etch (mine en az 15 sn, dentin en fazla 15 sn). Asitten sonra en az 15 sn yıka, suyu al ve hemen devam et.","1–2 damla koy.","Yeni bir fırçayla tüm yüzeyi tamamen ıslat; birikinti bırakma. 20 saniye hafifçe hareket ettirerek uygula.","Orta basınçta havayla en az 5 saniye, tabaka parlak ve eşit olana kadar kurut. Çok kuvvetli hava kuru noktalar bırakır.","Hemen ışık ver: 800 mW/cm² ve üstünde 10 sn, 550–800 mW/cm² arasında 20 sn."],
+red:["Dual veya kendiliğinden sertleşen kompozit, kor ve rezin simanlarla Self Cure Activator (SCA) gerekir: bond ve SCA'yı eşit damla karıştır, 1–2 sn karıştır, sonra aynı adımlarla uygula","Calibra Ceram (ve universal için Calibra Universal) simanlarla SCA gerekmez","Işıklanmış yüzeye tükürük bulaşırsa yıka, kurut ve yalnızca bondu tekrar uygula; asitlemeyi tekrarlama"],tip:"Kapalı CliXdish içinde koyulan bond 30 dakikaya kadar kullanılabilir.",src:["pbu","pba"]},
+
+{id:"b-adu",c:"bond",n:"Ivoclar Adhese Universal",k:"ivoclar vivadent adhese universal vivapen",s:"Universal bond, kalem (VivaPen) veya şişe olarak bulunur. Ovalama süresi kısaltılmamalıdır.",dh:"Özet",doses:[["Uygulama","En az 20 sn ovala","Süre kısaltılmamalı"],["Kurutma","Parlak, hareketsiz film olana kadar",""],["Işık","10 sn","500–1400 mW/cm²"]],
+steps:["İzole et.","Teknik seç: seçici mine asitleme (mine 15–30 sn) veya total etch (mine 15–30 sn, dentin 10–15 sn). En az 5 sn yıka, mine tebeşirimsi beyaz görünene kadar kurut. Self-etch'te asit yok.","VivaPen'de her hastaya yeni uç kullan, uçta sarı renk görünene kadar 2–3 kez tıkla. Şişede kaba koy ve ışıktan koru.","Önce mineyi, sonra tüm yüzeyleri kapla. En az 20 saniye ovala.","Yağsız ve kuru havayla, parlak ve hareketsiz bir film oluşana kadar dağıt. Birikinti bırakma.","10 saniye ışık ver (500–1400 mW/cm²)."],
+red:["Derin kavitede veya pulpaya yakın alanlarda 3 saniyelik yüksek güçlü (3sCure) mod kullanma","Öjenol içeren materyaller bondun sertleşmesini bozar"],tip:"Bluephase PowerCure gibi 3000 mW/cm² civarı cihazlarda, oklüzalden ışıklanan sınıf I–II kavitelerde 3 sn yeterlidir.",src:["adu"]},
+
+{id:"b-tnbu",c:"bond",n:"Ivoclar Tetric N-Bond Universal",k:"ivoclar vivadent tetric n bond universal tnbu",s:"Ivoclar'ın universal bondu. Uygulama mantığı Adhese Universal'a benzer ama ayrı bir üründür.",dh:"Özet",doses:[["Uygulama","En az 20 sn ovala",""],["Kurutma","Hareketsiz film olana kadar hava",""],["Işık","10 sn",""]],
+steps:["Teknik seç: self-etch, seçici mine asitleme veya total etch.","Bondu kaba koy, kapağı hemen kapat ve ışıktan koru.","Tüm yüzeye sür ve en az 20 saniye ovala.","Film hareket etmeyene kadar havayla incelt; birikinti bırakma.","10 saniye ışık ver."],
+red:["Öjenol içeren materyaller bondun sertleşmesini bozar","Bu sayfadaki adımlar üreticinin ana prospektüsünden değil, bir çalışmadaki uygulama tablosundan alındı; kutundaki prospektüsle karşılaştır"],tip:"",src:["bondStudy"]},
+
+{id:"b-fbu",c:"bond",n:"VOCO Futurabond U",k:"voco futurabond u singledose dual cure",s:"Universal bond. SingleDose ambalajı aktive edilerek ya da şişeden kullanılır. Dual ve kendiliğinden sertleşen materyallerle ayrı aktivatör gerektirmez.",dh:"Özet",doses:[["Uygulama","20 sn ovala",""],["Kurutma","≥5 sn kuru, yağsız hava",""],["Işık","10 sn","500 mW/cm² üstü"]],
+steps:["Teknik seç: self-etch, seçici mine asitleme veya total etch. Asitten sonra yaklaşık 20 sn yıka, fazla suyu hafif havayla al; dentin ipeksi mat görünmeli, aşırı kurutma.","SingleDose'u aktive et (blisteri ayır, içindeki iki bileşeni karıştır) ya da şişeden bir damla al.","Bondu yüzeye sür ve 20 saniye ovala.","Kuru ve yağsız havayla en az 5 saniye kurut.","10 saniye ışık ver (500 mW/cm² üstü)."],
+red:["Kanal içine post simantasyonunda bondu ışıklama: 20 sn ovala, 5 sn kurut, fazlasını kağıt koniyle al, sonra simana geç","Dual veya kendiliğinden sertleşen materyallerle ayrı aktivatör gerekmez"],tip:"",src:["fbu"]},
+
+{id:"b-abu",c:"bond",n:"Bisco All-Bond Universal",k:"bisco all bond universal abu iki kat",s:"Universal bond. Farkı, iki kat uygulanması ve daha uzun kurutulmasıdır.",dh:"Özet",doses:[["Uygulama","2 kat, her kat 10–15 sn ovala","Katlar arasında ışık yok"],["Kurutma","≥10 sn hava","Bond hareket etmemeli"],["Işık","10 sn",""]],
+steps:["Teknik seç: self-etch veya total etch. Total etch'te fosforik asit 15 sn, yıka; fazla suyu 1–2 sn emici pamukla al, yüzey gözle görülür nemli kalsın.","1–2 damla koy, kapağı hemen kapat.","Üst üste iki kat uygula; her katı mikrofırçayla 10–15 saniye ovala. Katlar arasında ışık verme.","Hava ile en az 10 saniye kurut; bond hareket etmemeli ve yüzey eşit parlak görünmeli. Parlak değilse bir kat daha sür ve kurut.","10 saniye ışık ver."],
+red:["Kısa kurutma bu bondda en sık hatadır; çözücü miktarı fazladır","Bisco, ışık verilmeyecekse kendi dual cure ürünlerini öneriyor; kendiliğinden sertleşen materyallerle prospektüse bak"],tip:"Çözücüsü bol olduğu için çok ince yayılır; sıkı oturan kronlarda simantasyonu etkilemez.",src:["abu"]},
+
+{id:"b-ibu",c:"bond",n:"Kulzer iBond Universal",k:"kulzer heraeus ibond universal",s:"Universal bond. Self-etch modunda hafif nemli yüzeye uygulanır.",dh:"Özet",doses:[["Uygulama","20 sn ovala","Dentinden mineye doğru"],["Kurutma","Film hareket etmeyene kadar",""],["Işık","10 sn","Işık ucu kaviteye olabildiğince yakın"]],
+steps:["Lastik örtüyle izole et, kaviteyi hazırla.","Teknik seç: self-etch (asit yok), seçici mine asitleme (mine 20–30 sn) veya total etch (mine 20–30 sn, sonra dentine 15 sn). Asitten sonra en az 10–20 sn yıka, dentini nemli bırakarak hafifçe kurut.","Bondu mine ve dentine sür, 20 saniye aktif olarak ovala; dentinden mineye doğru ilerle.","Bond tabakası hareket etmeyene kadar havayla kurut.","Işık ucunu kaviteye olabildiğince yaklaştırarak 10 saniye ışık ver."],
+red:["Kurutma yetersizse su ve çözücü kalır, bağlanma düşer","Kulzer'in rehberi doğrudan restorasyonlar için yalnız ışıkla sertleşen kompozitleri gösteriyor; dual simanla kullanımda prospektüse bak"],tip:"Üretici, dentin üzerine önce en az 0,5 mm akışkan kompozit koyup 20 sn ışık vermeyi öneriyor.",src:["ibu"]}
+
+];
+
+const LA=[
+ {id:"art4",n:"Artikain %4",c:40,k:7,max:500},
+ {id:"lid2",n:"Lidokain %2",c:20,k:7,max:500},
+ {id:"mep3",n:"Mepivakain %3",c:30,k:6.6,max:400},
+ {id:"mep2",n:"Mepivakain %2",c:20,k:6.6,max:400},
+ {id:"pri3",n:"Prilokain %3",c:30,k:8,max:500},
+ {id:"pri4",n:"Prilokain %4",c:40,k:8,max:500},
+ {id:"bup",n:"Bupivakain %0,5",c:5,k:2,max:200}
+];
+
+const DRUG=[
+ {h:"Dental apse – antibiyotik (yetişkin)",note:"Yalnızca drenaj sağlanamıyorsa veya yayılan enfeksiyon/sistemik tutulum varsa, drenaja ek olarak. Süre 3–5 gün, 3. günde değerlendirme.",rows:[["Fenoksimetilpenisilin","500 mg, günde 4×","5 güne kadar; dar spektrumlu olduğu için ilk tercih"],["Amoksisilin","500 mg, günde 3×","5 güne kadar; günde 4 doz uyumu zorsa"],["Metronidazol","400 mg, günde 3×","Penisilin alerjisinde veya ek olarak"]],src:["cgd","sdAmox","sd2021"]},
+ {h:"Analjezikler (yetişkin)",note:"Kontrendikasyonları kontrol et: peptik ülser, böbrek yetmezliği, NSAİİ ile kötüleşen astım, antikoagülan kullanımı.",rows:[["İbuprofen","400 mg, günde 4×","Yemekle birlikte"],["Parasetamol","1 g, günde 4×","Günlük en fazla 4 g; düşük kiloda ve karaciğer hastalığında azalt"]],src:[]},
+ {h:"Acil ilaç seti",note:"Dozlar için Acil sekmesindeki ilgili akışa bak.",rows:[["Adrenalin 1:1000","IM","Anafilaksi"],["Aspirin 300 mg","Oral, çiğnetilerek","MI şüphesi"],["Glukagon 1 mg","IM","Bilinci kapalı hipoglisemi"],["GTN sprey 400 µg/doz","Dil altı","Angina"],["Midazolam 5 mg/ml","Bukkal","Uzamış nöbet"],["Oral glukoz","Oral","Hipoglisemi"],["Salbutamol 100 µg/doz","İnhaler, spacer ile","Astım"],["Oksijen","15 L/dk","Çoğu acil durum"]],src:["sdAna"]}
+];
+
+const RX=[
+{cl:1,id:"k-std",n:"Yetişkin standart reçete",k:"augmentin arveles klorben andorex amoksisilin klavulanat deksketoprofen",w:"Yetişkin hastaya yazılan standart reçete.",rp:[["Augmentin 1 g tablet","1 kutu","S: 2×1"],["Arveles 25 mg tablet","1 kutu","S: 3×1"],["Klorben / Andorex gargara","1 şişe","S: 3×1"]],red:["Arveles bir NSAİİ'dir: peptik ülser, NSAİİ ile kötüleşen astım, böbrek hastalığı, antikoagülan kullanımı ve gebelikte yazma","Antibiyotik yalnızca enfeksiyon bulgusu varsa gerekir; drenajın yerini tutmaz"],src:[]},
+{cl:1,id:"k-mide",n:"Mide rahatsızlığı olan hasta (ek)",k:"lansor lansoprazol mide ülser gastrit ppi",w:"Mide problemi olan hastalara yazılan reçeteye ek olarak.",rp:[["Lansor 15 mg tablet","1 kutu","S: 1×1"]],red:["Peptik ülser öyküsünde mümkünse NSAİİ yerine parasetamol tercih et"],src:[]},
+{cl:1,id:"k-takviye",n:"Anaerob etki için takviye",k:"biteral ornidazol anaerob pü akıntısı",w:"Anaerob etki için; hastada pü akıntısı varsa standart reçeteye ek olarak yazılır.",rp:[["Biteral 500 mg tablet","1 kutu","S: 2×1"]],red:["Varfarin kullanan hastada kanama riskini artırabilir"],src:[]},
+{cl:1,id:"k-sinus",n:"Sinüs perforasyonu postop",k:"oroantral augmentin arveles klorben kongest iliadin dekonjestan burun spreyi",w:"Antibiyotik, dişin ve çevresindeki enfeksiyon değerlendirilerek ve diyabet gibi sistemik sorunlarda direnç düşünülerek reçete edilir.",rp:[["Augmentin 1 g tablet","1 kutu","S: 2×1"],["Arveles 25 mg tablet","1 kutu","S: 3×1"],["Klorben gargara","1 şişe","S: 3×1"],["Kongest tablet","1 kutu","S: 2×1, yalnızca ilk 3 gün"],["İliadin sprey","1 kutu","S: 3×1, yalnızca ilk 3 gün"]],pt:["Burun spreyini ve Kongest'i yalnızca ilk 3 gün kullanın."],red:["Kongest dekonjestan içerir: hipertansiyon ve kalp hastalığında dikkat","Burun spreyi 3 günden uzun kullanılırsa burunda tekrar tıkanma yapar","Arveles için NSAİİ uyarıları geçerli"],src:[]},
+{cl:1,id:"k-pen",n:"Yetişkin penisilin alerjisi",k:"macrol klaritromisin rovamycine spiramisin clin klindamisin klacid alerji",w:"Penisilin alerjisi olan yetişkin için seçenekler; birini seç.",rp:[["Macrol 500 mg tablet","1 kutu","S: 2×1"]],alt:[["Rovamycine 3 MIU tablet","1 kutu","S: 2×1"],["Clin 150 mg tablet","1 kutu","S: 4×1"],["Klacid 500 mg tablet","1 kutu","S: 2×1"]],red:["Macrol ve Klacid aynı etken maddedir (klaritromisin); statin, varfarin ve birçok ilaçla etkileşir","Klindamisin ishal (C. difficile) riski nedeniyle dental enfeksiyonda rutin önerilmez; 150 mg × 4 düşük doz olabilir"],src:[]},
+{cl:1,id:"k-iv",n:"IV reçete",k:"sulcid ampisilin sulbaktam clin klindamisin ampul iv im flakon",w:"Hastanın sistemik belirtileri dikkate alınarak reçete edilir.",rp:[["Alerji yoksa: Sulcid 1 g IV-IM flakon","10 kutu","S: 2×1"],["Alerji varsa: Clin 600 mg ampul","5 kutu","S: 1×1"]],red:["Yayılan enfeksiyon, ağız tabanında şişlik, belirgin trismus veya yutma güçlüğünde hastaneye sevk et","Ampisilin-sulbaktam genellikle 6–8 saatte bir verilir; günde 2 doz düşük olabilir","Klindamisin IV/IM genellikle günde 2–4 doza bölünür; 600 mg günde tek doz düşük olabilir"],src:[]},
+{cl:1,id:"k-hamile",n:"Hamile hasta",k:"gebe hamile augmentin parol klorben andorex",w:"Alerji yoksa.",rp:[["Augmentin 1 g tablet","1 kutu","S: 2×1"],["Parol tablet","1 kutu","S: 3×1"],["Klorben / Andorex gargara","1 şişe","S: 3×1"]],red:["Gebelikte Arveles veya ibuprofen gibi NSAİİ yazma, özellikle son 3 ayda"],src:[]},
+{cl:1,id:"k-emzir",n:"Emziren hasta",k:"emzirme augmentin macrol parol klorben andorex",w:"Alerji durumuna göre antibiyotiği seç.",rp:[["Alerji yoksa: Augmentin 1 g tablet","1 kutu","S: 2×1"],["Alerji varsa: Macrol 500 mg tablet","1 kutu","S: 2×1"],["Parol tablet","1 kutu","S: 3×1"],["Andorex / Klorben gargara","1 şişe",""]],red:["Şablonda gargaranın kullanım sıklığı yazılmamış"],src:[]},
+{cl:1,id:"k-c0",n:"Çocuk 0–10 kg (alerji yok)",k:"çocuk bebek augmentin süspansiyon calpol şurup pediatrik",w:"Alerjisi olmayan 0–10 kg çocuk.",rp:[["Augmentin 200 mg süspansiyon","1 kutu","S: 2×1"],["Calpol şurup","1 kutu","S: 3×1"]],red:["0–10 kg aralığı geniş; ölçeği kiloya göre hesapla","Augmentin genellikle 25–45 mg/kg/gün verilir. 1 ölçek × 2 = 400 mg/gün; bu yaklaşık 9–16 kg'a uyar, daha küçük bebekte yüksek kalır","Calpol (120 mg/5 ml) 1 ölçek = 120 mg; doz başına 10–15 mg/kg hesabıyla yaklaşık 8–12 kg'a uyar","2 aydan küçük bebekte parasetamol için hekime danış"],src:[]},
+{cl:1,id:"k-c10",n:"Çocuk 10–20 kg (alerji yok)",k:"çocuk augmentin forte süspansiyon calpol şurup pediatrik",w:"Alerjisi olmayan 10–20 kg çocuk.",rp:[["Augmentin 400 forte süspansiyon","1 kutu","S: 2×1"],["Calpol şurup","1 kutu","S: 3×1"]],red:["Augmentin forte 1 ölçek × 2 = 800 mg/gün; 10 kg'da 80 mg/kg/gün eder ve 45 mg/kg/gün olan standart dozun belirgin üstündedir. 12 kg altında yarım ölçeği düşün","Calpol 120 mg doz 20 kg'a yakın çocukta düşük kalabilir"],src:[]},
+{cl:1,id:"k-c20",n:"Çocuk 20–30 kg (alerji yok)",k:"çocuk augmentin es largopen tablet süspansiyon pediatrik",w:"Alerjisi olmayan 20–30 kg çocuk. 10 yaş üstünde tablet kullanılabilir.",rp:[["Augmentin 600 ES süspansiyon","1 kutu","S: 2×1"]],alt:[["10 yaş üstü: Augmentin 625 mg tablet","1 kutu","S: 2×1"],["10 yaş üstü: Largopen 500 mg","1 kutu","S: 2×1"]],red:["Augmentin 625 mg tablet genellikle günde 3 kez kullanılır; 2×1 düşük kalabilir","ES formu yüksek doz (90 mg/kg/gün) için tasarlanmıştır; 1 ölçek × 2 bu ağırlıkta 40–60 mg/kg/gün eder"],src:[]},
+{cl:1,id:"k-cpen",n:"Çocuk, penisilin alerjisi",k:"çocuk macrol klaritromisin süspansiyon alerji pediatrik",w:"Penisilin alerjisi olan çocuk; kiloya göre form seç.",rp:[["20 kg altı: Macrol 125 mg süspansiyon","1 kutu","S: 2×1"]],alt:[["20 kg üstü: Macrol 250 mg süspansiyon","1 kutu","S: 2×1"]],red:["Klaritromisin dozu 7,5 mg/kg, günde 2 kez. 1 ölçek 125 mg yaklaşık 17 kg'a, 250 mg yaklaşık 33 kg'a denk gelir; daha küçük çocukta ölçeği azalt"],src:[]},
+{cl:1,id:"k-tme",n:"Eklem ve kas rahatsızlığı (TME)",k:"muscoflex tiyokolşikosid tilcotil tenoksikam tme çene eklemi kas gevşetici",w:"Tilcotil özellikle TME rahatsızlığı olan hastalarda reçete edilen ağrı kesicidir.",rp:[["Muscoflex 4 mg veya 8 mg tablet","1 kutu","S: 4 mg ise 2×1, 8 mg ise 1×1"],["Tilcotil tablet","1 kutu","S: 2×1"]],red:["Tilcotil (tenoksikam) genellikle günde tek doz 20 mg kullanılır; 2×1 bunun iki katıdır, prospektüsle kontrol et","Tilcotil bir NSAİİ'dir: başka NSAİİ ile birlikte yazma, NSAİİ uyarıları geçerli","Tiyokolşikosid (Muscoflex) kısa süreli kullanılır; gebelik ve emzirmede yazma"],src:[]},
+{cl:1,id:"k-sinir",n:"Sinir zedelenmesi sonrası",k:"benexol b vitamini parestezi sinir hasarı",w:"Sinir zedelenmesi sonucu yazılacak reçete.",rp:[["Benexol tablet","1 kutu","S: 2×1"]],red:["Uzmana erken sevkin yerini tutmaz; bkz. Cerrahi → Sinir hasarı"],src:[]},
+{cl:1,id:"k-fungal",n:"Ağız içi fungal lezyonlar",k:"fungostatin nistatin mantar kandida pamukçuk",w:"Ağız içi fungal lezyonlarda.",rp:[["Fungostatin 100.000 IU/ml 50 ml süspansiyon","1 kutu","S: 4×1"]],red:["Varfarin veya statin kullanan hastada mikonazol yerine uygun seçenektir"],src:[]},
+{cl:1,id:"k-aft",n:"Aft ve ağız içi yaralar",k:"aftojel aft ülser yara",w:"Aft ve ağız içi yaralarda.",rp:[["Aftojel 5 g jel","1 kutu",""]],red:["Şablonda kullanım sıklığı yazılmamış","3 haftada iyileşmeyen ülserde biyopsi veya sevk düşün"],src:[]},
+{cl:1,id:"k-herpes",n:"Herpes labialis",k:"zovirax asiklovir uçuk herpes",w:"Dudak uçuğunda.",rp:[["Zovirax krem","1 kutu","S: 5×1"]],pt:["Kremi ilk belirtide başlayın."],red:[],src:[]},
+{id:"apse",n:"Dental apse (drenaja ek)",k:"antibiyotik amoksisilin largopen enfeksiyon şişlik",w:"Drenaja ek olarak; yalnızca drenaj sağlanamıyorsa ya da yayılan enfeksiyon veya sistemik tutulum varsa. Tek başına antibiyotik apse tedavisi değildir.",rp:[["Amoksisilin 500 mg kapsül","1 kutu (en az 15 kapsül)","S: 3×1, 8 saatte bir, 5 gün"]],pt:["İlaç bitmeden, 3. gün kontrole gelin.","Şişlik artarsa, yutmak veya nefes almak zorlaşırsa hemen acile başvurun."],red:["Penisilin alerjisinde yazma → ‘Penisilin alerjisinde apse’","Ağır enfeksiyonda yetişkin dozu iki katına çıkarılabilir: 1 g, günde 3 kez","Süre 3–5 gün; ideal olarak 3. günde değerlendir"],src:["sdAmox","kubAmox"]},
+{id:"apsepen",n:"Penisilin alerjisinde apse",k:"metronidazol flagyl antibiyotik alerji",w:"Antibiyotik gerektiren apsede hasta penisiline alerjikse, drenaja ek olarak.",rp:[["Metronidazol 500 mg film tablet","1 kutu (20 tablet)","S: 3×1, 8 saatte bir, 5 gün"]],pt:["Tedavi boyunca ve bittikten sonra en az 48 saat alkol almayın; şiddetli reaksiyon yapar.","İlaç bitmeden, 3. gün kontrole gelin."],red:["Varfarin kullanan hastaya yazma","SDCEP yetişkin dozu 400 mg × 3'tür. Türkiye'deki tablet 500 mg olduğu için 500 mg × 3 yazıldı; bu, Türkiye prospektüsündeki yetişkin günlük doz aralığı (1–1,5 g) içindedir."],src:["sdMet","kubMet"]},
+{id:"agri",n:"Çekim / cerrahi sonrası ağrı",k:"ibuprofen brufen analjezik ağrı kesici nsaii",w:"Hafif–orta şiddette ağrı; NSAİİ kullanmasına engel olmayan yetişkin.",rp:[["İbuprofen 400 mg tablet","1 kutu (en az 20 tablet)","S: 4×1, tok karnına, 5 gün"]],pt:["Yemekten sonra alın.","Bu ilaçla birlikte başka bir ağrı kesici-romatizma ilacı (aspirin, naproksen, diklofenak vb.) almayın."],red:["Aspirin veya NSAİİ'ye aşırı duyarlılık (astım, anjiyoödem, ürtiker dahil): yazma","Her gün düşük doz aspirin kullanan hastaya yazma","Peptik ülser öyküsü: yalnızca proton pompa inhibitörüyle birlikte","Yaşlı, gebe, emziren, böbrek/kalp/karaciğer hastası, antikoagülan kullanan: dikkatle","Antihipertansif kullananda en fazla 5 gün"],src:["sdIbu","sdCaut"]},
+{id:"agrisiddet",n:"Şiddetli ağrı (ibuprofen + parasetamol)",k:"ibuprofen parasetamol parol kombinasyon analjezik",w:"Tek ilaçla geçmeyen şiddetli ağrı; NSAİİ'ye engel olmayan yetişkin.",rp:[["İbuprofen 400 mg tablet","1 kutu (en az 20 tablet)","S: 4×1, tok karnına, 5 gün"],["Parasetamol 500 mg tablet","1 kutu (en az 40 tablet)","S: 4×2, 5 gün"]],pt:["İki ilacı aynı saatlerde birlikte alın; karışıklığı önler.","Parasetamol günde 8 tableti (4 g) geçmesin. Soğuk algınlığı ilaçlarında da parasetamol olabilir."],red:["İbuprofen uyarıları için ‘Çekim / cerrahi sonrası ağrı’ya bak","Gerekirse ibuprofen günde en fazla 2,4 g'a (600 mg × 4) çıkarılabilir"],src:["sdIbu","sdPara","sdCaut"]},
+{id:"parasetamol",n:"NSAİİ kullanamayan hasta",k:"parasetamol parol ülser astım gebelik böbrek antikoagülan",w:"Peptik ülser, NSAİİ ile kötüleşen astım, böbrek hastalığı, gebelik veya antikoagülan kullanımı gibi durumlarda.",rp:[["Parasetamol 500 mg tablet","1 kutu (en az 40 tablet)","S: 4×2, 5 gün"]],pt:["Günde 8 tableti geçmeyin; dozlar arasında en az 4 saat bırakın.","Başka parasetamollü ilaç (soğuk algınlığı ilaçları gibi) kullanmayın."],red:["Düşük kiloda ve karaciğer hastalığında doz azaltılır","Ağrısı geçmeyen hastada farkında olmadan aşırı doz riski yüksektir; kontrole çağır"],src:["sdPara","sdCaut"]},
+{id:"chx",n:"Klorheksidin gargara",k:"klorheksidin gargara antiseptik ağız bakımı",w:"Ağız hijyeninin zorlaştığı dönemler, ör. cerrahi sonrası veya ağrılı ağız ülserlerinde.",rp:[["Klorheksidin glukonat %0,2 gargara","1 şişe","S: 2×1, 10 ml ile 1 dakika çalkalayıp tükürün"]],pt:["Yutmayın.","Diş macunu gargaranın etkisini azaltır: fırçaladıktan sonra ağzınızı suyla çalkalayın ya da gargarayı başka bir saatte kullanın.","Uzun kullanımda dişlerde renklenme ve tat değişikliği olabilir."],red:["Klorheksidine aşırı duyarlılık öyküsünde yazma","Türkiye'de %0,12'lik ürünler de yaygın; miktar ve süreyi o ürünün prospektüsüne göre yaz"],src:["sdChx","chxSpc"]},
+{id:"kandida",n:"Oral kandidiyaz",k:"mikonazol daktarin mantar pamukçuk protez stomatit",w:"Hafif ve lokalize psödomembranöz veya eritematöz kandidiyaz.",rp:[["Mikonazol oral jel 20 mg/g","1 tüp","S: 4×1, yemekten sonra nohut büyüklüğünde sür"]],pt:["Jeli hemen yutmayın, ağızda olabildiğince uzun tutun.","Belirtiler geçtikten sonra 7 gün daha kullanın.","Protezinizi geceleri çıkarın ve temizleyin."],red:["Varfarin veya statin kullanan hastaya yazma: topikal kullanımda bile emilip etkileşir","Altta yatan nedeni araştır: inhaler steroid, diyabet, geniş spektrumlu antibiyotik, bağışıklık sorunu","Yaygın, tekrarlayan veya tedaviye yanıtsız enfeksiyonda hekime yönlendir"],src:["sdMic","sdCand","micSpc"]},
+{id:"endokardit",n:"Endokardit profilaksisi",k:"amoksisilin azitromisin profilaksi protez kapak",w:"Yalnızca en yüksek risk grubunda ve dişeti, periapikal bölge veya mukoza perforasyonu içeren işlemlerde. Bkz. Sistemik hasta → Endokardit profilaksisi.",rp:[["Amoksisilin 500 mg kapsül","1 kutu","S: İşlemden 30–60 dakika önce 4 kapsül birlikte (2 g), tek doz"]],alt:[["Penisilin alerjisinde: Azitromisin 500 mg tablet","1 kutu","S: İşlemden 30–60 dakika önce 1 tablet, tek doz"]],pt:["İlacı işlemden 30–60 dakika önce alın."],red:["Çocukta doz kiloya göre: amoksisilin 50 mg/kg, azitromisin 15 mg/kg","Klindamisin 2021 AHA güncellemesinde artık önerilmiyor","Hastanın kardiyoloğunun önerisine uy"],src:["aha","ahaCard","kubAmox"]},
+{id:"cocuk",n:"Çocuk dozları (ağrı ve apse)",k:"çocuk pediatrik şurup süspansiyon ibuprofen parasetamol amoksisilin metronidazol",w:"Yaşa göre dozlar. Yaşına göre çok zayıf veya kilolu çocukta kiloya göre hesapla. ml değerleri belirtilen süspansiyon içindir.",tbl:[{h:"İbuprofen süspansiyon 100 mg/5 ml (tok karnına)",rows:[["6–11 ay","50 mg = 2,5 ml","Günde 4 kez"],["1–3 yaş","100 mg = 5 ml","Günde 3 kez"],["4–6 yaş","150 mg = 7,5 ml","Günde 3 kez"],["7–9 yaş","200 mg = 10 ml","Günde 3 kez"],["10–11 yaş","300 mg = 15 ml","Günde 3 kez"],["12–17 yaş","300–400 mg","Günde 4 kez"]],note:"Günlük en fazla 30 mg/kg; 7 yaş üstünde en fazla 2,4 g."},{h:"Parasetamol süspansiyon (günde 4 kez, 24 saatte en fazla 4 doz)",rows:[["6–23 ay","120 mg = 5 ml","120 mg/5 ml şuruptan"],["2–3 yaş","180 mg = 7,5 ml","120 mg/5 ml şuruptan"],["4–5 yaş","240 mg = 10 ml","120 mg/5 ml şuruptan"],["6–7 yaş","250 mg = 5 ml","250 mg/5 ml şuruptan"],["8–9 yaş","375 mg = 7,5 ml","250 mg/5 ml şuruptan"],["10–11 yaş","500 mg = 10 ml","250 mg/5 ml şuruptan"],["12–15 yaş","480–750 mg",""],["16–17 yaş","500 mg – 1 g",""]]},{h:"Amoksisilin süspansiyon 250 mg/5 ml (günde 3 kez, 5 gün)",rows:[["6–11 ay","125 mg = 2,5 ml",""],["1–4 yaş","250 mg = 5 ml",""],["5–17 yaş","500 mg = 10 ml",""]],note:"Ağır enfeksiyonda 6 ay–11 yaş: 30 mg/kg'a kadar (doz başına en fazla 1 g), günde 3 kez. 12–17 yaşta doz iki katına çıkarılabilir."},{h:"Metronidazol süspansiyon 125 mg/5 ml (penisilin alerjisi)",rows:[["1–2 yaş","50 mg = 2 ml","Günde 3 kez"],["3–6 yaş","100 mg = 4 ml","Günde 2 kez"],["7–9 yaş","100 mg = 4 ml","Günde 3 kez"],["10–17 yaş","200 mg = 8 ml","Günde 3 kez"]],note:"1 yaşın altında ruhsatlı değildir."}],red:["Şişedeki konsantrasyon farklıysa ml'yi yeniden hesapla","Çocuklarda aspirin kullanılmaz","Antibiyotik yalnızca drenaja ek ve yayılan enfeksiyon veya sistemik tutulumda"],src:["sdIbu","sdPara","sdAmox","sdMet"]}
+];
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>s.toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i");
+let fav=[];try{fav=JSON.parse(localStorage.getItem("dk-fav")||"[]")}catch(e){}
+const saveFav=()=>{try{localStorage.setItem("dk-fav",JSON.stringify(fav))}catch(e){}};
+let tab="home",cat="cer";
+const view=$("view"),hdr=$("hdr"),hdrHome=hdr.innerHTML;
+const catName=id=>CATS.find(c=>c.id===id).n;
+
+const row=t=>`<button class="row" data-open="${t.id}"><span class="t"><b>${esc(t.n)}</b><small>${esc(catName(t.c))}</small></span>${t.e?'<span class="tag acil">Acil</span>':''}${fav.includes(t.id)?'<span class="tag">♥</span>':''}</button>`;
+const srcHtml=ids=>ids.length?`<p class="src"><b>Kaynaklar:</b><br>${ids.map(i=>`<a href="${SRC[i].u}" target="_blank" rel="noopener">${esc(SRC[i].t)}</a>`).join("<br>")}</p>`:`<p class="src">Genel klinik pratik özeti; yerel kılavuzlarla doğrula.</p>`;
+const note=`<p class="note">Bu uygulama bir prototiptir ve klinik karar desteği amaçlıdır. İçerik ağırlıklı olarak İngiltere (SDCEP, Resuscitation Council UK) ve ABD (AHA, ADA) kılavuzlarından derlenmiştir. Türkiye'deki ürün formları, prospektüsler ve güncel ulusal kılavuzlar esastır. Acil numara: 112.</p>`;
+
+function setHeader(back){
+ if(!back){hdr.innerHTML=hdrHome;const q=$("q");q.value=qv;q.addEventListener("input",onQ);return}
+ hdr.innerHTML=`<button class="back" id="bk"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M15 5l-7 7 7 7"/></svg>Geri</button>`;
+ $("bk").onclick=()=>{history.length>1&&location.hash?history.back():go("")};
+}
+let qv="";
+function onQ(e){qv=e.target.value;tab="home";paintNav();renderHome()}
+
+function renderHome(){
+ const q=norm(qv.trim());
+ if(q){
+  const hits=T.filter(t=>norm(t.n+" "+t.k+" "+t.s+" "+catName(t.c)).includes(q));
+  const rh=RX.filter(r=>norm(r.n+" "+r.k+" "+r.w+" reçete").includes(q));
+  view.innerHTML=`<h2>${hits.length+rh.length} sonuç</h2><div class="list">${hits.map(row).join("")+rh.map(rxRow).join("")||'<p class="empty">Sonuç yok. Başka bir kelime dene.</p>'}</div>`+note;
+  return;
+ }
+ view.innerHTML=`<div class="cats">${CATS.map(c=>`<button class="cat${c.id===cat?' on':''}" data-cat="${c.id}"><b>${c.n}</b><span>${c.d}</span></button>`).join("")}</div>
+ <h2>${esc(catName(cat))}</h2><div class="list">${T.filter(t=>t.c===cat).map(row).join("")}</div>`+note;
+}
+
+function renderAcil(){
+ view.innerHTML=`<a class="call" href="tel:112">112'yi ara</a><p class="src" style="margin-top:-8px">Bağlantı açılmazsa telefondan 112'yi tuşla.</p>
+ <div class="sos-grid">${T.filter(t=>t.c==="acil").map(t=>`<button data-open="${t.id}"><b>${esc(t.n)}</b><small>${esc(t.s.split(";")[0].split(".")[0])}</small></button>`).join("")}</div>
+ <div class="box mint"><h3>Her acilde ortak</h3><ul><li>İşlemi durdur, ağızdaki her şeyi çıkar.</li><li>ABCDE ile değerlendir, yardım çağır.</li><li>%100 oksijen, 15 L/dk.</li><li>Gerekirse 112, temel yaşam desteği, OED.</li></ul></div>`+note;
+}
+
+function calc(){
+ const kg=parseFloat($("kg").value),a=LA.find(x=>x.id===$("ag").value),cv=parseFloat($("cv").value);
+ const ped=$("ped").checked;
+ if(!(kg>0)||!a){$("rmg").textContent="–";$("rca").textContent="–";$("rinfo").textContent="Kiloyu gir.";return}
+ const perKg=(ped&&a.id==="art4")?5:a.k;
+ const mg=Math.min(perKg*kg,a.max);
+ const ml=mg/a.c, ca=Math.floor(ml/cv*10)/10;
+ $("rmg").textContent=Math.floor(mg)+" mg";
+ $("rca").textContent=ca.toLocaleString("tr");
+ $("rinfo").textContent=`${a.n}: ${String(perKg).replace(".",",")} mg/kg, mutlak üst sınır ${a.max} mg. ${a.c} mg/ml → en fazla ${(Math.floor(ml*10)/10).toFixed(1).replace(".",",")} ml.`+(perKg*kg>a.max?" Mutlak üst sınıra ulaşıldı.":"");
+ try{localStorage.setItem("dk-la",JSON.stringify({kg:$("kg").value,ag:$("ag").value,cv:$("cv").value}))}catch(e){}
+}
+
+function renderIlac(){
+ let p={kg:"70",ag:"art4",cv:"1.7"};try{Object.assign(p,JSON.parse(localStorage.getItem("dk-la")||"{}"))}catch(e){}
+ view.innerHTML=`<section class="calc"><h2>LA maksimum doz</h2>
+ <div class="f"><label class="w">Hasta kilosu (kg)<input id="kg" type="number" inputmode="decimal" min="1" max="200" value="${esc(p.kg)}"></label>
+ <label>Anestezik<select id="ag">${LA.map(a=>`<option value="${a.id}"${a.id===p.ag?" selected":""}>${a.n}</option>`).join("")}</select></label>
+ <label>Karpül hacmi<select id="cv">${["1.7","1.8","2.2"].map(v=>`<option value="${v}"${v===p.cv?" selected":""}>${v.replace(".",",")} ml</option>`).join("")}</select></label>
+ <label class="w" style="flex-direction:row;align-items:center;gap:10px;min-height:44px"><input id="ped" type="checkbox" style="width:22px;height:22px">Çocuk hasta (artikain 5 mg/kg)</label></div>
+ <div class="res"><div><b id="rmg">–</b><small>En fazla toplam doz</small></div><div><b id="rca">–</b><small>En fazla karpül</small></div></div>
+ <p class="src" id="rinfo" style="margin:10px 0 0"></p>
+ <p class="src" style="margin:6px 0 0">Değerler üst sınırdır, hedef değil: en düşük etkili dozu kullan. Sınırlar ülkeden ülkeye değişir; bazı kaynaklar lidokain için daha düşük (4,4 mg/kg) sınır kullanır. Çocuklarda, yaşlılarda, karaciğer ve kalp hastalarında azalt. Kaynaklar: <a href="${SRC.la.u}" target="_blank" rel="noopener">Int Dent J 2021</a>, <a href="${SRC.iapd.u}" target="_blank" rel="noopener">IAPD 2022</a>.</p></section>
+ ${DRUG.map(d=>`<section class="sec"><h2>${esc(d.h)}</h2><p class="src">${esc(d.note)}</p>${d.rows.map(r=>`<div class="dose"><b>${esc(r[0])}</b><span>${esc(r[1])}</span>${r[2]?`<small>${esc(r[2])}</small>`:""}</div>`).join("")}${d.src.length?srcHtml(d.src):""}</section>`).join("")}
+ <section class="sec"><h2>Diğer doz tabloları</h2><div class="list">${["endokardit","anafilaksi","hipoglisemi","epilepsi"].map(id=>row(T.find(t=>t.id===id))).join("")}</div></section>`+note;
+ ["kg","ag","cv","ped"].forEach(i=>$(i).addEventListener("input",calc));
+ calc();
+}
+
+function renderFav(){
+ const f=T.filter(t=>fav.includes(t.id));
+ view.innerHTML=`<h2>Favoriler</h2>`+(f.length?`<div class="list">${f.map(row).join("")}</div>`:`<p class="empty">Henüz favori yok. Bir konuyu açıp ‘Favorilere ekle’ye dokun.</p>`)+note;
+}
+
+function renderTopic(t){
+ const isF=fav.includes(t.id);
+ view.innerHTML=`<article class="det"><span class="tag${t.e?" acil":""}">${esc(catName(t.c))}</span><h2>${esc(t.n)}</h2><p class="sum">${esc(t.s)}</p>
+ ${t.e?'<a class="call" href="tel:112">112\'yi ara</a>':""}
+ <div class="bar"><button class="btn${isF?" fav-on":""}" id="fv">${isF?"Favorilerde ♥":"Favorilere ekle"}</button></div>
+ ${t.groups?t.groups.map((g,i)=>`<div class="box ${i===2&&t.id==="kanamarisk"?"red":"mint"}"><h3>${esc(g[0])}</h3><ul>${g[1].map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`).join(""):""}
+ ${t.steps.length?`<ol class="steps">${t.steps.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>`:""}
+ ${t.doses?`<h3 style="margin:6px 0 4px">${esc(t.dh||"Dozlar")}</h3>${t.doses.map(r=>`<div class="dose"><b>${esc(r[0])}</b><span>${esc(r[1])}</span>${r[2]?`<small>${esc(r[2])}</small>`:""}</div>`).join("")}<div style="height:16px"></div>`:""}
+ ${t.red.length?`<div class="box red"><h3>Dikkat</h3><ul>${t.red.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
+ ${t.tip?`<div class="box mint"><h3>Not</h3><p style="margin:0">${esc(t.tip)}</p></div>`:""}
+ ${srcHtml(t.src)}</article>`+note;
+ $("fv").onclick=()=>{fav=fav.includes(t.id)?fav.filter(x=>x!==t.id):[...fav,t.id];saveFav();renderTopic(t)};
+}
+
+const rxRow=r=>`<button class="row" data-open="r-${r.id}"><span class="t"><b>${esc(r.n)}</b><small>${r.cl?"Klinik reçetesi":"Örnek reçete"}</small></span></button>`;
+const rxLine=x=>`${x[0]}, ${x[1]}`+(x[2]?`\n   ${x[2]}`:"");
+function rxText(r){return "Rp/\n"+r.rp.map((x,i)=>(i+1)+") "+rxLine(x)).join("\n")+(r.alt?"\n\nveya\n"+r.alt.map(rxLine).join("\n"):"")}
+function renderRec(){
+ view.innerHTML=`<h2>Örnek reçeteler</h2><p class="src" style="margin-top:-4px">Hazır şablonlardır. Hastanın alerjilerine, kullandığı ilaçlara, böbrek ve karaciğer durumuna, gebelik ve emzirmeye göre uyarla. Piyasadaki form ve kutu içeriğini kontrol et.</p><h2 style="margin-top:18px">Klinik reçeteleri</h2><div class="list">${RX.filter(r=>r.cl).map(rxRow).join("")}</div><h2 style="margin-top:24px">Kılavuz örnekleri</h2><div class="list">${RX.filter(r=>!r.cl).map(rxRow).join("")}</div>`+note;
+}
+function renderRecipe(r){
+ const li=x=>`<li><b>${esc(x[0])}</b><span>${esc(x[1])}</span><em>${esc(x[2])}</em></li>`;
+ view.innerHTML=`<article class="det"><span class="tag">${r.cl?"Klinik reçetesi":"Örnek reçete"}</span><h2>${esc(r.n)}</h2><p class="sum">${esc(r.w)}</p>
+ ${r.rp?`<div class="rx"><div class="rxh">Rp/</div><ol>${r.rp.map(li).join("")}</ol>${r.alt?`<div class="rxh" style="font-size:17px">veya</div><ol>${r.alt.map(li).join("")}</ol>`:""}<button class="btn" id="cp">Reçeteyi kopyala</button></div>`:""}
+ ${r.tbl?r.tbl.map(g=>`<section class="sec"><h3 style="margin:6px 0 4px">${esc(g.h)}</h3>${g.rows.map(x=>`<div class="dose"><b>${esc(x[0])}</b><span>${esc(x[1])}</span>${x[2]?`<small>${esc(x[2])}</small>`:""}</div>`).join("")}${g.note?`<p class="src" style="margin:8px 0 0">${esc(g.note)}</p>`:""}</section>`).join(""):""}
+ ${r.pt&&r.pt.length?`<div class="box mint"><h3>Hastaya söyle</h3><ul>${r.pt.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
+ ${r.red.length?`<div class="box red"><h3>${r.cl?"Kontrol et":"Dikkat"}</h3><ul>${r.red.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
+ ${r.cl?'<p class="src">Kliniğin reçete şablonundan aktarıldı. Dozları prospektüsle kontrol et.</p>':srcHtml(r.src)}</article>`+note;
+ const cp=$("cp");
+ if(cp)cp.onclick=async()=>{const txt=rxText(r);let ok=false;
+  try{await navigator.clipboard.writeText(txt);ok=true}catch(e){try{const ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();ok=document.execCommand("copy");ta.remove()}catch(e2){}}
+  cp.textContent=ok?"Kopyalandı ✓":"Kopyalanamadı";setTimeout(()=>{cp.textContent="Reçeteyi kopyala"},2000)};
+}
+
+/* ---------- VAKALAR (fotoğraflar yalnızca bu cihazda, IndexedDB) ---------- */
+const VC=["Protez","Estetik / lamina","Restoratif","Endodonti","Cerrahi","İmplant","Periodontoloji","Ortodonti","Diğer"];
+let dbp=null,urls=[],vFilter="";
+let DL=null;try{window.claude&&window.claude.use&&window.claude.use("downloads").then(d=>{DL=d}).catch(()=>{})}catch(e){}
+const freeUrls=()=>{urls.forEach(x=>URL.revokeObjectURL(x));urls=[]};
+const ou=b=>{const x=URL.createObjectURL(b);urls.push(x);return x};
+function db(){if(!dbp)dbp=new Promise((res,rej)=>{try{const r=indexedDB.open("berke-vakalar",1);r.onupgradeneeded=()=>r.result.createObjectStore("v",{keyPath:"id"});r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}});return dbp}
+async function st(mode,fn){const d=await db();return new Promise((res,rej)=>{const tx=d.transaction("v",mode);const q=fn(tx.objectStore("v"));let out;if(q)q.onsuccess=()=>{out=q.result};tx.oncomplete=()=>res(out);tx.onerror=()=>rej(tx.error);tx.onabort=()=>rej(tx.error)})}
+const vAll=async()=>((await st("readonly",s=>s.getAll()))||[]).sort((a,b)=>(b.date||"").localeCompare(a.date||"")||b.t-a.t);
+const vGet=id=>st("readonly",s=>s.get(id));
+const vPut=v=>st("readwrite",s=>{s.put(v)});
+const vDel=id=>st("readwrite",s=>{s.delete(id)});
+const SEED=[["s5","Üst çene protetik rehabilitasyon","Protez","v5",1000,562],["s1","Şeffaf plak tedavisi","Ortodonti","v1",450,200],["s2","Diastema kapatma – üst ve alt ark","Estetik / lamina","v2",1000,505],["s3","Eski restorasyonların yenilenmesi","Protez","v3",720,400],["s4","Ön bölge diş eksikliği","Protez","v4",1000,500]];
+async function vSeed(){
+ try{if(!localStorage.getItem("dk-seed2")){const o=await vGet("s1");if(o&&o.title==="Kırık ön diş ve renk düzeltme"){o.title="Şeffaf plak tedavisi";o.cat="Ortodonti";await vPut(o)}localStorage.setItem("dk-seed2","1")}}catch(e){}
+ let done;try{done=JSON.parse(localStorage.getItem("dk-seeds")||"null");if(!Array.isArray(done))done=localStorage.getItem("dk-seed1")?["s1","s2","s3","s4"]:[]}catch(e){return}
+ for(const [id,title,cat,f,w,h] of SEED){
+  if(done.includes(id))continue;
+  done.push(id);
+  if(await vGet(id)){try{localStorage.setItem("dk-seeds",JSON.stringify(done))}catch(e){}continue}
+  const g=async n=>{const r=await fetch(f+"-"+n+".jpg");if(!r.ok)throw 0;return r.blob()};
+  await vPut({id,title,date:"",cat,teeth:"",notes:"",before:await g("once"),after:await g("sonra"),bw:w,bh:h,aw:w,ah:h,t:SEED.length-SEED.findIndex(x=>x[0]===id)});
+  try{localStorage.setItem("dk-seeds",JSON.stringify(done))}catch(e){}
+ }
+}
+const today=()=>{const d=new Date();return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)};
+const fdate=s=>s?new Date(s+"T12:00").toLocaleDateString("tr",{day:"numeric",month:"long",year:"numeric"}):"";
+async function shrink(file){
+ let src;
+ try{src=await createImageBitmap(file,{imageOrientation:"from-image"})}
+ catch(e){src=await new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=()=>rej(new Error("img"));i.src=ou(file)})}
+ const W=src.width||src.naturalWidth,H=src.height||src.naturalHeight,k=Math.min(1,1600/Math.max(W,H));
+ const c=document.createElement("canvas");c.width=Math.round(W*k);c.height=Math.round(H*k);
+ c.getContext("2d").drawImage(src,0,0,c.width,c.height);
+ const blob=await new Promise(r=>c.toBlob(r,"image/jpeg",.85));
+ if(!blob)throw new Error("blob");
+ return {blob,w:c.width,h:c.height};
+}
+const noDb=`<p class="empty">Bu tarayıcı fotoğrafları kaydetmeye izin vermiyor. Uygulamayı Chrome'da açıp tekrar dene.</p>`;
+
+async function renderVaka(){
+ freeUrls();
+ view.innerHTML=`<h2>Vakalar</h2><p class="src" style="margin-top:-4px">Önce–sonra fotoğrafların yalnızca bu telefonda saklanır, internete yüklenmez. Telefon değiştirmeden veya tarayıcı verilerini silmeden önce <b>Yedekle</b>'ye dokun.</p>
+ <div class="bar"><button class="btn pri" data-open="v-new">+ Yeni vaka</button><button class="btn" id="vexp">Yedekle</button><label class="btn" style="display:inline-flex;align-items:center;cursor:pointer">Yedeği yükle<input type="file" id="vimp" accept=".json,application/json" style="position:absolute;width:1px;height:1px;opacity:0"></label></div>
+ <p class="vmsg" id="vmsg"></p><div id="vl"><p class="empty">Yükleniyor…</p></div>`+note;
+ $("vexp").onclick=vExport;$("vimp").onchange=vImport;
+ try{await vSeed()}catch(e){}
+ let list;try{list=await vAll()}catch(e){if($("vl"))$("vl").innerHTML=noDb;return}
+ const vl=$("vl");if(!vl)return;
+ if(!list.length){vl.innerHTML=`<p class="empty">Henüz vaka yok. <b>+ Yeni vaka</b>'ya dokunup tedavi öncesi ve sonrası fotoğraflarını ekle.</p>`;return}
+ const cats=VC.filter(c=>list.some(v=>v.cat===c));
+ if(vFilter&&!cats.includes(vFilter))vFilter="";
+ const shown=vFilter?list.filter(v=>v.cat===vFilter):list;
+ const pic=(b,l)=>`<div>${b?`<img src="${ou(b)}" alt="">`:"Fotoğraf yok"}<i>${l}</i></div>`;
+ vl.innerHTML=(cats.length>1?`<div class="chips"><button data-vf=""${vFilter?"":' class="on"'}>Tümü (${list.length})</button>${cats.map(c=>`<button data-vf="${esc(c)}"${c===vFilter?' class="on"':""}>${esc(c)}</button>`).join("")}</div>`:"")+
+ `<div class="vgrid">${shown.map(v=>`<button class="vcard" data-open="v-edit-${v.id}"><div class="ba">${pic(v.before,"Önce")}${pic(v.after,"Sonra")}</div><div class="vt"><b>${esc(v.title)}</b><small>${esc([v.cat,v.teeth&&("Diş "+v.teeth),fdate(v.date)].filter(Boolean).join(" · "))}</small></div></button>`).join("")}</div>`;
+ vl.querySelectorAll("[data-vf]").forEach(b=>b.onclick=()=>{vFilter=b.dataset.vf;renderVaka()});
+}
+
+async function renderCase(id){
+ freeUrls();
+ let v;try{v=await vGet(id)}catch(e){view.innerHTML=noDb;return}
+ if(!v){view.innerHTML=`<p class="empty">Bu vaka bulunamadı. Silinmiş olabilir.</p>`;return}
+ const B=v.before&&ou(v.before),A=v.after&&ou(v.after),both=B&&A;
+ const ar=both?`${v.bw}/${v.bh}`:"";
+ view.innerHTML=`<article class="det"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span class="tag">${esc(v.cat||"Vaka")}</span><button class="btn pri" data-open="v-edit-${v.id}">✎ Düzenle</button></div><h2>${esc(v.title)}</h2><p class="src" style="margin:-2px 0 14px">${esc([v.teeth&&("Diş "+v.teeth),fdate(v.date)].filter(Boolean).join(" · "))}</p>
+ ${both?`<div class="bar"><button class="btn fav-on" id="m1">Kaydırarak karşılaştır</button><button class="btn" id="m2">Alt alta</button></div>
+ <div id="cmpw"><div class="cmp" id="cmp" style="aspect-ratio:${ar}"><img src="${A}" alt="Tedavi sonrası"><img src="${B}" alt="Tedavi öncesi" id="cb"><span class="lb" style="left:10px">Önce</span><span class="lb" style="right:10px">Sonra</span><div class="hd" id="hd"></div></div><p class="src" style="margin:0 0 16px">Çizgiyi sağa sola kaydır. Düzenlemek için fotoğrafa dokun.</p></div>`:""}
+ <div class="side" id="side"${both?' hidden':""}>${B?`<figure data-open="v-edit-${v.id}" style="cursor:pointer"><img src="${B}" alt="Tedavi öncesi"><figcaption>Önce</figcaption></figure>`:""}${A?`<figure data-open="v-edit-${v.id}" style="cursor:pointer"><img src="${A}" alt="Tedavi sonrası"><figcaption>Sonra</figcaption></figure>`:""}</div>
+ ${!A?`<div class="box mint"><p style="margin:0">Tedavi sonrası fotoğrafı henüz eklenmemiş. <b>Düzenle</b>'den ekleyebilirsin.</p></div>`:""}
+ ${v.notes?`<div class="box mint"><h3>Notlar</h3><p style="margin:0;white-space:pre-wrap">${esc(v.notes)}</p></div>`:""}
+ <div class="bar"><button class="btn" data-open="v-edit-${v.id}">Düzenle</button><button class="btn del" id="vdel">Vakayı sil</button></div></article>`;
+ if(both){
+  const cmp=$("cmp"),cb=$("cb"),hd=$("hd");
+  const set=p=>{p=Math.max(0,Math.min(100,p));cb.style.clipPath=`inset(0 ${100-p}% 0 0)`;hd.style.left=p+"%"};set(50);
+  let drag=false;const at=e=>{const r=cmp.getBoundingClientRect();set((e.clientX-r.left)/r.width*100)};
+  let sx=0,sy=0,stt=0;cmp.addEventListener("pointerdown",e=>{sx=e.clientX;sy=e.clientY;stt=Date.now();drag=true;try{cmp.setPointerCapture(e.pointerId)}catch(x){}at(e)});
+  cmp.addEventListener("pointermove",e=>{if(drag)at(e)});
+  cmp.addEventListener("pointerup",e=>{drag=false;if(Math.abs(e.clientX-sx)<8&&Math.abs(e.clientY-sy)<8&&Date.now()-stt<350)go("v-edit-"+v.id)});cmp.addEventListener("pointercancel",()=>{drag=false});
+  $("m1").onclick=()=>{$("cmpw").hidden=false;$("side").hidden=true;$("m1").classList.add("fav-on");$("m2").classList.remove("fav-on")};
+  $("m2").onclick=()=>{$("cmpw").hidden=true;$("side").hidden=false;$("m2").classList.add("fav-on");$("m1").classList.remove("fav-on")};
+ }
+ let armed=0;$("vdel").onclick=async()=>{
+  const b=$("vdel");
+  if(Date.now()-armed>4000){armed=Date.now();b.textContent="Emin misin? Silmek için tekrar dokun";setTimeout(()=>{if(b.isConnected&&Date.now()-armed>=4000)b.textContent="Vakayı sil"},4100);return}
+  try{await vDel(v.id);history.replaceState(null,"","#vaka");route()}catch(e){b.textContent="Silinemedi"}
+ };
+}
+
+async function renderVForm(id){
+ freeUrls();
+ let v={id:"c"+Date.now().toString(36),title:"",date:today(),cat:"",teeth:"",notes:"",before:null,after:null,bw:0,bh:0,aw:0,ah:0,t:Date.now()};
+ if(id){try{const o=await vGet(id);if(o)v=o;else{view.innerHTML=`<p class="empty">Bu vaka bulunamadı.</p>`;return}}catch(e){view.innerHTML=noDb;return}}
+ const slot=(k,l)=>`<label class="pick" id="p-${k}">${v[k]?`<img src="${ou(v[k])}" alt=""><button type="button" class="x" data-rm="${k}">Kaldır</button>`:""}<span><b>${l}</b>Fotoğraf çek veya galeriden seç</span><input type="file" accept="image/*" data-ph="${k}" aria-label="${l} fotoğrafı"></label>`;
+ view.innerHTML=`<article class="det"><h2>${id?"Vakayı düzenle":"Yeni vaka"}</h2>${id&&v.before&&v.after?`<div class="bar" style="margin-top:-6px"><button type="button" class="btn" data-open="v-${v.id}">Önce/sonra karşılaştır</button></div>`:""}
+ <form class="vf" id="vf">
+ <div class="ph">${slot("before","Önce")}${slot("after","Sonra")}</div>
+ <p class="src" style="margin:0">Sonrası fotoğrafını tedavi bitince de ekleyebilirsin. Karşılaştırma için iki fotoğrafı aynı açı ve mesafeden çek.</p>
+ <label>Vaka adı<input id="vt" required maxlength="80" placeholder="ör. Üst ön 4 lamina" value="${esc(v.title)}"></label>
+ <label>Tedavi türü<select id="vc"><option value="">Seç</option>${VC.map(c=>`<option${c===v.cat?" selected":""}>${esc(c)}</option>`).join("")}</select></label>
+ <div class="f"><label>Tarih<input id="vd" type="date" value="${esc(v.date)}"></label><label>Diş no<input id="vn" maxlength="40" placeholder="ör. 11, 12, 21, 22" value="${esc(v.teeth)}"></label></div>
+ <label>Notlar<textarea id="vno" placeholder="Kullanılan materyal, renk, seans sayısı…">${esc(v.notes)}</textarea></label>
+ <p class="src" style="margin:0">Hasta adını yazma; fotoğraflarda yüz görünmesin. Fotoğrafları paylaşacaksan hastanın onayını al.</p>
+ <p class="vmsg" id="fmsg"></p>
+ <div class="bar"><button class="btn pri" type="submit" id="vsv">Kaydet</button><button class="btn" type="button" id="vcn">Vazgeç</button></div></form></article>`;
+ const msg=t=>{const m=$("fmsg");if(m)m.textContent=t};
+ view.querySelectorAll("[data-ph]").forEach(inp=>inp.onchange=async()=>{
+  const f=inp.files&&inp.files[0];if(!f)return;const k=inp.dataset.ph;msg("Fotoğraf hazırlanıyor…");
+  try{const r=await shrink(f);v[k]=r.blob;v[k==="before"?"bw":"aw"]=r.w;v[k==="before"?"bh":"ah"]=r.h;
+   const p=$("p-"+k);p.querySelectorAll("img,.x").forEach(x=>x.remove());p.insertAdjacentHTML("afterbegin",`<img src="${ou(r.blob)}" alt=""><button type="button" class="x" data-rm="${k}">Kaldır</button>`);msg("")}
+  catch(e){msg("Bu fotoğraf açılamadı. Başka bir fotoğraf dene.")}
+  inp.value="";
+ });
+ view.querySelector(".ph").addEventListener("click",e=>{const x=e.target.closest("[data-rm]");if(!x)return;e.preventDefault();e.stopPropagation();const k=x.dataset.rm;v[k]=null;const p=$("p-"+k);p.querySelectorAll("img,.x").forEach(n=>n.remove())},true);
+ $("vcn").onclick=()=>history.back();
+ $("vf").onsubmit=async e=>{e.preventDefault();
+  v.title=$("vt").value.trim();if(!v.title){msg("Vakaya bir ad ver.");return}
+  if(!v.before&&!v.after){msg("En az bir fotoğraf ekle.");return}
+  v.cat=$("vc").value;v.date=$("vd").value;v.teeth=$("vn").value.trim();v.notes=$("vno").value.trim();
+  $("vsv").disabled=true;msg("Kaydediliyor…");
+  try{await vPut(v);history.replaceState(null,"","#v-"+v.id);route()}
+  catch(err){$("vsv").disabled=false;msg(err&&err.name==="QuotaExceededError"?"Telefonda yer kalmadı; bazı eski vakaları sil veya yedekleyip temizle.":"Kaydedilemedi. Tekrar dene.")}
+ };
+}
+
+const b2d=b=>new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=()=>rej(r.error);r.readAsDataURL(b)});
+const d2b=d=>{const [h,s]=d.split(",");const bin=atob(s);const u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return new Blob([u],{type:(h.match(/:(.*?);/)||[])[1]||"image/jpeg"})};
+async function vExport(){
+ const m=$("vmsg");m.textContent="Yedek hazırlanıyor…";
+ try{const list=await vAll();if(!list.length){m.textContent="Yedeklenecek vaka yok.";return}
+  const out=[];for(const v of list)out.push({...v,before:v.before&&await b2d(v.before),after:v.after&&await b2d(v.after)});
+  const name="Berkenin-Disi-vakalar-"+today()+".json";
+  const file=new File([JSON.stringify({app:"berkenin-disi-vakalar",v:1,cases:out})],name,{type:"application/json"});
+  if(DL){try{await DL.save({filename:name,data:await file.text()});m.textContent="Yedek kaydedildi: "+name;return}catch(e){}}
+  if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],title:name});m.textContent="Yedek dosyası hazır.";return}catch(e){if(e.name==="AbortError"){m.textContent="";return}}}
+  m.textContent="Yedek dosyası kaydedilemedi. Uygulamayı Claude'da açıkken tekrar dene.";
+ }catch(e){m.textContent="Yedek alınamadı."}
+}
+async function vImport(e){
+ const f=e.target.files&&e.target.files[0],m=$("vmsg");if(!f)return;m.textContent="Yedek yükleniyor…";
+ try{const j=JSON.parse(await f.text());if(j.app!=="berkenin-disi-vakalar"||!Array.isArray(j.cases))throw 0;
+  let n=0;for(const c of j.cases){if(!c||!c.id)continue;await vPut({...c,before:c.before?d2b(c.before):null,after:c.after?d2b(c.after):null});n++}
+  renderVaka().then(()=>{const mm=$("vmsg");if(mm)mm.textContent=n+" vaka yüklendi."});
+ }catch(err){m.textContent="Bu dosya bir vaka yedeği değil."}
+}
+
+/* ---------- GÜLÜŞ TASARIMI ---------- */
+let G={img:null,blob:null,w:0,h:0,pts:null,zoom:1,show:true,view:null,s:1,drag:null,off:null,raf:0,ro:0,txt:"",o:{r:.618,wh:78,shape:"oval",fill:1,op:55,face:1,mm:8.5,mode:"real",wt:60,ven:1,shade:"A1"}};
+try{Object.assign(G.o,JSON.parse(localStorage.getItem("dk-gulus")||"{}"))}catch(e){}
+let gStream=null,gFacing="user";
+const stopCam=()=>{if(gStream){gStream.getTracks().forEach(t=>t.stop());gStream=null}};
+const HC={p1:"#ffd400",p2:"#ffd400",f:"#4fc3f7",m:"#ffffff",k:"#ff4f9a",cl:"#3ddc84",cr:"#3ddc84",ut:"#3ddc84",lb:"#3ddc84"};
+const hKeys=()=>(G.hideH||!G.fine)?[]:G.o.mode==="real"?["m","k","cl","ut","cr","lb"]:G.o.face?["p1","p2","f","m","k"]:["m","k"];
+const camGuide=`<svg viewBox="0 0 300 400" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="150" cy="190" rx="92" ry="128" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="6 6" opacity=".8"/><path d="M150 40V370" stroke="#4fc3f7" stroke-width="1.5" stroke-dasharray="4 5"/><path d="M40 160H260" stroke="#ffd400" stroke-width="1.5" stroke-dasharray="4 5"/><path d="M105 258Q150 290 195 258" fill="none" stroke="#ff4f9a" stroke-width="2"/><text x="44" y="153" fill="#ffd400" font-size="11" font-family="system-ui">göz hizası</text><text x="155" y="52" fill="#4fc3f7" font-size="11" font-family="system-ui">orta hat</text></svg>`;
+
+function renderGulus(){stopCam();if(G.img)renderGEdit();else renderGCam()}
+function renderGCam(){
+ view.innerHTML=`<article class="det"><h2>Gülüş tasarımı</h2><p class="sum">Hastanın gülümseme fotoğrafını yükle; uygulama dişleri ve dudakları kendisi bulup gülüş tasarımını otomatik yapar.</p>
+ <div class="bar"><label class="btn pri gfl">Fotoğraf yükle<input type="file" accept="image/*" data-gf></label></div>
+ <p class="src">En iyi sonuç için yüze dik çekilmiş, üst dişlerin net göründüğü bir gülümseme fotoğrafı seç.</p>
+ <p class="vmsg" id="gmsg"></p>
+ <p class="src">Otomatik tespit için fotoğraf Claude'a gönderilir (ilk kullanımda izin istenir); başka bir yere yüklenmez. Hastanın onayını al.</p></article>`+note;
+ view.querySelectorAll("[data-gf]").forEach(i=>i.onchange=async()=>{const f=i.files&&i.files[0];i.value="";if(!f)return;const m=$("gmsg");m.textContent="Fotoğraf hazırlanıyor…";try{const r=await shrink(f);stopCam();await setG(r.blob)}catch(e){if(m.isConnected)m.textContent="Bu fotoğraf açılamadı. Başka bir fotoğraf dene."}});
+}
+async function startCam(){
+ stopCam();const v=$("gv"),w=$("gwait");if(!v)return;
+ const fail=()=>{if(w&&w.isConnected){w.hidden=false;w.textContent="Canlı kamera burada açılamadı. Aşağıdaki ‘Telefon kamerasıyla çek’ düğmesini kullan."}};
+ if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){fail();return}
+ try{const s=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:gFacing,width:{ideal:1920},height:{ideal:1920}}});
+  if(!v.isConnected){s.getTracks().forEach(t=>t.stop());return}
+  stopCam();gStream=s;v.srcObject=s;v.classList.toggle("mir",gFacing==="user");try{await v.play()}catch(e){}
+  w.hidden=true;$("gshot").hidden=false;$("gflip").hidden=false;
+ }catch(e){fail()}
+}
+async function gShot(){const v=$("gv");if(!v||!v.videoWidth)return;const vw=v.videoWidth,vh=v.videoHeight;let sw=vw,sh=vh,sx=0,sy=0;
+ if(vw/vh>.75){sw=vh*.75;sx=(vw-sw)/2}else{sh=vw/.75;sy=(vh-sh)/2}
+ const k=Math.min(1,1600/sh),c=document.createElement("canvas");c.width=Math.round(sw*k);c.height=Math.round(sh*k);
+ c.getContext("2d").drawImage(v,sx,sy,sw,sh,0,0,c.width,c.height);
+ const b=await new Promise(r=>c.toBlob(r,"image/jpeg",.9));stopCam();if(b)await setG(b)}
+async function setG(blob){let img;
+ try{img=await createImageBitmap(blob)}catch(e){img=await new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=URL.createObjectURL(blob)})}
+ const w=img.width||img.naturalWidth,h=img.height||img.naturalHeight;
+ Object.assign(G,{img,blob,w,h,zoom:1,show:true,drag:null,pts:{p1:{x:.4*w,y:.4*h},p2:{x:.6*w,y:.4*h},f:{x:.5*w,y:.58*h},m:{x:.5*w,y:.68*h},k:{x:.585*w,y:.665*h}}});
+ G.fine=false;G.hideH=false;G.st="";G.o.mode="real";if(location.hash==="#gulus")renderGEdit();gAuto()}
+let SMP=null;
+const GPROMPT=`You are locating facial and dental landmarks for a dental smile-design simulation. The attached photo shows a person smiling (frontal view; it may be a close-up of the mouth only).
+Return ONLY one JSON object. Coordinates are [x, y]: x from 0 (left edge of the picture) to 1000 (right edge), y from 0 (top edge) to 1000 (bottom edge), measured on the picture as displayed. "image_left" / "image_right" mean the left / right side of the PICTURE, not the person's side.
+Fields:
+- ok: true if a mouth with visible upper front teeth is found; otherwise false plus "reason": one short sentence in Turkish.
+- pupil_image_left, pupil_image_right: pupil centres, or null if the eyes are not visible.
+- face_midline: a point on the facial midline at the philtrum (between nose and upper lip), or null if not visible.
+- incisor_midline: where the two upper central incisors meet, at their incisal (biting) edges.
+- canine_tip_image_left, canine_tip_image_right: cusp tips of the upper canines (estimate if hidden).
+- mouth_corner_image_left, mouth_corner_image_right: the commissures, where upper and lower lip meet.
+- upper_lip_inner_center: the lowest point of the upper lip's inner edge at the midline (where the lip meets the teeth or gum).
+- lower_lip_inner_center: the highest point of the lower lip's inner edge at the midline.
+Look carefully and be precise. Example: {"ok":true,"pupil_image_left":[352,381],"pupil_image_right":[648,377],"face_midline":[500,560],"incisor_midline":[501,702],"canine_tip_image_left":[421,690],"canine_tip_image_right":[583,688],"mouth_corner_image_left":[365,672],"mouth_corner_image_right":[640,668],"upper_lip_inner_center":[500,622],"lower_lip_inner_center":[500,742]}`;
+const GRID_NOTE=`A cyan reference grid is drawn on the picture: lines every 100 units, labelled 100 to 900 in yellow along the top and left edges. Give coordinates as [x, y] in these grid units: x 0 = left edge, 1000 = right edge; y 0 = top edge, 1000 = bottom edge. Read positions against the grid lines carefully. "image_left" / "image_right" mean the left / right side of the PICTURE, not the person's side.`;
+const GP1=`Dental smile-design app. Find the person's mouth in this photo. ${GRID_NOTE}
+Return ONLY one JSON object:
+{"ok": true if a smiling mouth with visible upper front teeth is found, otherwise false,
+ "reason": one short Turkish sentence when ok is false,
+ "mouth_box": [x_min, y_min, x_max, y_max] tightly around the LIPS (outer lip border, from one mouth corner to the other),
+ "pupil_image_left": [x,y] or null, "pupil_image_right": [x,y] or null,
+ "face_midline": [x,y] a point on the philtrum between nose and upper lip, or null}
+Check before answering: the mouth is below the nose and above the chin, and the teeth are the white area between the lips. Do not mark the chin.`;
+const GP2=`Dental smile-design app. This picture is a close-up crop around a smiling mouth. ${GRID_NOTE}
+Return ONLY one JSON object with these points:
+- incisor_midline: where the two upper central incisors touch each other, at their biting (incisal) edges.
+- canine_tip_image_left, canine_tip_image_right: cusp tips of the upper canines (the third tooth from the midline on each side; estimate if hidden).
+- mouth_corner_image_left, mouth_corner_image_right: the corners where the upper and lower lips meet.
+- upper_lip_inner_center: on the midline, the lower border of the upper lip, where the lip meets the teeth or gum.
+- lower_lip_inner_center: on the midline, the upper border of the lower lip, where it meets the lower teeth or the dark mouth.
+All points lie on the mouth; upper_lip_inner_center is above incisor_midline and lower_lip_inner_center is below it.
+Example: {"incisor_midline":[500,520],"canine_tip_image_left":[330,480],"canine_tip_image_right":[672,478],"mouth_corner_image_left":[150,430],"mouth_corner_image_right":[850,425],"upper_lip_inner_center":[500,300],"lower_lip_inner_center":[500,700]}`;
+async function gridBlob(sx,sy,sw,sh,maxS){const k=Math.min(3,maxS/Math.max(sw,sh)),c=document.createElement("canvas");c.width=Math.max(1,Math.round(sw*k));c.height=Math.max(1,Math.round(sh*k));const x=c.getContext("2d");x.drawImage(G.img,sx,sy,sw,sh,0,0,c.width,c.height);
+ const fs=Math.round(Math.max(13,Math.min(c.width,c.height)/32)),lw=Math.max(1,c.width/700);x.font=`bold ${fs}px system-ui,sans-serif`;x.lineJoin="round";
+ x.lineWidth=lw;x.strokeStyle="rgba(0,240,255,.6)";x.beginPath();for(let i=1;i<10;i++){const X=c.width*i/10,Y=c.height*i/10;x.moveTo(X,0);x.lineTo(X,c.height);x.moveTo(0,Y);x.lineTo(c.width,Y)}x.stroke();
+ x.lineWidth=fs/4;x.strokeStyle="#000";x.fillStyle="#ffeb3b";for(let i=1;i<10;i++){const X=c.width*i/10,Y=c.height*i/10,t=String(i*100);x.strokeText(t,X+3,fs+2);x.fillText(t,X+3,fs+2);x.strokeText(t,3,Y-3);x.fillText(t,3,Y-3)}
+ return await new Promise(r=>c.toBlob(r,"image/jpeg",.9))}
+async function gAuto(){if(!G.blob||G.busy)return;const blob=G.blob,setSt=t=>{G.st=t;const e=$("gst");if(e)e.textContent=t};
+ if(!SMP){setSt("Otomatik tespit şu an kullanılamıyor. ‘İnce ayar’dan noktaları elle yerleştirebilirsin.");return}
+ G.busy=1;G.show=false;gDraw();setSt("Gülüş tasarımı hazırlanıyor… 1/2: ağız bulunuyor.");
+ const fail=t=>{G.show=true;setSt(t);gDraw()};
+ try{const j1=await SMP.json(GP1,{images:[await gridBlob(0,0,G.w,G.h,1400)],cache:false});if(G.blob!==blob)return;
+  if(!j1||j1.ok===false||!Array.isArray(j1.mouth_box)||j1.mouth_box.length!==4){fail((j1&&typeof j1.reason==="string"?j1.reason+" ":"Fotoğrafta gülümseyen bir ağız bulunamadı. ")+"Üst dişlerin net göründüğü, yüze dik çekilmiş bir fotoğraf dene.");return}
+  const N=a=>Array.isArray(a)&&a.length===2&&isFinite(+a[0])&&isFinite(+a[1])?[Math.max(0,Math.min(1000,+a[0])),Math.max(0,Math.min(1000,+a[1]))]:null;
+  let [x0,y0,x1,y1]=j1.mouth_box.map(v=>Math.max(0,Math.min(1000,+v||0))/1000);x0*=G.w;x1*=G.w;y0*=G.h;y1*=G.h;if(x1<x0)[x0,x1]=[x1,x0];if(y1<y0)[y0,y1]=[y1,y0];
+  if(x1-x0<10||y1-y0<5)throw {code:"invalid_json"};
+  const bw=x1-x0,bh=y1-y0,sx=Math.max(0,x0-bw*.25),sy=Math.max(0,y0-bh*.45),sw=Math.min(G.w,x1+bw*.25)-sx,sh=Math.min(G.h,y1+bh*.45)-sy;
+  setSt("Gülüş tasarımı hazırlanıyor… 2/2: dişler ve dudaklar bulunuyor.");
+  const j2=(await SMP.json(GP2,{images:[await gridBlob(sx,sy,sw,sh,1200)],cache:false}))||{};if(G.blob!==blob)return;
+  const F=a=>{const n=N(a);return n?{x:n[0]/1000*G.w,y:n[1]/1000*G.h}:null},C=a=>{const n=N(a);return n?{x:sx+n[0]/1000*sw,y:sy+n[1]/1000*sh}:null};
+  const inBox=p=>p&&p.x>=x0-bw*.2&&p.x<=x1+bw*.2&&p.y>=y0-bh*.3&&p.y<=y1+bh*.3;
+  let m=C(j2.incisor_midline);if(!inBox(m))m={x:(x0+x1)/2,y:y0+bh*.55};
+  const kl=C(j2.canine_tip_image_left),kr=C(j2.canine_tip_image_right),cl=C(j2.mouth_corner_image_left),cr=C(j2.mouth_corner_image_right),ut=C(j2.upper_lip_inner_center),lb=C(j2.lower_lip_inner_center);
+  const Lc=inBox(cl)&&cl.x<m.x?cl:{x:x0+bw*.03,y:y0+bh*.5},Rc=inBox(cr)&&cr.x>m.x?cr:{x:x1-bw*.03,y:y0+bh*.5},half=Math.max(4,Math.min(m.x-Lc.x,Rc.x-m.x));
+  const dl=inBox(kl)&&kl.x<m.x?m.x-kl.x:0,dr=inBox(kr)&&kr.x>m.x?kr.x-m.x:0;let dk=dl&&dr?(dl+dr)/2:Math.max(dl,dr);if(!(dk>half*.35&&dk<half*.95))dk=half*.7;
+  let ky=dl&&dr?(kl.y+kr.y)/2:dl?kl.y:dr?kr.y:m.y-dk*.08;if(Math.abs(ky-m.y)>dk*.4)ky=m.y-dk*.08;
+  const pts={...G.pts,m,k:{x:m.x+dk,y:ky}};delete pts.cl;delete pts.cr;delete pts.ut;delete pts.lb;
+  const p1=F(j1.pupil_image_left),p2=F(j1.pupil_image_right),f=F(j1.face_midline);
+  const eyesOk=p1&&p2&&p1.y<y0&&p2.y<y0&&Math.abs(p1.x-p2.x)>bw*.4;if(eyesOk){pts.p1=p1;pts.p2=p2}
+  const fOk=f&&f.y<m.y&&f.y>(eyesOk?Math.max(p1.y,p2.y):0);if(fOk)pts.f=f;G.o.face=eyesOk&&fOk?1:0;
+  G.pts=pts;const g=gGeo();
+  G.pts.cl=Lc;G.pts.cr=Rc;
+  G.pts.ut=inBox(ut)&&ut.y<m.y?ut:{x:m.x,y:Math.max(y0,m.y-g.H*1.05)};
+  G.pts.lb=inBox(lb)&&lb.y>m.y?lb:{x:m.x,y:Math.min(y1,m.y+g.H*.5)};
+  G.o.mode="real";G.show=true;setSt("Gülüş tasarımı hazır. Kıyaslamak için ‘Öncesini göster’e dokun. Yanlış yerdeyse ‘Otomatik yeniden dene’ ya da ‘İnce ayar’.");
+  if($("gc"))renderGEdit()}
+ catch(e){const c=e&&e.code;
+  fail(c==="not_granted"||c==="sampling_disabled"||c==="images_unavailable"||c==="capability_disabled"?"Otomatik tespit için izin yok. ‘İnce ayar’dan noktaları elle yerleştirebilirsin.":c==="rate_limited"?"Şu an çok fazla istek var. Biraz sonra ‘Otomatik yeniden dene’ye dokun.":c==="refused"?"Bu fotoğraf otomatik işlenemedi. Başka bir fotoğraf dene ya da ‘İnce ayar’ı kullan.":"Dişler bulunamadı. ‘Otomatik yeniden dene’ye dokun ya da ‘İnce ayar’dan elle düzelt.")}
+ finally{if(G.blob===blob)G.busy=0}}
+async function gAutoOld(){if(!G.blob||G.busy)return;const blob=G.blob,setSt=t=>{G.st=t;const e=$("gst");if(e)e.textContent=t};
+ if(!SMP){setSt("Otomatik tespit şu an kullanılamıyor. ‘İnce ayar’dan noktaları elle yerleştirebilirsin.");return}
+ G.busy=1;G.show=false;gDraw();setSt("Gülüş tasarımı hazırlanıyor… Dişler ve dudaklar bulunuyor, yarım dakika kadar sürebilir.");
+ try{const j=await SMP.json(GPROMPT,{images:[blob],cache:false});if(G.blob!==blob)return;
+  const P=a=>Array.isArray(a)&&a.length===2&&isFinite(+a[0])&&isFinite(+a[1])?{x:Math.max(0,Math.min(1000,+a[0]))/1000*G.w,y:Math.max(0,Math.min(1000,+a[1]))/1000*G.h}:null;
+  if(!j||j.ok===false){G.show=true;setSt((j&&typeof j.reason==="string"?j.reason+" ":"Fotoğrafta gülümseyen bir ağız bulunamadı. ")+"Dişlerin göründüğü, yüze dik çekilmiş bir fotoğraf dene ya da ‘İnce ayar’ı kullan.");gDraw();return}
+  const m=P(j.incisor_midline),kl=P(j.canine_tip_image_left),kr=P(j.canine_tip_image_right),cl=P(j.mouth_corner_image_left),cr=P(j.mouth_corner_image_right),ut=P(j.upper_lip_inner_center),lb=P(j.lower_lip_inner_center),p1=P(j.pupil_image_left),p2=P(j.pupil_image_right),f=P(j.face_midline);
+  if(!m||!(kl||kr))throw {code:"invalid_json"};
+  const dl=kl?Math.abs(kl.x-m.x):0,dr=kr?Math.abs(kr.x-m.x):0,dk=kl&&kr?(dl+dr)/2:Math.max(dl,dr),ky=kl&&kr?(kl.y+kr.y)/2:(kl||kr).y;
+  if(dk<4)throw {code:"invalid_json"};
+  const pts={...G.pts,m,k:{x:m.x+dk,y:ky}};
+  if(p1&&p2){pts.p1=p1;pts.p2=p2}if(f)pts.f=f;G.o.face=p1&&p2&&f?1:0;
+  delete pts.cl;G.pts=pts;lipInit();if(cl)G.pts.cl=cl;if(cr)G.pts.cr=cr;if(ut)G.pts.ut=ut;if(lb)G.pts.lb=lb;
+  G.o.mode="real";G.show=true;setSt("Gülüş tasarımı hazır. Kıyaslamak için ‘Öncesini göster’e dokun.");
+  if($("gc"))renderGEdit()}
+ catch(e){G.show=true;const c=e&&e.code;
+  setSt(c==="not_granted"||c==="sampling_disabled"||c==="images_unavailable"||c==="capability_disabled"?"Otomatik tespit için izin yok. ‘İnce ayar’dan noktaları elle yerleştirebilirsin.":c==="rate_limited"?"Şu an çok fazla istek var. Biraz sonra ‘Otomatik yeniden dene’ye dokun.":c==="refused"?"Bu fotoğraf otomatik işlenemedi. Başka bir fotoğraf dene ya da ‘İnce ayar’ı kullan.":"Dişler bulunamadı. ‘Otomatik yeniden dene’ye dokun ya da ‘İnce ayar’dan elle düzelt.");gDraw()}
+ finally{if(G.blob===blob)G.busy=0}}
+
+function gGeo(){const P=G.pts,o=G.o;let a=0;
+ if(o.face){let p1=P.p1,p2=P.p2;if(p2.x<p1.x)[p1,p2]=[p2,p1];a=Math.atan2(p2.y-p1.y,p2.x-p1.x)}
+ const ux={x:Math.cos(a),y:Math.sin(a)},vy={x:-Math.sin(a),y:Math.cos(a)},M=P.m;
+ const dot=(p,d)=>(p.x-M.x)*d.x+(p.y-M.y)*d.y;
+ const dK=Math.max(Math.abs(dot(P.k,ux)),4),yK=dot(P.k,vy);
+ const r=+o.r,Wc=dK/(1+r+r*r),H=Wc/(o.wh/100);
+ return {a,ux,vy,M,dK,yK,r,Wc,H,arc:u=>yK*(u/dK)*(u/dK),at:(u,v)=>({x:M.x+u*ux.x+v*vy.x,y:M.y+u*ux.y+v*vy.y}),dev:o.face?-dot(P.f,ux):0};
+}
+function toothPath(x,w,h,sh,can){const f={oval:[.74,.16],kare:[.9,.07],ucgen:[.58,.12]}[sh]||[.74,.16];const hw=w/2,cw=w*f[0]/2,ri=w*f[1];
+ x.beginPath();x.moveTo(-hw,-h*.18);x.quadraticCurveTo(-hw,0,-hw+ri,0);
+ if(can)x.lineTo(0,h*.07);x.lineTo(hw-ri,0);x.quadraticCurveTo(hw,0,hw,-h*.18);
+ x.bezierCurveTo(hw,-h*.5,cw+(hw-cw)*.35,-h*.72,cw,-h*.84);
+ x.quadraticCurveTo(cw*.8,-h,0,-h);x.quadraticCurveTo(-cw*.8,-h,-cw,-h*.84);
+ x.bezierCurveTo(-cw-(hw-cw)*.35,-h*.72,-hw,-h*.5,-hw,-h*.18);x.closePath()}
+function gOverlay(x,k){const g=gGeo(),o=G.o,L=Math.hypot(G.w,G.h);x.save();x.lineCap="round";x.lineJoin="round";x.shadowColor="rgba(0,0,0,.55)";x.shadowBlur=2*k;
+ const line=(p,q,col,wd,dash)=>{x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.strokeStyle=col;x.lineWidth=wd*k;x.setLineDash(dash?dash.map(d=>d*k):[]);x.stroke()};
+ if(o.face){const P=G.pts,c={x:(P.p1.x+P.p2.x)/2,y:(P.p1.y+P.p2.y)/2},F=P.f;
+  line({x:c.x-g.ux.x*L,y:c.y-g.ux.y*L},{x:c.x+g.ux.x*L,y:c.y+g.ux.y*L},"#ffd400",2,[8,6]);
+  line({x:F.x-g.vy.x*L,y:F.y-g.vy.y*L},{x:F.x+g.vy.x*L,y:F.y+g.vy.y*L},"#4fc3f7",2,[8,6])}
+ const ws=[g.Wc,g.Wc*g.r,g.Wc*g.r*g.r],hs=[g.H,g.H*.86,g.H*.96];x.setLineDash([]);
+ for(const s of[-1,1]){let x0=0;ws.forEach((w,i)=>{const c=x0+w/2;x0+=w;const u=s*c,v=g.arc(u)-(i===1?g.H*.07:0),p=g.at(u,v),rot=Math.atan(2*g.yK*u/(g.dK*g.dK))*.5;
+  x.save();x.translate(p.x,p.y);x.rotate(g.a+rot);toothPath(x,w*.96,hs[i],o.shape,i===2);
+  if(o.fill){x.fillStyle=`rgba(255,255,255,${o.op/100})`;x.fill()}
+  x.strokeStyle=o.fill?"rgba(255,255,255,.95)":`rgba(255,255,255,${Math.max(.6,o.op/100)})`;x.lineWidth=1.6*k;x.stroke();x.restore()})}
+ x.beginPath();for(let i=0;i<=40;i++){const u=-1.25*g.dK+2.5*g.dK*i/40,p=g.at(u,g.arc(u));i?x.lineTo(p.x,p.y):x.moveTo(p.x,p.y)}
+ x.strokeStyle="#ff4f9a";x.lineWidth=2*k;x.setLineDash([6*k,5*k]);x.stroke();
+ line(g.at(0,-g.H*1.4),g.at(0,g.H*.6),"#ffffff",2,null);
+ x.restore()}
+const SHADE={BL1:"#f5f3ee",B1:"#efe9d9",A1:"#ebe1cc",A2:"#e2d2b4"};
+const mixHex=(a,b,t)=>{const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),A=p(a),B=p(b);return"#"+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,"0")).join("")};
+function lipInit(){if(!G.pts||G.pts.cl)return;const g=gGeo();G.pts.cl=g.at(-1.9*g.dK,-.3*g.H);G.pts.cr=g.at(1.9*g.dK,-.3*g.H);G.pts.ut=g.at(0,-1.05*g.H);G.pts.lb=g.at(0,.55*g.H)}
+function lipPath(c){const P=G.pts,A=P.cl,C=P.cr,q=B=>({x:2*B.x-(A.x+C.x)/2,y:2*B.y-(A.y+C.y)/2}),U=q(P.ut),D=q(P.lb);c.beginPath();c.moveTo(A.x,A.y);c.quadraticCurveTo(U.x,U.y,C.x,C.y);c.quadraticCurveTo(D.x,D.y,A.x,A.y);c.closePath()}
+function drawTooth(c,w,h,shape,can,base,dark,k){toothPath(c,w,h,shape,can);c.save();c.clip();
+ const lg=c.createLinearGradient(0,-h,0,0);lg.addColorStop(0,mixHex(base,"#c99f72",.45));lg.addColorStop(.3,base);lg.addColorStop(.78,base);lg.addColorStop(1,mixHex(base,"#9fb0c6",.55));c.fillStyle=lg;c.fillRect(-w,-h*1.3,2*w,h*1.5);
+ const sg=c.createLinearGradient(-w/2,0,w/2,0);sg.addColorStop(0,"rgba(70,40,30,.42)");sg.addColorStop(.2,"rgba(70,40,30,0)");sg.addColorStop(.8,"rgba(70,40,30,0)");sg.addColorStop(1,"rgba(70,40,30,.42)");c.fillStyle=sg;c.fillRect(-w,-h*1.3,2*w,h*1.5);
+ c.save();c.translate(-w*.1,-h*.52);c.scale(1,2.3);const hg=c.createRadialGradient(0,0,0,0,0,w*.22);hg.addColorStop(0,"rgba(255,255,255,.5)");hg.addColorStop(1,"rgba(255,255,255,0)");c.fillStyle=hg;c.fillRect(-w,-w,2*w,2*w);c.restore();
+ if(dark){c.fillStyle=`rgba(25,8,6,${dark})`;c.fillRect(-w,-h*1.3,2*w,h*1.5)}
+ c.restore();toothPath(c,w,h,shape,can);c.strokeStyle="rgba(80,45,35,.4)";c.lineWidth=.9*k;c.stroke()}
+function drawVeneer(l){const g=gGeo(),o=G.o,k=Math.max(1,G.w/900),sh=SHADE[o.shade]||SHADE.A1,r=g.r;
+ const ws=[g.Wc,g.Wc*r,g.Wc*r*r,g.Wc*r*r*r],hs=[g.H,g.H*.86,g.H*.96,g.H*.84],dk=[0,.03,.07,.3],T=[],span=g.dK*3;
+ for(const s of[-1,1]){let x0=0;ws.forEach((w,i)=>{const c=x0+w/2;x0+=w;const u=s*c,v=g.arc(u)-(i===1?g.H*.07:0)-(i===3?g.H*.05:0);T.push({i,u,v,w,h:hs[i],p:g.at(u,v),rot:Math.atan(2*g.yK*u/(g.dK*g.dK))*.5})})}
+ l.save();lipPath(l);l.clip();
+ l.beginPath();for(let i=0;i<=40;i++){const u=-span+2*span*i/40,p=g.at(u,g.arc(u)+g.H*.12);i?l.lineTo(p.x,p.y):l.moveTo(p.x,p.y)}
+ let e=g.at(span,-8*g.H);l.lineTo(e.x,e.y);e=g.at(-span,-8*g.H);l.lineTo(e.x,e.y);l.closePath();l.clip();
+ const rg=l.createRadialGradient(g.M.x,g.M.y-g.H*.4,g.H*.2,g.M.x,g.M.y-g.H*.4,g.dK*2.2);rg.addColorStop(0,"#5a2a26");rg.addColorStop(1,"#120605");l.fillStyle=rg;l.fillRect(0,0,G.w,G.h);
+ const S=[...T].sort((a,b)=>a.u-b.u),top=t=>t.v-t.h;
+ l.beginPath();e=g.at(-span,top(S[0])+S[0].h*.26);l.moveTo(e.x,e.y);
+ S.forEach(t=>{const a=g.at(t.u-t.w/2,top(t)+t.h*.26),z=g.at(t.u,top(t)-t.h*.02);l.lineTo(a.x,a.y);l.lineTo(z.x,z.y)});
+ const lt=S[S.length-1];e=g.at(lt.u+lt.w/2,top(lt)+lt.h*.26);l.lineTo(e.x,e.y);e=g.at(span,top(lt)+lt.h*.26);l.lineTo(e.x,e.y);e=g.at(span,-8*g.H);l.lineTo(e.x,e.y);e=g.at(-span,-8*g.H);l.lineTo(e.x,e.y);l.closePath();
+ const gt=g.at(0,-g.H*1.6),gb=g.at(0,-g.H*.8),gg=l.createLinearGradient(gt.x,gt.y,gb.x,gb.y);gg.addColorStop(0,"#a8484c");gg.addColorStop(1,"#d88a88");l.fillStyle=gg;l.fill();
+ T.sort((a,b)=>b.i-a.i).forEach(t=>{l.save();l.translate(t.p.x,t.p.y);l.rotate(g.a+t.rot);drawTooth(l,t.w*.97,t.h,o.shape,t.i===2,sh,dk[t.i],k);l.restore()});
+ for(const s of[-1,1]){const a=g.at(s*g.dK*1.05,0),b=g.at(s*g.dK*1.9,0),bg=l.createLinearGradient(a.x,a.y,b.x,b.y);bg.addColorStop(0,"rgba(20,5,5,0)");bg.addColorStop(1,"rgba(20,5,5,.75)");l.fillStyle=bg;l.fillRect(0,0,G.w,G.h)}
+ l.restore();
+ l.save();lipPath(l);l.clip();lipPath(l);l.strokeStyle="rgba(50,15,15,.5)";l.lineWidth=5*k;l.filter=`blur(${2*k}px)`;l.stroke();l.restore()}
+function gReal(){const W=G.w,H=G.h,o=G.o;
+ const R=G.rc||(G.rc=document.createElement("canvas"));if(R.width!==W||R.height!==H){R.width=W;R.height=H}
+ const x=R.getContext("2d",{willReadFrequently:true});x.setTransform(1,0,0,1,0,0);x.filter="none";x.clearRect(0,0,W,H);x.drawImage(G.img,0,0,W,H);
+ lipInit();const P=G.pts,A=P.cl,C=P.cr,q=B=>({x:2*B.x-(A.x+C.x)/2,y:2*B.y-(A.y+C.y)/2}),Q=[A,C,q(P.ut),q(P.lb)],pad=10;
+ const bx=Math.max(0,Math.floor(Math.min(...Q.map(p=>p.x))-pad)),by=Math.max(0,Math.floor(Math.min(...Q.map(p=>p.y))-pad)),ex=Math.min(W,Math.ceil(Math.max(...Q.map(p=>p.x))+pad)),ey=Math.min(H,Math.ceil(Math.max(...Q.map(p=>p.y))+pad)),bw=ex-bx,bh=ey-by;
+ if(bw<4||bh<4)return R;
+ if(o.wt>0){const mc=G.mc||(G.mc=document.createElement("canvas"));mc.width=bw;mc.height=bh;const m=mc.getContext("2d",{willReadFrequently:true});
+  m.setTransform(1,0,0,1,0,0);m.clearRect(0,0,bw,bh);m.translate(-bx,-by);m.filter=`blur(${Math.max(1,W/800)}px)`;m.fillStyle="#fff";lipPath(m);m.fill();m.filter="none";m.setTransform(1,0,0,1,0,0);
+  const md=m.getImageData(0,0,bw,bh).data,id=x.getImageData(bx,by,bw,bh),d=id.data,s=o.wt/100;
+  for(let i=0;i<d.length;i+=4){const a=md[i+3]/255;if(a<.01)continue;const r=d[i],g=d[i+1],b=d[i+2],mx=Math.max(r,g,b),mn=Math.min(r,g,b),L=.299*r+.587*g+.114*b,sat=mx?(mx-mn)/mx:0;
+   let t=Math.min(1,Math.max(0,(L-55)/70))*Math.min(1,Math.max(0,(.62-sat)/.32));if(r>g*1.3&&sat>.3)t*=.15;const w=a*t*s;if(w<.005)continue;
+   const lift=1+.25*w;d[i]=Math.min(255,(r+(L-r)*.8*w)*lift+10*w);d[i+1]=Math.min(255,(g+(L-g)*.8*w)*lift+10*w);d[i+2]=Math.min(255,(b+(L-b)*.8*w)*lift+16*w)}
+  x.putImageData(id,bx,by)}
+ if(o.ven){const Lc=G.lc||(G.lc=document.createElement("canvas"));if(Lc.width!==W||Lc.height!==H){Lc.width=W;Lc.height=H}const l=Lc.getContext("2d");l.setTransform(1,0,0,1,0,0);l.filter="none";l.clearRect(0,0,W,H);drawVeneer(l);x.save();x.filter=`blur(${Math.max(.4,W/2600)}px)`;x.drawImage(Lc,0,0);x.restore()}
+ return R}
+function gLayout(){const c=$("gc");if(!c||!G.img)return;const W=c.parentElement.clientWidth,maxH=Math.max(260,innerHeight*.68),cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+ const vw=G.w/G.zoom,vh=G.h/G.zoom;G.view={vx:cl(G.pts.m.x-vw/2,0,G.w-vw),vy:cl(G.pts.m.y-vh*.55,0,G.h-vh),vw,vh};
+ G.s=Math.min(W/vw,maxH/vh);c.style.width=vw*G.s+"px";c.style.height=vh*G.s+"px";gDraw()}
+function gDraw(){const c=$("gc");if(!c||!G.img||!G.view)return;const d=devicePixelRatio||1,s=G.s,V=G.view;
+ c.width=Math.round(V.vw*s*d);c.height=Math.round(V.vh*s*d);const x=c.getContext("2d");
+ x.setTransform(s*d,0,0,s*d,-V.vx*s*d,-V.vy*s*d);const real=G.o.mode==="real";x.drawImage(G.show&&real?gReal():G.img,0,0,G.w,G.h);
+ const k=1/s;if(G.show&&!real)gOverlay(x,k);x.setLineDash([]);
+ if(real&&G.fine&&!G.hideH){lipPath(x);x.strokeStyle="rgba(61,220,132,.9)";x.lineWidth=1.5*k;x.setLineDash([5*k,4*k]);x.stroke();x.setLineDash([])}
+ for(const key of hKeys()){const q=G.pts[key];x.beginPath();x.arc(q.x,q.y,9*k,0,7);x.fillStyle=HC[key];x.fill();x.lineWidth=2.5*k;x.strokeStyle="#000";x.stroke()}}
+function gRead(){const el=$("gread");if(!el)return;const g=gGeo(),o=G.o,mm=+o.mm||8.5,f=n=>n.toLocaleString("tr",{maximumFractionDigits:1,minimumFractionDigits:1}),pxmm=mm/g.Wc;
+ const rows=[["Santral genişlik × boy",`${f(mm)} × ${f(mm/(o.wh/100))} mm`,`Genişlik/boy oranı %${o.wh}`],["Lateral genişlik",`${f(mm*g.r)} mm`,"Önden görünen genişlik"],["Kanin genişlik",`${f(mm*g.r*g.r)} mm`,"Önden görünen genişlik"]];
+ if(o.face){const dv=g.dev*pxmm,ad=Math.abs(dv);
+  rows.push(["Dental orta hat",ad<.3?"Yüz orta hattıyla uyumlu":`${f(ad)} mm, hastanın ${dv>0?"soluna":"sağına"}`,`Fotoğraf aynalı değilse geçerli; santrali ${f(mm)} mm kabul eden tahmindir`]);
+  rows.push(["Göz çizgisi eğimi",`${f(Math.abs(g.a*180/Math.PI))}°`,"Telefon düz tutulduysa yüz eğimini gösterir; dişler bu çizgiye paralel çizilir"])}
+ el.innerHTML=`<h3 style="margin:6px 0 4px">Ölçüler</h3>`+rows.map(r=>`<div class="dose"><b>${esc(r[0])}</b><span>${esc(r[1])}</span><small>${esc(r[2])}</small></div>`).join("");
+ G.txt=rows.map(r=>r[0]+": "+r[1]).join("\n")}
+function renderGEdit(){const o=G.o;lipInit();const F=G.fine,real=o.mode==="real";
+ const sel=(id,opts,cur)=>`<select id="${id}">${opts.map(([v,l])=>`<option value="${v}"${String(cur)===String(v)?" selected":""}>${l}</option>`).join("")}</select>`;
+ view.innerHTML=`<article class="det"><h2>Gülüş tasarımı</h2>
+ <p class="vmsg" id="gst" style="margin:0 0 8px">${esc(G.st||"")}</p>
+ ${F?`<div class="chips" style="margin-bottom:10px"><button data-gm="real"${real?' class="on"':""}>Fotoğrafı düzenle</button><button data-gm="cizim"${real?"":' class="on"'}>Oran çizimi</button></div>
+ <p class="src" style="margin:0 0 10px">${real?`<b>Beyaz</b> nokta iki orta kesicinin arası (kesici kenar), <b style="color:#e0307a">pembe</b> nokta kanin ucu, 4 <b style="color:#1f9d55">yeşil</b> nokta dudakların iç kenarı: iki ağız köşesi, üst ve alt dudağın ortası. Yanlış yerdeyse sürükle.`:`<b style="color:#c9a400">Sarı</b> göz bebekleri, <b style="color:#1e9ad6">mavi</b> yüz orta hattı, <b>beyaz</b> orta kesicilerin arası, <b style="color:#e0307a">pembe</b> kanin ucu.`}</p>`:""}
+ <canvas id="gc" class="gcv" aria-label="Gülüş tasarımı"></canvas>
+ <div class="bar"><button class="btn pri" id="gsh">${G.show?"Öncesini göster":"Sonrasını göster"}</button><button class="btn" id="gnew">Yeni fotoğraf</button><button class="btn" id="gauto">Otomatik yeniden dene</button><button class="btn${F?" fav-on":""}" id="gfine">İnce ayar</button>${F?`<button class="btn" id="gz">${G.zoom>1?"Uzaklaştır":"Yakınlaştır"}</button><button class="btn" id="ghh">${G.hideH?"Noktaları göster":"Noktaları gizle"}</button>`:""}</div>
+ <section class="calc"><div class="f">
+ ${real?`<label>Renk${sel("go-shade",[["BL1","BL1 (en beyaz)"],["B1","B1"],["A1","A1"],["A2","A2"]],o.shade)}</label><label>Diş formu${sel("go-shape",[["oval","Oval"],["kare","Kare"],["ucgen","Üçgen"]],o.shape)}</label>
+ <label class="w">Beyazlatma (%${o.wt})<input id="go-wt" type="range" min="0" max="100" step="5" value="${o.wt}"></label>`:""}
+ ${F?`${real?"":`<label>Diş formu${sel("go-shape",[["oval","Oval"],["kare","Kare"],["ucgen","Üçgen"]],o.shape)}</label>`}
+ <label>Oran${sel("go-r",[[.618,"Altın oran (%62)"],[.7,"RED %70"],[.75,"RED %75"],[.8,"RED %80"]],o.r)}</label>
+ <label>Santral genişlik/boy (%${o.wh})<input id="go-wh" type="range" min="65" max="90" step="1" value="${o.wh}"></label>
+ ${real?`<label>Dijital lamina${sel("go-ven",[[1,"Açık"],[0,"Kapalı (yalnız beyazlatma)"]],o.ven)}</label>`:`<label>Opaklık (%${o.op})<input id="go-op" type="range" min="15" max="90" step="5" value="${o.op}"></label><label>Görünüm${sel("go-fill",[[1,"Beyaz dolgu"],[0,"Sadece çizgi"]],o.fill)}</label>`}
+ <label>Santral genişliği (mm)<input id="go-mm" type="number" inputmode="decimal" min="6" max="11" step="0.1" value="${o.mm}"></label>
+ <label class="w" style="flex-direction:row;align-items:center;gap:10px;min-height:44px"><input id="go-face" type="checkbox" style="width:22px;height:22px"${o.face?" checked":""}>Yüz çizgileri (göz ve yüz orta hattı)</label>`:""}
+ </div></section>
+ ${F?`<div id="gread" class="sec"></div>`:""}
+ <div class="bar"><button class="btn pri" id="gsave">Vakalara kaydet</button><button class="btn" id="gdl">Görseli kaydet</button></div><p class="vmsg" id="gmsg"></p>
+ <div class="box mint"><h3>Not</h3><p style="margin:0">Bu bir simülasyondur; hastaya fikir vermek içindir. Kesin plan için wax-up ve ağızda mock-up kullan (bkz. Protez → Laminate veneer aşamaları).</p></div></article>`+note;
+ const sv=()=>{try{localStorage.setItem("dk-gulus",JSON.stringify(G.o))}catch(e){}};
+ const bind=(id,key,fn)=>{const el0=$(id);if(!el0)return;el0.addEventListener("input",e=>{const el=e.target;o[key]=el.type==="checkbox"?(el.checked?1:0):fn(el.value);
+  const lbl={wh:"Santral genişlik/boy",op:"Opaklık",wt:"Beyazlatma"}[key];if(lbl)el.parentElement.firstChild.nodeValue=`${lbl} (%${o[key]})`;sv();gDraw();gRead()})};
+ bind("go-r","r",Number);bind("go-shape","shape",String);bind("go-wh","wh",Number);bind("go-op","op",Number);bind("go-fill","fill",Number);bind("go-mm","mm",v=>Math.min(11,Math.max(6,parseFloat(String(v).replace(",","."))||8.5)));bind("go-face","face",Number);bind("go-wt","wt",Number);bind("go-ven","ven",Number);bind("go-shade","shade",String);
+ $("gsh").onclick=()=>{G.show=!G.show;$("gsh").textContent=G.show?"Öncesini göster":"Sonrasını göster";gDraw()};
+ $("gnew").onclick=()=>{G.img=null;G.blob=null;G.busy=0;G.st="";renderGulus()};
+ $("gauto").onclick=()=>gAuto();
+ $("gfine").onclick=()=>{G.fine=!G.fine;if(!G.fine)G.zoom=1;renderGEdit()};
+ if(F){view.querySelectorAll("[data-gm]").forEach(b=>b.onclick=()=>{o.mode=b.dataset.gm;sv();renderGEdit()});
+  $("gz").onclick=()=>{G.zoom=G.zoom>1?1:2.5;$("gz").textContent=G.zoom>1?"Uzaklaştır":"Yakınlaştır";gLayout()};
+  $("ghh").onclick=()=>{G.hideH=!G.hideH;$("ghh").textContent=G.hideH?"Noktaları göster":"Noktaları gizle";gDraw()}}
+ $("gsave").onclick=gSave;$("gdl").onclick=gDl;
+ const c=$("gc"),toI=e=>{const r=c.getBoundingClientRect();return{x:G.view.vx+(e.clientX-r.left)/G.s,y:G.view.vy+(e.clientY-r.top)/G.s}};
+ c.addEventListener("pointerdown",e=>{const p=toI(e);let best=null,bd=1e9;for(const key of hKeys()){const q=G.pts[key],d=Math.hypot(q.x-p.x,q.y-p.y)*G.s;if(d<bd){bd=d;best=key}}
+  if(best&&bd<34){G.drag=best;G.off={x:G.pts[best].x-p.x,y:G.pts[best].y-p.y};try{c.setPointerCapture(e.pointerId)}catch(x){}e.preventDefault()}});
+ c.addEventListener("pointermove",e=>{if(!G.drag)return;const p=toI(e);G.pts[G.drag]={x:Math.max(0,Math.min(G.w,p.x+G.off.x)),y:Math.max(0,Math.min(G.h,p.y+G.off.y))};if(!G.raf)G.raf=requestAnimationFrame(()=>{G.raf=0;gDraw();gRead()})});
+ const up=()=>{G.drag=null};c.addEventListener("pointerup",up);c.addEventListener("pointercancel",up);
+ gLayout();gRead();
+ if(!G.ro){G.ro=1;addEventListener("resize",()=>{if($("gc"))gLayout()})}
+}
+function renderGEditOld(){const o=G.o;lipInit();
+ view.innerHTML=`<article class="det"><h2>Gülüş tasarımı</h2>
+ <div class="chips" style="margin-bottom:10px"><button data-gm="real"${o.mode==="real"?' class="on"':""}>Fotoğrafı düzenle</button><button data-gm="cizim"${o.mode!=="real"?' class="on"':""}>Oran çizimi</button></div>
+ <p class="src" style="margin:0 0 10px">${o.mode==="real"?`<b>Beyaz</b> noktayı iki orta kesicinin arasına (kesici kenar), <b style="color:#e0307a">pembe</b> noktayı kanin ucuna koy. Sonra 4 <b style="color:#1f9d55">yeşil</b> noktayı dudakların iç kenarına taşı: iki ağız köşesi, üst ve alt dudağın ortası. Düzenleme yalnızca dudakların arasına uygulanır. Sonucu temiz görmek için <b>Noktaları gizle</b>, öncesiyle kıyaslamak için <b>Tasarım açık</b> düğmesine dokun.`:`Noktaları sürükle: <b style="color:#c9a400">sarı</b> göz bebekleri, <b style="color:#1e9ad6">mavi</b> yüz orta hattı (filtrum veya burun ucu), <b>beyaz</b> iki orta kesicinin kesici kenarları arası, <b style="color:#e0307a">pembe</b> sağ ya da sol kaninin ucu. Küçük noktalar için <b>Yakınlaştır</b>.`}</p>
+ <canvas id="gc" class="gcv" aria-label="Gülüş tasarımı önizlemesi"></canvas>
+ <div class="bar"><button class="btn" id="gz">${G.zoom>1?"Uzaklaştır":"Yakınlaştır"}</button><button class="btn${G.show?" fav-on":""}" id="gsh">${G.show?"Tasarım açık":"Tasarım kapalı"}</button><button class="btn" id="ghh">${G.hideH?"Noktaları göster":"Noktaları gizle"}</button><button class="btn" id="gnew">Yeni fotoğraf</button></div>
+ <section class="calc"><h2>Ayarlar</h2><div class="f">
+ ${o.mode==="real"?`<label class="w">Beyazlatma (%${o.wt})<input id="go-wt" type="range" min="0" max="100" step="5" value="${o.wt}"></label>
+ <label>Dijital lamina<select id="go-ven"><option value="1"${o.ven?" selected":""}>Açık</option><option value="0"${o.ven?"":" selected"}>Kapalı (yalnız beyazlatma)</option></select></label>
+ <label>Renk<select id="go-shade">${["BL1","B1","A1","A2"].map(v=>`<option${o.shade===v?" selected":""}>${v}</option>`).join("")}</select></label>`:""}
+ <label>Oran<select id="go-r">${[[.618,"Altın oran (%62)"],[.7,"RED %70"],[.75,"RED %75"],[.8,"RED %80"]].map(([v,l])=>`<option value="${v}"${+o.r===v?" selected":""}>${l}</option>`).join("")}</select></label>
+ <label>Diş formu<select id="go-shape">${[["oval","Oval"],["kare","Kare"],["ucgen","Üçgen"]].map(([v,l])=>`<option value="${v}"${o.shape===v?" selected":""}>${l}</option>`).join("")}</select></label>
+ <label>Santral genişlik/boy (%${o.wh})<input id="go-wh" type="range" min="65" max="90" step="1" value="${o.wh}"></label>
+ <label${o.mode==="real"?" hidden":""}>Opaklık (%${o.op})<input id="go-op" type="range" min="15" max="90" step="5" value="${o.op}"></label>
+ <label${o.mode==="real"?" hidden":""}>Görünüm<select id="go-fill"><option value="1"${o.fill?" selected":""}>Beyaz dolgu</option><option value="0"${o.fill?"":" selected"}>Sadece çizgi</option></select></label>
+ <label>Santral genişliği (mm)<input id="go-mm" type="number" inputmode="decimal" min="6" max="11" step="0.1" value="${o.mm}"></label>
+ <label class="w" style="flex-direction:row;align-items:center;gap:10px;min-height:44px"><input id="go-face" type="checkbox" style="width:22px;height:22px"${o.face?" checked":""}>Yüz çizgileri (göz ve yüz orta hattı)</label>
+ </div></section>
+ <div id="gread" class="sec"></div>
+ <div class="bar"><button class="btn pri" id="gsave">Vakalara kaydet</button><button class="btn" id="gdl">Görseli kaydet</button></div><p class="vmsg" id="gmsg"></p>
+ <div class="box mint"><h3>Not</h3><p style="margin:0">Altın oran bir başlangıç rehberidir; doğal gülüşlerin çoğu ona tam uymaz ve RED oranının %70–80 aralığı çoğu zaman daha doğal bulunur. Kesin plan için wax-up ve ağızda mock-up kullan (bkz. Protez → Laminate veneer aşamaları).</p></div></article>`+note;
+ const sv=()=>{try{localStorage.setItem("dk-gulus",JSON.stringify(G.o))}catch(e){}};
+ const bind=(id,key,fn)=>$(id).addEventListener("input",e=>{const el=e.target;o[key]=el.type==="checkbox"?(el.checked?1:0):fn(el.value);
+  if(key==="wh")el.parentElement.firstChild.nodeValue=`Santral genişlik/boy (%${o.wh})`;if(key==="op")el.parentElement.firstChild.nodeValue=`Opaklık (%${o.op})`;if(key==="wt")el.parentElement.firstChild.nodeValue=`Beyazlatma (%${o.wt})`;sv();gDraw();gRead()});
+ bind("go-r","r",Number);bind("go-shape","shape",String);bind("go-wh","wh",Number);bind("go-op","op",Number);bind("go-fill","fill",Number);bind("go-mm","mm",v=>Math.min(11,Math.max(6,parseFloat(String(v).replace(",","."))||8.5)));bind("go-face","face",Number);if(o.mode==="real"){bind("go-wt","wt",Number);bind("go-ven","ven",Number);bind("go-shade","shade",String)}
+ $("gz").onclick=()=>{G.zoom=G.zoom>1?1:2.5;$("gz").textContent=G.zoom>1?"Uzaklaştır":"Yakınlaştır";gLayout()};
+ $("gsh").onclick=()=>{G.show=!G.show;const b=$("gsh");b.classList.toggle("fav-on",G.show);b.textContent=G.show?"Tasarım açık":"Tasarım kapalı";gDraw()};
+ $("gnew").onclick=()=>{G.img=null;G.blob=null;G.hideH=false;renderGulus()};
+ view.querySelectorAll("[data-gm]").forEach(b=>b.onclick=()=>{o.mode=b.dataset.gm;sv();renderGEdit()});
+ $("ghh").onclick=()=>{G.hideH=!G.hideH;$("ghh").textContent=G.hideH?"Noktaları göster":"Noktaları gizle";gDraw()};
+ $("gsave").onclick=gSave;$("gdl").onclick=gDl;
+ const c=$("gc"),toI=e=>{const r=c.getBoundingClientRect();return{x:G.view.vx+(e.clientX-r.left)/G.s,y:G.view.vy+(e.clientY-r.top)/G.s}};
+ c.addEventListener("pointerdown",e=>{const p=toI(e);let best=null,bd=1e9;for(const key of hKeys()){const q=G.pts[key],d=Math.hypot(q.x-p.x,q.y-p.y)*G.s;if(d<bd){bd=d;best=key}}
+  if(best&&bd<34){G.drag=best;G.off={x:G.pts[best].x-p.x,y:G.pts[best].y-p.y};try{c.setPointerCapture(e.pointerId)}catch(x){}e.preventDefault()}});
+ c.addEventListener("pointermove",e=>{if(!G.drag)return;const p=toI(e);G.pts[G.drag]={x:Math.max(0,Math.min(G.w,p.x+G.off.x)),y:Math.max(0,Math.min(G.h,p.y+G.off.y))};if(!G.raf)G.raf=requestAnimationFrame(()=>{G.raf=0;gDraw();gRead()})});
+ const up=()=>{G.drag=null};c.addEventListener("pointerup",up);c.addEventListener("pointercancel",up);
+ gLayout();gRead();
+ if(!G.ro){G.ro=1;addEventListener("resize",()=>{if($("gc"))gLayout()})}
+}
+async function gExport(){const c=document.createElement("canvas");c.width=G.w;c.height=G.h;const x=c.getContext("2d");const real=G.o.mode==="real";x.drawImage(real?gReal():G.img,0,0,G.w,G.h);if(!real)gOverlay(x,Math.max(1,G.w/700));return await new Promise(r=>c.toBlob(r,"image/jpeg",.9))}
+async function gSave(){const m=$("gmsg"),b=$("gsave");b.disabled=true;m.textContent="Kaydediliyor…";
+ try{const after=await gExport();if(!after)throw 0;const id="c"+Date.now().toString(36);
+  await vPut({id,title:"Gülüş tasarımı",date:today(),cat:"Estetik / lamina",teeth:"13–23",notes:`Oran: ${+G.o.r===.618?"altın oran":"RED %"+Math.round(G.o.r*100)}, diş formu: ${{oval:"oval",kare:"kare",ucgen:"üçgen"}[G.o.shape]}${G.o.mode==="real"?", renk: "+G.o.shade+(G.o.ven?", dijital lamina":"")+", beyazlatma %"+G.o.wt:""}\n`+(G.txt||""),before:G.blob,after,bw:G.w,bh:G.h,aw:G.w,ah:G.h,t:Date.now()});
+  history.replaceState(null,"","#v-"+id);route()}
+ catch(e){b.disabled=false;m.textContent=e&&e.name==="QuotaExceededError"?"Telefonda yer kalmadı; bazı eski vakaları sil.":"Kaydedilemedi. Tekrar dene."}}
+async function gDl(){const m=$("gmsg");m.textContent="Görsel hazırlanıyor…";
+ try{const b=await gExport();const name="gulus-tasarimi-"+today()+".jpg";
+  if(DL){try{await DL.save({filename:name,data:b});m.textContent="Kaydedildi: "+name;return}catch(e){}}
+  const fl=new File([b],name,{type:"image/jpeg"});
+  if(navigator.canShare&&navigator.canShare({files:[fl]})){try{await navigator.share({files:[fl],title:name});m.textContent="";return}catch(e){if(e.name==="AbortError"){m.textContent="";return}}}
+  const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);m.textContent="Görsel indirildi.";
+ }catch(e){m.textContent="Görsel kaydedilemedi. Vakalara kaydedip oradan yedekleyebilirsin."}}
+document.addEventListener("visibilitychange",()=>{if(document.hidden)stopCam();else if($("gv")&&!gStream)startCam()});
+
+function paintNav(){document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.tab===tab))}
+
+function route(){
+ freeUrls();stopCam();
+ const h=location.hash.slice(1);
+ const t=T.find(x=>x.id===h);
+ if(t){setHeader(true);renderTopic(t);paintNav();scrollTo(0,0);return}
+ const rx=RX.find(x=>"r-"+x.id===h);
+ if(rx){tab="rec";setHeader(true);renderRecipe(rx);paintNav();scrollTo(0,0);return}
+ if(h==="v-new"||/^v-(edit-)?[0-9a-z]+$/.test(h)){tab="vaka";setHeader(true);paintNav();scrollTo(0,0);if(h==="v-new")renderVForm(null);else if(h.startsWith("v-edit-"))renderVForm(h.slice(7));else renderCase(h.slice(2));return}
+ if(["acil","ilac","rec","fav","vaka"].includes(h))tab=h;else tab="home";
+ setHeader(false);
+ ({home:renderHome,acil:renderAcil,ilac:renderIlac,rec:renderRec,fav:renderFav,vaka:renderVaka})[tab]();
+ paintNav();
+}
+function go(h){if(location.hash.slice(1)===h)route();else location.hash=h}
+
+document.addEventListener("click",e=>{
+ const o=e.target.closest("[data-open]");if(o){go(o.dataset.open);return}
+ const c=e.target.closest("[data-cat]");if(c){cat=c.dataset.cat;renderHome();return}
+ const n=e.target.closest("[data-tab]");if(n){const v=n.dataset.tab;if(v==="home"){qv="";go("")}else go(v)}
+});
+addEventListener("hashchange",route);
+route();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

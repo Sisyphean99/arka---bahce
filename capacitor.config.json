@@ -1,0 +1,8 @@
+{
+  "appId": "com.berke.arkabahce",
+  "appName": "Arka Bahçe",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#0e7c86"
+  }
+}

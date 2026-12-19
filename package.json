@@ -1,0 +1,21 @@
+{
+  "name": "arka-bahce",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Berke'yle Dişin Arka Bahçesi - Android uygulaması",
+  "scripts": {
+    "android:ekle": "cap add android",
+    "ikon": "capacitor-assets generate --android",
+    "guncelle": "cap sync android",
+    "apk": "cd android && ./gradlew assembleDebug",
+    "ac": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "latest",
+    "@capacitor/core": "latest"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "latest",
+    "@capacitor/cli": "latest"
+  }
+}
