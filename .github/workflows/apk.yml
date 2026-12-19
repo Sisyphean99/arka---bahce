@@ -25,6 +25,11 @@ jobs:
       - run: npx cap add android
       - run: npx capacitor-assets generate --android
       - run: npx cap sync android
+      - name: Sabit imza ve surum numarasi
+        run: |
+          mkdir -p ~/.android && cp debug.keystore ~/.android/debug.keystore
+          sed -i "s/versionCode 1$/versionCode ${{ github.run_number }}/; s/versionName \"1.0\"/versionName \"1.${{ github.run_number }}\"/" android/app/build.gradle
+          grep -n "versionCode\|versionName" android/app/build.gradle
       - run: cd android && chmod +x gradlew && ./gradlew assembleDebug
       - run: cp android/app/build/outputs/apk/debug/app-debug.apk ArkaBahce.apk
       - uses: softprops/action-gh-release@v2
