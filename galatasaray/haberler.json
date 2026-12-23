@@ -1,6 +1,15 @@
 {
- "guncelleme": "2026-12-23T15:33",
+ "guncelleme": "2026-12-23T15:47",
  "haberler": [
+  {
+   "tarih": "2026-12-23T12:05",
+   "gazeteci": "Matteo Moretto",
+   "kaynak": "beIN SPORTS",
+   "durum": "iddia",
+   "baslik": "Milan, Singo'yu takip ediyor",
+   "ozet": "İtalyan gazeteciye göre Milan, savunmanın farklı bölgelerinde oynayabilen Wilfried Singo'yu izliyor. Oyuncunun sözleşmesi 2030'a kadar sürüyor.",
+   "url": "https://beinsports.com.tr/haber/flas-iddia-italyan-devi-singoyu-transfer-etmek-istiyor"
+  },
   {
    "tarih": "2026-12-23T11:02",
    "gazeteci": "Milliyet",
@@ -20,6 +29,42 @@
    "url": "https://www.gzt.com/spor/endrick-galatasaray-transfer-hamlesi-galatasaray-ve-real-madrid-endrick-icin-transfer-pazarliginda-italyan-gazeteci-kararini-acikladi-4292393"
   },
   {
+   "tarih": "2026-12-23T07:30",
+   "gazeteci": "L'Équipe",
+   "kaynak": "Haber Sarı Kırmızı",
+   "durum": "iddia",
+   "baslik": "Sol stoper için PSG'li Beraldo izleniyor",
+   "ozet": "Galatasaray'ın 23 yaşındaki Brezilyalı Lucas Beraldo'yu yakından takip ettiği aktarıldı. Oyuncu PSG'de istediği süreyi bulamıyor.",
+   "url": "https://habersarikirmizi.com/galatasaray-aradigi-oyuncuyu-psgde-buldu"
+  },
+  {
+   "tarih": "2026-12-23T07:00",
+   "gazeteci": "Kicker",
+   "kaynak": "Haber Sarı Kırmızı",
+   "durum": "iddia",
+   "baslik": "Leipzig, Bitshiabu'yu geri istemiyor",
+   "ozet": "Galatasaray'ın kiralık stoperi erken göndermek istediği yazıldı. Leipzig'in, ancak oyuncuya yeni kulüp bulunursa buna yanaşacağı belirtiliyor.",
+   "url": "https://habersarikirmizi.com/galatasaraya-net-cevap-geldi-biz-istemiyoruz-kulup-bulun-yollayin"
+  },
+  {
+   "tarih": "2026-12-23T06:50",
+   "gazeteci": "Fotomaç",
+   "kaynak": "Fotomaç",
+   "durum": "iddia",
+   "baslik": "Sallai için Nottingham Forest'a ret",
+   "ozet": "İngiliz ekibinin Roland Sallai'yi devre arasında bonservisiyle almak istediği, yönetimin ise satışa kapıyı kapattığı öne sürüldü.",
+   "url": "https://www.fotomac.com.tr/galatasaray/2026/12/23/roland-sallaiye-ret"
+  },
+  {
+   "tarih": "2026-12-23T06:00",
+   "gazeteci": "Yakup Çınar",
+   "kaynak": "Haber Sarı Kırmızı",
+   "durum": "iddia",
+   "baslik": "Çınar: Endrick'in gelme ihtimali yok",
+   "ozet": "Çınar ayrıca Bitshiabu, Ugochukwu ve Kaan Ayhan'ın Muşspor maçından sonra takımdan ayrılacağını söylüyor.",
+   "url": "https://habersarikirmizi.com/yakup-cinar-galatasaraya-gelme-ihtimali-sifir-80-milyon-euro-bonservis-verme-niyetleri-var"
+  },
+  {
    "tarih": "2026-12-23T00:01",
    "gazeteci": "Can Bedel",
    "kaynak": "Haber Sarı Kırmızı",
@@ -27,6 +72,15 @@
    "baslik": "Napoli, Gabriel Sara'yı istiyor",
    "ozet": "Napoli'nin 16 milyon euro artı bonus düşündüğü, Galatasaray'ın ise 25 milyon euro beklediği öne sürüldü. Ocakta ayrılık ihtimal dahilinde.",
    "url": "https://habersarikirmizi.com/napoli-16-milyon-euro-ve-bonus-teklif-ediyor-galatasaray-25-milyon-euro-dedi"
+  },
+  {
+   "tarih": "2026-12-22T21:39",
+   "gazeteci": "Arda Özkurt",
+   "kaynak": "Haber Sarı Kırmızı",
+   "durum": "iddia",
+   "baslik": "Jakobs'la yeni sözleşme görüşmesi",
+   "ozet": "Ismail Jakobs'un kalmak istediği, görüşmelerin başladığı aktarıldı. Yeni sözleşmede serbest kalma maddesi olmaması bekleniyor.",
+   "url": "https://habersarikirmizi.com/galatasaray-imzayi-attiriyor-sozlesmesinde-serbest-kalma-maddesi-olmayacak"
   },
   {
    "tarih": "2026-12-22T18:46",
@@ -45,6 +99,15 @@
    "baslik": "Trabzonspor, Kazımcan'ın peşinde",
    "ozet": "Okan Buruk kalmasını istiyor ama oyuncu süre alamıyor. Küçük, bir ayrılık çıkarsa şaşırmayacağını söylüyor.",
    "url": "https://habersarikirmizi.com/ali-naci-kucuk-galatasaraya-oynayacaksam-kalayim-dedi-su-anda-trabzonspor-istiyor"
+  },
+  {
+   "tarih": "2026-12-22T17:25",
+   "gazeteci": "Galatasaray",
+   "kaynak": "beIN SPORTS",
+   "durum": "resmi",
+   "baslik": "Muşspor maçının hazırlıkları tamamlandı",
+   "ozet": "Takım son çalışmasını Kemerburgaz'da taktik ağırlıklı yaptı. Türkiye Kupası 5. tur maçı 23 Aralık 20.30'da RAMS Park'ta.",
+   "url": "https://beinsports.com.tr/haber/galatasaray-musspor-macinin-hazirliklarini-tamamladi"
   },
   {
    "tarih": "2026-12-22T16:48",
