@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Galatasaray istatistik</title>
+<meta name="claude:search" content="Galatasaray istatistik uygulaması: Süper Lig ve Şampiyonlar Ligi puan durumu, oyuncuların ikili mücadele, koşu mesafesi, hız, pas, şut ve savunma verileri, son maçlar ve fikstür. Haberler sekmesinde gazetecilerin günlük Galatasaray haberleri, isme göre süzülür. Oyuncular her istatistiğe göre sıralanır, oyuncuya dokununca tüm rakamları açılır. Sarı kırmızı, telefona uygun.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b080d);--ink:light-dark(#24060e,#fff3da);--soft:light-dark(#74545c,#cfa9a9);--line:light-dark(#eadcdf,#46202a);--card:light-dark(#fff4d6,#2c1018);--red:#a90432;--yel:#fdb912;--bar:light-dark(#a90432,#fdb912);--rest:light-dark(#efc9d2,#6b2436)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.n{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:700;line-height:1.05;margin:0}
+h2{font-size:32px;margin:0 0 4px}h3{font-size:22px}p{margin:0}.s{color:var(--soft);font-size:14px}
+button,select{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.w{max-width:1080px;margin:auto;padding:0 16px}.scroll{overflow-x:auto}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.hero{background:linear-gradient(90deg,var(--red) 50%,var(--yel) 50%)}
+.hero h1{background:#24060e;color:#fff;font-size:26px;padding:14px 16px;text-align:center}
+.two{display:grid;grid-template-columns:1fr 1fr;max-width:1080px;margin:auto}
+.two>div{padding:18px 16px 20px}.two>div:first-child{color:#fff}.two>div:last-child{color:#24060e}
+.two p{font-weight:600}.two .n{font-size:clamp(76px,22vw,150px);line-height:.95}
+.now{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding-block:16px;border-bottom:1px solid var(--line)}
+.now b{display:block;font:700 22px/1.15 "Barlow Condensed",sans-serif}
+</style>
+<header class="hero"><h1>Galatasaray istatistik</h1><div class="two"><div><p>Süper Lig</p><div class="n" id="l1">–</div><p id="l2">Yükleniyor</p></div><div><p>Şampiyonlar Ligi</p><div class="n" id="c1">–</div><p id="c2">Yükleniyor</p></div></div></header>
+<div class="w now"><div><span class="s">Son maç</span><b id="son"></b><span class="s" id="son2"></span></div><div><span class="s">Sıradaki maç</span><b id="sira"></b><span class="s" id="sira2"></span></div></div>
+<style>
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .w{display:grid;grid-template-columns:repeat(5,auto);padding:0 4px}
+nav a{display:grid;place-items:center;min-height:50px;text-decoration:none;color:var(--soft);font-weight:600;font-size:clamp(14px,4vw,16px);border-bottom:4px solid transparent}
+nav a[aria-current]{color:var(--ink);border-color:var(--bar)}
+main.w{padding-block:22px 48px;min-height:60vh}section>*+*{margin-top:14px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 32px}
+.r{display:grid;grid-template-columns:38px 1fr auto;gap:4px 10px;align-items:center;width:100%;padding:9px 0;border:0;border-bottom:1px solid var(--line);background:none;text-align:left}
+.r .no{grid-row:span 2;width:38px;height:38px;border-radius:6px;display:grid;place-items:center;background:linear-gradient(90deg,var(--red) 50%,var(--yel) 50%);font:700 20px/1 "Barlow Condensed",sans-serif;color:#fff;text-shadow:0 0 3px #24060e,0 0 3px #24060e,0 0 3px #24060e}
+.r .n{font-size:22px}.r .s{font-family:Barlow,system-ui,sans-serif;font-weight:400}
+.b{grid-column:2/4;height:9px;background:none;position:relative}.b i{position:absolute;inset:0 auto 0 0;background:var(--bar)}.b i.t{background:var(--rest)}
+.f{display:flex;flex-wrap:wrap;gap:8px}.f button,.f select,.back{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:6px;background:var(--bg)}
+.f select{flex:1 1 100%;font-size:17px;font-weight:600;background:var(--card)}.f [aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th{font-weight:500;color:var(--soft);font-size:14px}td,th{padding:9px 5px;text-align:right;border-bottom:1px solid var(--line)}
+td:nth-child(2),th:nth-child(2){text-align:left}.gs td{background:var(--yel);color:#24060e;font-weight:600}.cut td{border-bottom:3px solid var(--bar)}td.p{font-weight:600}
+.log td,.log th{white-space:nowrap;text-align:right;padding-inline:9px}.log td:first-child,.log th:first-child{text-align:left}
+.m{padding:12px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center}.m .n{font-size:22px}.m .sk{font-size:26px;padding:3px 10px;border-radius:6px}.G{background:var(--red);color:#fff}.B{background:var(--rest)}.K{background:light-dark(#24060e,#000);color:#fff}
+.m details{grid-column:1/3}.m summary{min-height:44px;display:flex;align-items:center;font-weight:600;cursor:pointer;text-decoration:underline}
+.v{display:grid;grid-template-columns:44px 1fr 44px;gap:3px 8px;text-align:center;padding:6px 0;font-weight:600}.v div{grid-column:1/4;display:flex;height:8px;gap:2px}.v i{background:var(--bar)}.v i+i{background:var(--rest)}
+.ph{display:flex;gap:16px;align-items:center;background:var(--red);color:#fff;padding:18px 16px;border-radius:8px}.ph .n{font-size:64px;color:var(--yel)}.ph h2{font-size:34px}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}.big div{background:var(--card);border-radius:8px;padding:12px 14px}.big .n{font-size:38px}
+dl{margin:8px 0 0}dl div{display:grid;grid-template-columns:1fr 64px 64px;padding:8px 0;border-bottom:1px solid var(--line)}dd{margin:0;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}dd+dd{font-weight:400;color:var(--soft)}
+.h{padding:16px 0;border-bottom:1px solid var(--line)}.h .n{font-size:24px;line-height:1.12;margin:3px 0 5px}.h b{color:light-dark(#a90432,#fdb912)}.h p{max-width:68ch}.h a{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weight:600}
+.et{display:inline-block;padding:1px 8px;border-radius:4px;background:var(--rest);color:var(--ink);font-size:13px;font-weight:600}.et.R{background:var(--yel);color:#24060e}.gun{margin-top:26px}#hg{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}#hg button{flex:none}
+footer.w{border-top:1px solid var(--line);padding-block:18px 36px}
+</style>
+<nav aria-label="Bölümler"><div class="w"><a href="#ozet">Özet</a><a href="#haberler">Haberler</a><a href="#puan">Puan</a><a href="#oyuncular">Oyuncular</a><a href="#maclar">Maçlar</a></div></nav>
+<main class="w">
+<section id="v-ozet"><div id="hson" hidden></div><h2>Takımın en iyileri</h2><p class="s">Oyuncuya dokun, bütün rakamları açılsın.</p><div class="g" id="lid"></div></section>
+<section id="v-haberler" hidden><h2>Haberler</h2><p class="s" id="hgun">Haberler yükleniyor.</p><div class="f" id="hg"></div><div id="hl"></div></section>
+<section id="v-puan" hidden><div class="f"><button id="tl" aria-pressed="true">Süper Lig</button><button id="tc" aria-pressed="false">Şampiyonlar Ligi</button></div><div id="tab"></div></section>
+<section id="v-oyuncular" hidden><h2>Oyuncu istatistikleri</h2><div class="f"><select id="met" aria-label="İstatistik seç"></select></div><div class="f" id="poz"></div><div class="f"><button id="top" aria-pressed="true">Toplam</button><button id="d90" aria-pressed="false">90 dakika başına</button></div><p class="s" id="acik"></p><div id="lis"></div></section>
+<section id="v-maclar" hidden><h2>Fikstür</h2><div id="fik"></div><h2 style="margin-top:30px">Oynanan maçlar</h2><div id="mac"></div></section>
+<section id="v-oyuncu" hidden></section>
+</main>
+<footer class="w s"><p id="gun"></p><p>Koşu mesafesi ve hız yalnızca Şampiyonlar Ligi'nden (UEFA) gelir; Süper Lig'de oyuncu bazında açık koşu verisi yayımlanmıyor. Kaynaklar: UEFA, Statz, AiScore, Sportradar. Kişisel, resmî olmayan bir taraftar sayfasıdır.</p></footer>
+<script>{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const N=(v,d)=>v==null?'–':Number(v).toLocaleString('tr-TR',{minimumFractionDigits:d||0,maximumFractionDigits:d||0});
+const dt=(s,o)=>new Date(s.length>10?s+':00+03:00':s+'T12:00:00+03:00').toLocaleString('tr-TR',{timeZone:'Europe/Istanbul',...(o||{day:'numeric',month:'long'})});
+const T='Lig + Şampiyonlar Ligi',S='Süper Lig',C='Şampiyonlar Ligi';
+// kod, ad, grup, kapsam alanı, değer, ondalık, 90'a bölünür mü
+const Q=[
+['ikili','Girdiği ikili mücadele','İkili mücadele','lig',p=>p.lig.ikili,0,1],
+['ikiliK','Kazandığı ikili mücadele','İkili mücadele','lig',p=>p.lig.ikiliK,0,1],
+['ikiliY','İkili mücadele kazanma %','İkili mücadele','lig',p=>p.lig.ikili>=20?100*p.lig.ikiliK/p.lig.ikili:null,1,0],
+['hava','Kazandığı hava topu','İkili mücadele','lig',p=>p.lig.hava,0,1],
+['calim','Başarılı çalım','İkili mücadele','lig',p=>p.lig.calim,0,1],
+['fk','Kazandığı faul','İkili mücadele','lig',p=>p.lig.fk,0,1],
+['km','Koşu mesafesi (km)','Koşu','cl',p=>p.cl?.km,1,1],
+['hiz','En yüksek hız (km/sa)','Koşu','cl',p=>p.cl?.hiz,1,0],
+['gol','Gol','Hücum','toplam',p=>p.toplam.gol,0,1],
+['asist','Asist','Hücum','toplam',p=>p.toplam.asist,0,1],
+['xg','Gol beklentisi (xG)','Hücum','toplam',p=>p.toplam.xg,1,1],
+['sut','Şut','Hücum','lig',p=>p.lig.sut,0,1],
+['isut','İsabetli şut','Hücum','toplam',p=>p.toplam.isut,0,1],
+['kilit','Kilit pas','Pas','toplam',p=>p.toplam.kilit,0,1],
+['buyuk','Yarattığı net fırsat','Pas','lig',p=>p.lig.buyuk,0,1],
+['pas','Pas','Pas','lig',p=>p.lig.pas,0,1],
+['ipas','İsabetli pas','Pas','lig',p=>p.lig.ipas,0,1],
+['pasY','Pas isabeti %','Pas','lig',p=>p.lig.pas>=50?100*p.lig.ipas/p.lig.pas:null,1,0],
+['uzunpas','İsabetli uzun pas','Pas','lig',p=>p.lig.uzunpas,0,1],
+['orta','İsabetli orta','Pas','lig',p=>p.lig.orta,0,1],
+['topkapma','Top kapma','Savunma','toplam',p=>p.toplam.topkapma,0,1],
+['araya','Pas arası','Savunma','lig',p=>p.lig.araya,0,1],
+['uzak','Uzaklaştırma','Savunma','lig',p=>p.lig.uzak,0,1],
+['blok','Bloklanan şut','Savunma','lig',p=>p.lig.blok,0,1],
+['geri','Top kazanma','Savunma','lig',p=>p.lig.geri,0,1],
+['kurtaris','Kurtarış','Kaleci','lig',p=>p.lig.kurtaris,0,1],
+['golsuz','Gol yemediği maç','Kaleci','lig',p=>p.lig.golsuz,0,0],
+['yenilen','Yediği gol','Kaleci','lig',p=>p.lig.yenilen,0,1],
+['dk','Oynadığı dakika','Genel','toplam',p=>p.toplam.dk,0,0],
+['mac','Maç','Genel','toplam',p=>p.toplam.mac,0,0],
+['puan','Maç puanı ortalaması','Genel','lig',p=>p.lig.puan,2,0],
+['faul','Yaptığı faul','Genel','toplam',p=>p.toplam.faul,0,1],
+['sari','Sarı kart','Genel','toplam',p=>p.toplam.sari,0,0]
+].map(a=>({k:a[0],ad:a[1],g:a[2],b:a[3],f:a[4],d:a[5],n:a[6]}));
+const kap={toplam:T,lig:S,cl:C},q=k=>Q.find(x=>x.k===k);
+const p90=(p,m)=>{const v=m.f(p),t=p[m.b]?.dk;return !m.n||v==null||!t?null:v*90/t};
+let D,st={met:'ikili',poz:'Hepsi',d90:false,tab:'l'};
+try{Object.assign(st,JSON.parse(localStorage.gs||'{}'))}catch{}
+if(!q(st.met))st.met='ikili';
+const save=()=>{try{localStorage.gs=JSON.stringify(st)}catch{}};
+const row=(p,m,mx,o90)=>{const v=o90?p90(p,m):m.f(p),d=o90?2:m.d,du=m.k==='ikili',wv=du?(o90?p.lig.ikiliK*90/p.lig.dk:p.lig.ikiliK):0;
+return `<button class="r" data-p="${E(p.id)}"><span class="no">${E(p.no)}</span><span class="n">${E(p.ad)}</span><span class="n">${du?N(wv,o90?2:0)+' <span class="s">/ '+N(v,d)+'</span>':N(v,d)}</span><span class="b">${du?`<i class="t" style="width:${100*v/mx}%"></i><i style="width:${100*wv/mx}%"></i>`:`<i style="width:${100*v/mx}%"></i>`}</span></button>`};
+const rank=(m,o,min)=>D.oyuncular.filter(p=>(st.poz==='Hepsi'||!min||p.poz===st.poz)&&(o?p90(p,m):m.f(p))!=null&&(!o||p[m.b].dk>=180)).sort((a,b)=>(o?p90(b,m)-p90(a,m):m.f(b)-m.f(a)));
+function lider(){$('lid').innerHTML=['gol','asist','ikili','km','hiz','kilit','topkapma','ipas'].map(k=>{const m=q(k),l=rank(m,0,0).slice(0,3);return `<div><h3>${m.k==='ikili'?'İkili mücadele: kazandığı / girdiği':m.ad}</h3><p class="s">${kap[m.b]}</p>${l.map(p=>row(p,m,m.f(l[0]))).join('')}</div>`}).join('')}
+function liste(){const m=q(st.met),o=st.d90&&!!m.n,l=rank(m,o,1),mx=l.length?Math.max(...l.map(p=>o?p90(p,m):m.f(p)),.001):1,hep=D.oyuncular.filter(p=>(st.poz==='Hepsi'||p.poz===st.poz)&&m.f(p)==null).length;
+$('met').value=st.met;$('top').setAttribute('aria-pressed',!o);$('d90').setAttribute('aria-pressed',o);$('d90').disabled=!m.n;
+$('poz').innerHTML=['Hepsi','Kaleci','Defans','Orta saha','Forvet'].map(x=>`<button data-z="${x}" aria-pressed="${st.poz===x}">${x}</button>`).join('');
+$('acik').textContent='Kapsam: '+kap[m.b]+'.'+(m.k==='ikili'?' Koyu kısım kazandığı, açık kısım kaybettiği.':'')+(m.k==='ikiliY'?' En az 20 ikili mücadeleye girenler.':'')+(o?' En az 180 dakika oynayanlar.':'')+(hep&&m.k!=='ikiliY'&&m.g!=='Kaleci'?` ${hep} oyuncunun bu verisi yok.`:'');
+$('lis').innerHTML=l.map(p=>row(p,m,mx,o)).join('')||'<p>Bu seçimde veri yok.</p>'}
+function tablo(){const l=st.tab==='l';$('tl').setAttribute('aria-pressed',l);$('tc').setAttribute('aria-pressed',!l);
+$('tab').innerHTML=`<table><thead><tr><th>#</th><th>Takım</th><th>O</th><th>G</th><th>B</th><th>M</th>${l?'<th>Av</th>':''}<th>P</th></tr></thead><tbody>${(l?D.lig:D.cl).map((t,i)=>`<tr class="${t.takim==='Galatasaray'?'gs':''} ${!l&&(i===7||i===23)?'cut':''}"><td>${i+1}</td><td>${E(t.takim)}</td><td>${N(t.o)}</td><td>${N(t.g)}</td><td>${N(t.b)}</td><td>${N(t.m)}</td>${l?`<td>${t.a-t.y>0?'+':''}${N(t.a-t.y)}</td>`:''}<td class="p">${N(t.p)}</td></tr>`).join('')}</tbody></table>${l?'':'<p class="s" style="margin-top:12px">İlk 8 doğrudan son 16’ya, 9–24 arası play-off turuna kalır. Kalın çizgiler bu sınırları gösterir.</p>'}`}
+const res=m=>{const [a,b]=m.skor.split('-').map(Number),x=m.yer==='D'?b-a:a-b;return x>0?'G':x?'K':'B'};
+const esl=m=>m.yer==='D'?`${E(m.rakip)} – Galatasaray`:`Galatasaray – ${E(m.rakip)}`;
+function maclar(){$('fik').innerHTML=D.fikstur.filter(m=>new Date(m.tarih+':00+03:00')>Date.now()-108e5).map(m=>`<div class="m"><span class="n">${esl(m)}</span><span class="n">${dt(m.tarih,{hour:'2-digit',minute:'2-digit'})}</span><span class="s">${E(m.lig)} · ${dt(m.tarih,{weekday:'long',day:'numeric',month:'long'})}</span></div>`).join('')||'<p>Açıklanmış maç yok.</p>';
+$('mac').innerHTML=D.maclar.map(m=>`<div class="m"><div><span class="n">${esl(m)}</span><br><span class="s">${E(m.lig)} · ${dt(m.tarih)}</span></div><span class="n sk ${res(m)}">${E(m.skor)}</span>${m.ist?`<details><summary>Goller ve maç istatistikleri</summary>${(m.goller||[]).map(g=>`<p>${E(g)}</p>`).join('')}<p class="s" style="margin-top:10px">Solda Galatasaray, sağda ${E(m.rakip)}</p>${m.ist.map(([a,x,y])=>`<div class="v"><span>${N(x)}</span><span class="s">${E(a)}</span><span>${N(y)}</span><div><i style="flex:${+x||0}"></i><i style="flex:${+y||0}"></i></div></div>`).join('')}</details>`:''}</div>`).join('')}
+function oyuncu(id){const p=D.oyuncular.find(x=>x.id===id);if(!p)return false;const G=[...new Set(Q.map(m=>m.g))].filter(g=>g!=='Kaleci'||p.poz==='Kaleci'),L=p.lig;
+const big=[['Maç',N(p.toplam.mac)],['Gol',N(p.toplam.gol)],['Asist',N(p.toplam.asist)],['İkili mücadele',L.ikili?`${N(L.ikiliK)}<span style="font-size:22px"> / ${N(L.ikili)}</span>`:'–'],['Koşu (km)',N(p.cl?.km,1)],['En yüksek hız',N(p.cl?.hiz,1)]];
+$('v-oyuncu').innerHTML=`<button class="back" id="geri">Oyunculara dön</button><div class="ph"><span class="n">${E(p.no)}</span><div><h2>${E(p.ad)}</h2><p>${E(p.poz)}, ${E(p.yas)} yaşında</p></div></div><div class="big">${big.map(b=>`<div><span class="s">${b[0]}</span><div class="n" style="padding:0">${b[1]}</div></div>`).join('')}</div>
+<div class="g">${G.map(g=>{const r=Q.filter(m=>m.g===g&&m.f(p)!=null);return r.length?`<div><h3>${g}</h3><dl><div class="s"><dt></dt><dd style="font-weight:400">Toplam</dd><dd>90 dk</dd></div>${r.map(m=>`<div><dt>${m.ad}<br><span class="s">${kap[m.b]}</span></dt><dd>${N(m.f(p),m.d)}</dd><dd>${N(p90(p,m),2)}</dd></div>`).join('')}</dl></div>`:''}).join('')}</div>
+<h3 style="margin-top:26px">Son maçları</h3>${p.maclar?.length?`<p class="s">Tabloyu yana kaydır.</p><div class="scroll" tabindex="0"><table class="log"><thead><tr><th>Maç</th>${['Dk','Puan','Gol','Asist','Şut','Kilit pas','Pas','Kaz. ikili','Hava topu','Çalım','Top kapma','Pas arası','Uzaklaştırma'].map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${p.maclar.map(m=>`<tr><td><b>${E(m.rakip)}</b> ${E(m.skor)}<br><span class="s">${dt(m.tarih,{day:'numeric',month:'short'})} · ${m.yer==='D'?'deplasman':'ev'}</span></td><td>${N(m.dk)}</td><td>${N(m.puan,1)}</td><td>${N(m.gol)}</td><td>${N(m.asist)}</td><td>${N(m.sut)}</td><td>${N(m.kilit)}</td><td>${N(m.ipas)}/${N(m.pas)}</td>${['ikiliK','hava','calim','topkapma','araya','uzak'].map(k=>`<td>${N(m[k])}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:'<p class="s">Bu oyuncunun maç maç dökümü henüz eklenmedi.</p>'}`;return true}
+function git(ilk){if(!D)return;let h=location.hash.slice(1)||'ozet',o=h.startsWith('oyuncu-')&&oyuncu(h.slice(7));if(!o&&!['ozet','haberler','puan','oyuncular','maclar'].includes(h))h='ozet';
+for(const x of ['ozet','haberler','puan','oyuncular','maclar'])$('v-'+x).hidden=o||x!==h;$('v-oyuncu').hidden=!o;
+for(const a of document.querySelectorAll('nav a'))a.hash==='#'+(o?'oyuncular':h)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+if(!ilk){const y=document.querySelector('main').offsetTop-50;if(scrollY>y||o)scrollTo(0,y)}}
+function basla(){const f=l=>l.findIndex(t=>t.takim==='Galatasaray'),i=f(D.lig),j=f(D.cl),m=D.maclar[0],s=D.fikstur.find(x=>new Date(x.tarih+':00+03:00')>Date.now()-108e5);
+$('l1').textContent=i+1+'.';$('l2').textContent=`${D.lig[i].p} puan, ${D.lig[i].o} maç`;$('c1').textContent=j+1+'.';$('c2').textContent=`${D.cl[j].p} puan, ${D.cl[j].o} maç`;
+$('son').textContent=(m.yer==='D'?`${m.rakip} ${m.skor} Galatasaray`:`Galatasaray ${m.skor} ${m.rakip}`);$('son2').textContent=`${m.lig}, ${dt(m.tarih)}`;
+if(s){$('sira').textContent=esl(s).replace(/&#(\d+);/g,(_,c)=>String.fromCharCode(c));$('sira2').textContent=`${s.lig}, ${dt(s.tarih,{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}`}else $('sira').textContent='Açıklanmadı';
+$('gun').textContent=`Son güncelleme: ${dt(D.meta.guncelleme,{day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit'})}. Oyuncu verileri ${dt(D.meta.istatistikTarihi)} maçına kadar; kupa maçları dahil değil.`;
+$('met').innerHTML=[...new Set(Q.map(m=>m.g))].map(g=>`<optgroup label="${g}">${Q.filter(m=>m.g===g).map(m=>`<option value="${m.k}">${m.ad}</option>`).join('')}</optgroup>`).join('');
+lider();tablo();liste();maclar();git(true)}
+$('tl').onclick=()=>{st.tab='l';tablo();save()};$('tc').onclick=()=>{st.tab='c';tablo();save()};
+$('met').onchange=e=>{st.met=e.target.value;liste();save()};$('top').onclick=()=>{st.d90=false;liste();save()};$('d90').onclick=()=>{st.d90=true;liste();save()};
+document.addEventListener('click',e=>{const r=e.target.closest('[data-p]'),z=e.target.closest('[data-z]');if(r)location.hash='oyuncu-'+r.dataset.p;if(z){st.poz=z.dataset.z;liste();save();document.querySelector(`[data-z="${st.poz}"]`).focus()}if(e.target.id==='geri')location.hash='oyuncular'});
+addEventListener('hashchange',()=>git());
+// Haberler: haberler.json ayrı dosyadır, istatistik verisinden bağımsız yüklenir
+let H=[],hk='Hepsi';
+const DU={iddia:'İddia',resmi:'Resmî',yalanlama:'Yalanlama'},gk=t=>t.slice(0,10),bg=n=>new Date(Date.now()-n*864e5).toLocaleDateString('sv-SE',{timeZone:'Europe/Istanbul'});
+const gad=g=>g===bg(0)?'Bugün':g===bg(1)?'Dün':dt(g,{day:'numeric',month:'long',weekday:'long'});
+const hab=(h,gun)=>`<article class="h"><span class="s"><b>${E(h.gazeteci)}</b> · ${gun?gad(gk(h.tarih))+(h.tarih.length>10?' ':''):''}${h.tarih.length>10?E(h.tarih.slice(11,16)):gun?'':'saat belirtilmemiş'}</span><h3 class="n">${E(h.baslik)}</h3><p>${E(h.ozet)}</p><p style="margin-top:6px"><span class="et ${h.durum==='resmi'?'R':''}">${DU[h.durum]||'İddia'}</span> ${/^https:\/\//.test(h.url)?`<a href="${E(h.url)}" target="_blank" rel="noopener">${E(h.kaynak)}: haberi aç</a>`:E(h.kaynak)}</p></article>`;
+function haberler(){const l=H.filter(h=>hk==='Hepsi'||h.gazeteci===hk),bas=['Yağız Sabuncuoğlu','Ertan Süzgün'],tum=[...new Set(H.map(h=>h.gazeteci))],ad=[...bas.filter(a=>tum.includes(a)),...tum.filter(a=>!bas.includes(a))],kay=$('hg').scrollLeft;
+$('hg').innerHTML=['Hepsi',...ad].map(a=>`<button data-h="${E(a)}" aria-pressed="${a===hk}">${E(a)}</button>`).join('');$('hg').scrollLeft=kay;
+let g='';$('hl').innerHTML=l.map(h=>{const y=gk(h.tarih),b=y!==g?`<h2 class="gun">${gad(y)}</h2>`:'';g=y;return b+hab(h)}).join('')||'<p>Henüz haber yok.</p>'}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(b){hk=b.dataset.h;haberler();[...document.querySelectorAll('[data-h]')].find(x=>x.dataset.h===hk)?.focus()}});
+fetch('haberler.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{H=d.haberler.slice().sort((a,b)=>b.tarih.localeCompare(a.tarih));
+$('hgun').textContent=`Son tarama: ${dt(d.guncelleme,{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}. Özetler kısadır, ayrıntı için haberi aç.`;haberler();
+if(H.length){$('hson').innerHTML='<h2>Son haberler</h2>'+H.slice(0,2).map(h=>hab(h,1)).join('')+'<button class="back" id="hhep" style="margin:14px 0 24px">Tüm haberler</button>';$('hson').hidden=false;$('hhep').onclick=()=>location.hash='haberler'}
+}).catch(()=>{$('hgun').textContent='Haberler yüklenemedi, sayfayı yenile.'});
+fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;basla()}).catch(()=>{$('l2').textContent=$('c2').textContent='Veri yüklenemedi, sayfayı yenile'});
+}</script></body></html>
