@@ -1,6 +1,60 @@
 {
- "guncelleme": "2026-12-24T08:00",
+ "guncelleme": "2026-12-25T07:59",
  "haberler": [
+  {
+   "tarih": "2026-12-25T06:50",
+   "gazeteci": "Fotomaç",
+   "kaynak": "Fotomaç",
+   "durum": "iddia",
+   "baslik": "Stoper için Renato Veiga'ya yeni hamle",
+   "ozet": "Galatasaray'ın Villarreal'le yeniden temas kurmaya hazırlandığı yazıldı. Ugochukwu ve Bitshiabu'nun ayrılığıyla kadroda yer açılması bekleniyor.",
+   "url": "https://www.fotomac.com.tr/galatasaray/2026/12/25/galatasaraydan-renato-veiga-bombasi-teklif-edilecek-rakam"
+  },
+  {
+   "tarih": "2026-12-25T06:40",
+   "gazeteci": "Corriere dello Sport",
+   "kaynak": "A Spor",
+   "durum": "iddia",
+   "baslik": "Fiorentina, Torreira'da ısrarcı",
+   "ozet": "İtalyan basınına göre Fiorentina, Lucas Torreira'yı geri almak istiyor. Menajeri Pablo Bentancur, Güney Amerika'ya dönüşü çok düşük ihtimal görüyor.",
+   "url": "https://aspor.com.tr/galatasaray/2026/12/25/torreira-transferinden-vazgecmiyorlar-yonetim-ne-yapacagini-sasirdi"
+  },
+  {
+   "tarih": "2026-12-24",
+   "gazeteci": "Galatasaray",
+   "kaynak": "Ajansspor",
+   "durum": "resmi",
+   "baslik": "Osimhen ve Leao'nun tedavisi sürüyor",
+   "ozet": "Kulübe göre iki oyuncunun çalışmaları plana uygun ilerliyor. Osimhen Kemerburgaz'da salonda ve sahada, Leao ise Portekiz'de fizyoterapistlerle çalışıyor.",
+   "url": "https://ajansspor.com/haber/osimhen-ve-leaonun-sakatliginda-son-durum-ne-gsaray-acikladi-741944"
+  },
+  {
+   "tarih": "2026-12-24",
+   "gazeteci": "Ali Naci Küçük",
+   "kaynak": "Ajansspor",
+   "durum": "iddia",
+   "baslik": "Küçük: Tammy Abraham önerildi",
+   "ozet": "Aston Villa'nın eski Beşiktaşlı golcüsü kiralık olarak önerilmiş. Bonservis ödenmeyeceği için yönetimin fikre sıcak baktığı aktarılıyor.",
+   "url": "https://ajansspor.com/haber/galatasaraya-ezeli-rakibinin-eski-golcusu-onerildi-yonetim-sicak-bakiyor-741902"
+  },
+  {
+   "tarih": "2026-12-24T10:47",
+   "gazeteci": "Sabah",
+   "kaynak": "Fotomaç",
+   "durum": "iddia",
+   "baslik": "Forvet listesinde ilk sıra Felipe Augusto'nun",
+   "ozet": "Sabah, Zenitli oyuncunun listenin başında olduğunu yazdı. Satın alma opsiyonlu kiralama üzerinde durulduğu belirtiliyor.",
+   "url": "https://www.fotomac.com.tr/galatasaray/2026/12/24/galatasaraydan-felipe-augusto-surprizi-okan-buruk-onay-verdi"
+  },
+  {
+   "tarih": "2026-12-24T09:28",
+   "gazeteci": "Transfermarkt",
+   "kaynak": "A Spor",
+   "durum": "iddia",
+   "baslik": "Sörloth için Atletico'yla temas iddiası",
+   "ozet": "Golcü arayan Galatasaray'ın Alexander Sörloth için devreye girdiği öne sürüldü. Fenerbahçe'nin de oyuncuyu istediği yazılıyor.",
+   "url": "https://www.aspor.com.tr/galatasaray/2026/12/24/galatasaraydan-transferde-dev-calim-fenerbahce-istiyordu-cimbom-devreye-girdi"
+  },
   {
    "tarih": "2026-12-24T07:26",
    "gazeteci": "Milliyet",
