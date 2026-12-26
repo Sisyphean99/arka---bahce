@@ -1,6 +1,60 @@
 {
- "guncelleme": "2026-12-25T07:59",
+ "guncelleme": "2026-12-26T07:59",
  "haberler": [
+  {
+   "tarih": "2026-12-26T06:50",
+   "gazeteci": "Tuttomercato",
+   "kaynak": "Fotomaç",
+   "durum": "iddia",
+   "baslik": "İlkay Gündoğan'a Monza ve Sassuolo ilgisi",
+   "ozet": "İtalyan basınına göre iki kulüp oyuncuyu izliyor ama henüz somut teklif yok. Galatasaray'ın ocakta bedelsiz ayrılığa sıcak baktığı yazılıyor.",
+   "url": "https://www.fotomac.com.tr/galatasaray/2026/12/26/galatasarayda-o-yildiz-icin-italyanlar-devrede-gozden-cikarildi"
+  },
+  {
+   "tarih": "2026-12-26T06:50",
+   "gazeteci": "Galatasaray",
+   "kaynak": "Fotomaç",
+   "durum": "resmi",
+   "baslik": "Dursun Özbek: Transfer çalışması aylar önce başladı",
+   "ozet": "Başkan Özbek, takviyelerin teknik heyetin ve izleme ekibinin isteklerine göre yapılacağını söyledi.",
+   "url": "https://www.fotomac.com.tr/galatasaray/2026/12/26/gerekeni-yapacagiz"
+  },
+  {
+   "tarih": "2026-12-26T06:50",
+   "gazeteci": "Fotomaç",
+   "kaynak": "Fotomaç",
+   "durum": "iddia",
+   "baslik": "RAMS Park'ta yeni çim serildi",
+   "ozet": "Çimin oturması için en az bir hafta gerekiyor. Yeni zemindeki ilk maçın 19 Ocak'taki Feyenoord karşılaşması olacağı yazıldı.",
+   "url": "https://www.fotomac.com.tr/galatasaray/2026/12/26/zemin-yeni-yila-hazir"
+  },
+  {
+   "tarih": "2026-12-25T21:29",
+   "gazeteci": "Galatasaray",
+   "kaynak": "A Haber",
+   "durum": "resmi",
+   "baslik": "Dursun Özbek, Osimhen'in ayrılığını reddetti",
+   "ozet": "Başkan Özbek, Victor Osimhen'in gideceği yönündeki haberlere karşı çıktı ve oyuncunun kulübe bağlılığının tartışılmayacağını söyledi.",
+   "url": "https://www.ahaber.com.tr/spor/galatasaray/2026/12/25/galatasarayda-osimhen-bilmecesi-dursun-ozbek-son-noktayi-koydu"
+  },
+  {
+   "tarih": "2026-12-25T18:39",
+   "gazeteci": "Match TV",
+   "kaynak": "Fotomaç",
+   "durum": "iddia",
+   "baslik": "Batrakov'un menajerinden pasaport yorumu",
+   "ozet": "Vladimir Kuzmichev, Rus pasaportunun Aleksey Batrakov'un ileride İngiltere veya Almanya'nın büyük kulüplerine geçişini zorlaştırabileceğini söyledi.",
+   "url": "https://fotomac.com.tr/galatasaray/2026/12/25/aleksey-batrakova-transfer-engeli-menajeri-resmen-acikladi"
+  },
+  {
+   "tarih": "2026-12-25T17:05",
+   "gazeteci": "Ertan Süzgün",
+   "kaynak": "GZT",
+   "durum": "iddia",
+   "baslik": "Süzgün: Arda Ünyay Başakşehir'e yakın",
+   "ozet": "Süzgün'ün haberine göre Başakşehir genç savunmacıyı kiralık değil, bonservisiyle almak istiyor. Transfer henüz resmîleşmedi.",
+   "url": "https://www.gzt.com/spor/galatasaray-arda-unyay-ile-yollari-ayiriyor-basaksehir-galatasaraydan-arda-unyayi-transfer-etmek-uzere-4293295"
+  },
   {
    "tarih": "2026-12-25T06:50",
    "gazeteci": "Fotomaç",
@@ -18,24 +72,6 @@
    "baslik": "Fiorentina, Torreira'da ısrarcı",
    "ozet": "İtalyan basınına göre Fiorentina, Lucas Torreira'yı geri almak istiyor. Menajeri Pablo Bentancur, Güney Amerika'ya dönüşü çok düşük ihtimal görüyor.",
    "url": "https://aspor.com.tr/galatasaray/2026/12/25/torreira-transferinden-vazgecmiyorlar-yonetim-ne-yapacagini-sasirdi"
-  },
-  {
-   "tarih": "2026-12-24",
-   "gazeteci": "Galatasaray",
-   "kaynak": "Ajansspor",
-   "durum": "resmi",
-   "baslik": "Osimhen ve Leao'nun tedavisi sürüyor",
-   "ozet": "Kulübe göre iki oyuncunun çalışmaları plana uygun ilerliyor. Osimhen Kemerburgaz'da salonda ve sahada, Leao ise Portekiz'de fizyoterapistlerle çalışıyor.",
-   "url": "https://ajansspor.com/haber/osimhen-ve-leaonun-sakatliginda-son-durum-ne-gsaray-acikladi-741944"
-  },
-  {
-   "tarih": "2026-12-24",
-   "gazeteci": "Ali Naci Küçük",
-   "kaynak": "Ajansspor",
-   "durum": "iddia",
-   "baslik": "Küçük: Tammy Abraham önerildi",
-   "ozet": "Aston Villa'nın eski Beşiktaşlı golcüsü kiralık olarak önerilmiş. Bonservis ödenmeyeceği için yönetimin fikre sıcak baktığı aktarılıyor.",
-   "url": "https://ajansspor.com/haber/galatasaraya-ezeli-rakibinin-eski-golcusu-onerildi-yonetim-sicak-bakiyor-741902"
   },
   {
    "tarih": "2026-12-24T10:47",
@@ -63,6 +99,24 @@
    "baslik": "Gabriel Sara'ya Napoli görüşmesi izni yok",
    "ozet": "Napoli'nin ilgi mektubu yolladığı, yönetimin ise oyuncunun görüşmesine izin vermediği yazıldı. Sara'nın en az yaza kadar kalması planlanıyor.",
    "url": "https://www.milliyet.com.tr/skorer/galatasaray-gabriel-sara-icin-son-noktayi-koydu-transfer-gorusmesine-ret-7729130"
+  },
+  {
+   "tarih": "2026-12-24",
+   "gazeteci": "Galatasaray",
+   "kaynak": "Ajansspor",
+   "durum": "resmi",
+   "baslik": "Osimhen ve Leao'nun tedavisi sürüyor",
+   "ozet": "Kulübe göre iki oyuncunun çalışmaları plana uygun ilerliyor. Osimhen Kemerburgaz'da salonda ve sahada, Leao ise Portekiz'de fizyoterapistlerle çalışıyor.",
+   "url": "https://ajansspor.com/haber/osimhen-ve-leaonun-sakatliginda-son-durum-ne-gsaray-acikladi-741944"
+  },
+  {
+   "tarih": "2026-12-24",
+   "gazeteci": "Ali Naci Küçük",
+   "kaynak": "Ajansspor",
+   "durum": "iddia",
+   "baslik": "Küçük: Tammy Abraham önerildi",
+   "ozet": "Aston Villa'nın eski Beşiktaşlı golcüsü kiralık olarak önerilmiş. Bonservis ödenmeyeceği için yönetimin fikre sıcak baktığı aktarılıyor.",
+   "url": "https://ajansspor.com/haber/galatasaraya-ezeli-rakibinin-eski-golcusu-onerildi-yonetim-sicak-bakiyor-741902"
   },
   {
    "tarih": "2026-12-23T23:52",
