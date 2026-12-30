@@ -1,6 +1,51 @@
 {
- "guncelleme": "2026-12-29T08:00",
+ "guncelleme": "2026-12-30T08:00",
  "haberler": [
+  {
+   "tarih": "2026-12-30T06:50",
+   "gazeteci": "Fotomaç",
+   "kaynak": "Fotomaç",
+   "durum": "iddia",
+   "baslik": "Batrakov'un serbest kalma bedeli yükseliyor",
+   "ozet": "Habere göre Aleksey Batrakov'la sözleşme revizesinde anlaşıldı. Bedel 55 milyon eurodan 85 milyon euroya çıkacak, maaşı değişmeyecek.",
+   "url": "https://www.fotomac.com.tr/galatasaray/2026/12/30/batrakovda-islem-tamam"
+  },
+  {
+   "tarih": "2026-12-30T06:50",
+   "gazeteci": "Fotomaç",
+   "kaynak": "Fotomaç",
+   "durum": "iddia",
+   "baslik": "Okan Buruk forvete Romulo'yu istiyor",
+   "ozet": "Habere göre Buruk, Göztepe'den tanınan Leipzigli golcünün transferini özellikle istiyor. Listede Boteli, Demirovic ve Sörloth da var.",
+   "url": "https://www.fotomac.com.tr/galatasaray/2026/12/30/romulo-bombasi"
+  },
+  {
+   "tarih": "2026-12-30T06:50",
+   "gazeteci": "Fotomaç",
+   "kaynak": "Fotomaç",
+   "durum": "iddia",
+   "baslik": "Süper Kupa'da kaleyi Jankat Yılmaz koruyabilir",
+   "ozet": "Habere göre Okan Buruk, 4 Ocak'taki Konyaspor maçında Uğurcan Çakır'ı dinlendirmeyi düşünüyor. Takım 3 Ocak'ta Adana'ya gidecek.",
+   "url": "https://www.fotomac.com.tr/galatasaray/2026/12/30/aslan-sahaya-iniyor"
+  },
+  {
+   "tarih": "2026-12-29T18:38",
+   "gazeteci": "Ertan Süzgün",
+   "kaynak": "Öğretmenler Sitesi",
+   "durum": "iddia",
+   "baslik": "Süzgün: Palace, Barış Alper'in temsilcileriyle görüştü",
+   "ozet": "Süzgün'e göre Crystal Palace, Barış Alper Yılmaz'ın temsilcileriyle İngiltere'de bir araya geldi. Görüşmenin içeriği paylaşılmadı.",
+   "url": "https://ogretmenlersitesi.com/haber/crystal-palace-baris-alper-yilmazin-temsilcileriyle-gorusme-gerceklestirdi-349144"
+  },
+  {
+   "tarih": "2026-12-29T08:16",
+   "gazeteci": "Serhan Türk",
+   "kaynak": "Sözcü",
+   "durum": "iddia",
+   "baslik": "Türk: Barış Alper için resmî teklif yok",
+   "ozet": "DHA muhabirine göre Galatasaray, Barış Alper Yılmaz'ı satmak istemiyor. Menajerinin Tottenham'la da görüşmesi bekleniyor.",
+   "url": "https://www.sozcu.com.tr/galatasaray-bir-saniye-bile-dusunmedi-baris-alper-yilmaz-kararini-verdi-p394499"
+  },
   {
    "tarih": "2026-12-29T06:50",
    "gazeteci": "Fotomaç",
@@ -27,6 +72,15 @@
    "baslik": "Dursun Özbek: Bu sezon iddialıyız",
    "ozet": "Başkan Özbek, GSYİAD'ın yeni yıl galasında Süper Lig'de ve Avrupa'da en iyisini hedeflediklerini söyledi, teknik direktöre ve oyunculara teşekkür etti.",
    "url": "https://www.fotomac.com.tr/galatasaray/2026/12/29/ozbek-bu-sene-iddialiyiz"
+  },
+  {
+   "tarih": "2026-12-29",
+   "gazeteci": "Tuncay Maldan",
+   "kaynak": "Ajansspor",
+   "durum": "iddia",
+   "baslik": "Barış Alper'in menajeri Palace görüşmesini doğruladı",
+   "ozet": "Maldan, Crystal Palace'ın oyuncunun durumunu sorduğunu söyledi. Barış Alper'in mutlu olduğunu, önce Galatasaray'la konuşulması gerektiğini ekledi.",
+   "url": "https://ajansspor.com/haber/baris-alper-yilmazin-menajeri-crystal-palace-ile-gorustu-742464"
   },
   {
    "tarih": "2026-12-28T22:19",
@@ -72,6 +126,15 @@
    "baslik": "Garnacho için sezon sonuna kadar kiralama planı",
    "ozet": "Habere göre Galatasaray, Chelsea'nin Aston Villa'da kiralık oynayan kanadı Alejandro Garnacho'yu zorunlu satın alma olmadan kiralamak istiyor.",
    "url": "https://www.aspor.com.tr/galatasaray/2026/12/28/galatasaraydan-fenerbahceye-transfer-calimi-dunya-yildizina-talip-oldular"
+  },
+  {
+   "tarih": "2026-12-28",
+   "gazeteci": "Yağız Sabuncuoğlu",
+   "kaynak": "Ajansspor",
+   "durum": "iddia",
+   "baslik": "Sabuncuoğlu: Barış Alper'in şartları soruldu",
+   "ozet": "Sabuncuoğlu'na göre Crystal Palace ve Newcastle, Barış Alper Yılmaz'ın transfer şartlarını öğrenmek istedi. Napoli de oyuncuyu yeniden listesine aldı.",
+   "url": "https://ajansspor.com/haber/baris-alper-yilmazin-sartlarini-sordular-742326"
   },
   {
    "tarih": "2026-12-27T09:49",
@@ -387,60 +450,6 @@
    "baslik": "Trabzonspor, Kazımcan'ın peşinde",
    "ozet": "Okan Buruk kalmasını istiyor ama oyuncu süre alamıyor. Küçük, bir ayrılık çıkarsa şaşırmayacağını söylüyor.",
    "url": "https://habersarikirmizi.com/ali-naci-kucuk-galatasaraya-oynayacaksam-kalayim-dedi-su-anda-trabzonspor-istiyor"
-  },
-  {
-   "tarih": "2026-12-22T17:25",
-   "gazeteci": "Galatasaray",
-   "kaynak": "beIN SPORTS",
-   "durum": "resmi",
-   "baslik": "Muşspor maçının hazırlıkları tamamlandı",
-   "ozet": "Takım son çalışmasını Kemerburgaz'da taktik ağırlıklı yaptı. Türkiye Kupası 5. tur maçı 23 Aralık 20.30'da RAMS Park'ta.",
-   "url": "https://beinsports.com.tr/haber/galatasaray-musspor-macinin-hazirliklarini-tamamladi"
-  },
-  {
-   "tarih": "2026-12-22T16:48",
-   "gazeteci": "Fabrizio Romano",
-   "kaynak": "A Spor",
-   "durum": "iddia",
-   "baslik": "İtalya'dan İlkay Gündoğan'a ilgi",
-   "ozet": "Birkaç İtalyan kulübü, Modric'inkine benzer bir transferin mümkün olup olmadığını yokluyor. Romano, Milan'ı kastetmediğini belirtti.",
-   "url": "https://www.aspor.com.tr/galatasaray/2026/12/22/italyan-gazeteciden-flas-ilkay-gundogan-iddiasi-modric-formulu"
-  },
-  {
-   "tarih": "2026-12-22T15:35",
-   "gazeteci": "Nevzat Dindar",
-   "kaynak": "Haber Sarı Kırmızı",
-   "durum": "iddia",
-   "baslik": "Dindar: Augusto şu an hedefte değil",
-   "ozet": "Kulüp, Felipe Augusto haberlerini yalanlamış. Dindar yerli transferde ilk sıraya Rizespor'un sağ beki Mithat Pala'yı koyuyor. Sane için resmî teklif yok.",
-   "url": "https://habersarikirmizi.com/nevzat-dindar-galatasaray-teklif-yapti-ama-oyuncu-ne-kadar-oynayip-oynayamayacagini-dusunuyor"
-  },
-  {
-   "tarih": "2026-12-22T08:30",
-   "gazeteci": "Yağız Sabuncuoğlu",
-   "kaynak": "Haber Sarı Kırmızı",
-   "durum": "iddia",
-   "baslik": "Sabuncuoğlu'ndan Augusto'ya övgü",
-   "ozet": "Zenitli Felipe Augusto'yu Osimhen'in arkasına alınabilecek en iyi isim olarak görüyor, tek santrfor olarak ise uygun bulmuyor.",
-   "url": "https://habersarikirmizi.com/yagiz-sabuncuoglu-galatasarayin-osimhenin-arkasina-alabilecegi-dunyadaki-en-iyi-oyuncu-acayip-bir-transfer-olur"
-  },
-  {
-   "tarih": "2026-12-21T23:55",
-   "gazeteci": "Yağız Sabuncuoğlu",
-   "kaynak": "Haber Sarı Kırmızı",
-   "durum": "iddia",
-   "baslik": "Santrfor listesinin başında Augusto var",
-   "ozet": "Sabuncuoğlu, satın alma opsiyonlu bir kiralama teklifi bekliyor. Opsiyonun 20 milyon euroyu geçeceğini tahmin ediyor.",
-   "url": "https://habersarikirmizi.com/yagiz-sabuncuoglu-galatasarayda-santrfor-transferi-icin-listenin-tepesinde-20-milyon-euronun-uzerinde"
-  },
-  {
-   "tarih": "2026-12-16T19:50",
-   "gazeteci": "Ertan Süzgün",
-   "kaynak": "Haber Sarı Kırmızı",
-   "durum": "iddia",
-   "baslik": "Süzgün: Devre arasında en fazla iki transfer",
-   "ozet": "Süzgün'e göre İlkay Gündoğan'la sezon sonunda yollar ayrılacak. Yönetim, Jakobs'un sözleşmesindeki iki yıllık opsiyonu kaldırmak için zam düşünüyor.",
-   "url": "https://habersarikirmizi.com/ertan-suzgun-galatasaray-122-olmak-uzere-5-yillik-sozlesme-imzalamis-yeni-gorusme-yapildi"
   }
  ]
 }
