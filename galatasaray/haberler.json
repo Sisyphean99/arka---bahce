@@ -1,6 +1,78 @@
 {
- "guncelleme": "2026-12-31T07:59",
+ "guncelleme": "2027-01-01T08:00",
  "haberler": [
+  {
+   "tarih": "2027-01-01T06:50",
+   "gazeteci": "Fotomaç",
+   "kaynak": "Fotomaç",
+   "durum": "iddia",
+   "baslik": "Marcus Rashford için teklif hazırlığı iddiası",
+   "ozet": "Fotomaç'a göre Galatasaray, Manchester United'dan Rashford'ı zorunlu satın alma opsiyonuyla istiyor. Roma ve Everton da ilgileniyor.",
+   "url": "https://www.fotomac.com.tr/galatasaray/2027/01/01/galatasaraydan-marcus-rashforda-hucum-transferde-flas-osimhen-onerisi"
+  },
+  {
+   "tarih": "2027-01-01T06:50",
+   "gazeteci": "Fotomaç",
+   "kaynak": "Fotomaç",
+   "durum": "iddia",
+   "baslik": "Al Hilal'den Kader Meite için kiralama planı",
+   "ozet": "Habere göre yönetim 19 yaşındaki forveti sezon sonuna kadar opsiyonsuz kiralamak istiyor. Tottenham ve Aston Villa da takipte.",
+   "url": "https://www.fotomac.com.tr/galatasaray/2027/01/01/galatasaraydan-osimhene-19luk-alternatif-kader-meite"
+  },
+  {
+   "tarih": "2027-01-01T00:33",
+   "gazeteci": "Ertan Süzgün",
+   "kaynak": "Öğretmenler Sitesi",
+   "durum": "iddia",
+   "baslik": "Süzgün: Kış transfer dönemi başladı",
+   "ozet": "Süzgün, Türkiye'de kış transfer döneminin açıldığını duyurdu. Habere göre dönem 5 Şubat'a kadar sürecek.",
+   "url": "https://ogretmenlersitesi.com/haber/ertan-suzgun-turkiyede-kis-transfer-doneminin-basladigini-duyurdu-349527"
+  },
+  {
+   "tarih": "2026-12-31T20:35",
+   "gazeteci": "Galatasaray",
+   "kaynak": "A Spor",
+   "durum": "resmi",
+   "baslik": "Konyaspor maçı hazırlıkları sürdü",
+   "ozet": "Takım, Okan Buruk yönetiminde Kemerburgaz'da çalıştı. Süper Kupa yarı finali 4 Ocak'ta Adana'da oynanacak.",
+   "url": "https://www.aspor.com.tr/galatasaray/2026/12/31/galatasaray-super-kupada-konyaspor-ile-yapacagi-macin-hazirliklarini-surdurdu"
+  },
+  {
+   "tarih": "2026-12-31T17:52",
+   "gazeteci": "Ertan Süzgün",
+   "kaynak": "Öğretmenler Sitesi",
+   "durum": "iddia",
+   "baslik": "Süzgün: Harcama limitinde Galatasaray ilk sırada",
+   "ozet": "Süzgün'ün paylaştığı TFF tablosuna göre Galatasaray'ın limiti yaklaşık 11,69 milyar TL; Fenerbahçe 11,41 milyar TL ile ikinci.",
+   "url": "https://ogretmenlersitesi.com/haber/tff-super-lig-kulupleri-icin-kis-transfer-donemi-harcama-limitleri-aciklandi-349450"
+  },
+  {
+   "tarih": "2026-12-31T15:05",
+   "gazeteci": "Dursun Ali Bulut",
+   "kaynak": "Timeturk",
+   "durum": "iddia",
+   "baslik": "Ilenikhena için kiralama teklifi bekleniyor",
+   "ozet": "Bulut'a göre Al-Ittihad'a önümüzdeki hafta George Ilenikhena için satın alma opsiyonlu kiralama teklifi sunulacak.",
+   "url": "https://www.timeturk.com/gs-transfer-cska-ile-galatasaray-arasinda-kislyakta-10-milyon-fark-var"
+  },
+  {
+   "tarih": "2026-12-31T14:26",
+   "gazeteci": "Galatasaray",
+   "kaynak": "Milliyet",
+   "durum": "resmi",
+   "baslik": "Dursun Özbek'ten beşinci şampiyonluk hedefi",
+   "ozet": "Başkan Özbek yeni yıl mesajında üst üste beşinci şampiyonluğu ve tüm branşlarda yeni kupaları hedef gösterdi.",
+   "url": "https://www.milliyet.com.tr/skorer/dursun-ozbekten-yeni-yil-mesaji-ust-uste-besinci-sampiyonluk-galatasaraya-cok-yakisacak-7835530"
+  },
+  {
+   "tarih": "2026-12-31T09:35",
+   "gazeteci": "La Gazzetta dello Sport",
+   "kaynak": "Hürriyet",
+   "durum": "iddia",
+   "baslik": "Napoli, Gabriel Sara ve Singo'yu istiyor iddiası",
+   "ozet": "İtalyan gazetesine göre Sara, Noa Lang transferinde koz olabilir. Singo için henüz net bir teklif yok.",
+   "url": "https://www.hurriyet.com.tr/sporarena/galatasaray-ve-napolide-pazarliklar-basliyor-2-ayrilik-1-transfer-43432672"
+  },
   {
    "tarih": "2026-12-31T06:50",
    "gazeteci": "Africafoot",
@@ -378,78 +450,6 @@
    "baslik": "Osimhen ve Leao'nun tedavisi sürüyor",
    "ozet": "Kulübe göre iki oyuncunun çalışmaları plana uygun ilerliyor. Osimhen Kemerburgaz'da salonda ve sahada, Leao ise Portekiz'de fizyoterapistlerle çalışıyor.",
    "url": "https://ajansspor.com/haber/osimhen-ve-leaonun-sakatliginda-son-durum-ne-gsaray-acikladi-741944"
-  },
-  {
-   "tarih": "2026-12-24",
-   "gazeteci": "Ali Naci Küçük",
-   "kaynak": "Ajansspor",
-   "durum": "iddia",
-   "baslik": "Küçük: Tammy Abraham önerildi",
-   "ozet": "Aston Villa'nın eski Beşiktaşlı golcüsü kiralık olarak önerilmiş. Bonservis ödenmeyeceği için yönetimin fikre sıcak baktığı aktarılıyor.",
-   "url": "https://ajansspor.com/haber/galatasaraya-ezeli-rakibinin-eski-golcusu-onerildi-yonetim-sicak-bakiyor-741902"
-  },
-  {
-   "tarih": "2026-12-23T23:52",
-   "gazeteci": "Milliyet",
-   "kaynak": "Milliyet",
-   "durum": "resmi",
-   "baslik": "Kupada Muşspor'a 7-0, tur geçildi",
-   "ozet": "Berat Luş ve Renato Nhaga ikişer, İlkay, Ugochukwu ve Ada Yüzgeç birer gol attı. Galatasaray son 16'ya kaldı.",
-   "url": "https://www.milliyet.com.tr/skorer/turkiye-kupasinda-galatasaray-mussporu-7-golle-gecti-genc-oyuncular-yildizlasti-7728189"
-  },
-  {
-   "tarih": "2026-12-23T23:09",
-   "gazeteci": "Galatasaray",
-   "kaynak": "Fanatik",
-   "durum": "resmi",
-   "baslik": "Okan Buruk: Transfer için ayrılık şart",
-   "ozet": "Buruk, yabancı kontenjanının dolu olduğunu ve yeni oyuncu için önce yer açılması gerektiğini söyledi. Çok sayıda futbolcu izleniyor.",
-   "url": "https://www.fanatik.com.tr/galatasaray/galatasaray-teknik-direktoru-okan-buruk-transfer-icin-oyuncu-yollamamiz-gerekiyor-2649354"
-  },
-  {
-   "tarih": "2026-12-23T22:56",
-   "gazeteci": "Galatasaray",
-   "kaynak": "A Spor",
-   "durum": "resmi",
-   "baslik": "Okan Buruk: RAMS Park'ın zemini yenileniyor",
-   "ozet": "Muşspor maçı bu nedenle Esenler'de oynandı. Buruk, değişimin kulübe ciddi bir maliyeti olduğunu belirtti.",
-   "url": "https://www.aspor.com.tr/galatasaray/2026/12/23/mus-spor-galibiyetinin-ardindan-okan-buruktan-zemin-aciklamasi"
-  },
-  {
-   "tarih": "2026-12-23T12:05",
-   "gazeteci": "Matteo Moretto",
-   "kaynak": "beIN SPORTS",
-   "durum": "iddia",
-   "baslik": "Milan, Singo'yu takip ediyor",
-   "ozet": "İtalyan gazeteciye göre Milan, savunmanın farklı bölgelerinde oynayabilen Wilfried Singo'yu izliyor. Oyuncunun sözleşmesi 2030'a kadar sürüyor.",
-   "url": "https://beinsports.com.tr/haber/flas-iddia-italyan-devi-singoyu-transfer-etmek-istiyor"
-  },
-  {
-   "tarih": "2026-12-23T11:02",
-   "gazeteci": "Milliyet",
-   "kaynak": "Fotomaç",
-   "durum": "iddia",
-   "baslik": "Kazımcan'a yeni sözleşme teklifi",
-   "ozet": "Kulübün teklifine Kazımcan Karataş henüz cevap vermedi. Düzenli oynamak istediği için uzatmaya mesafeli olduğu yazılıyor.",
-   "url": "https://www.fotomac.com.tr/galatasaray/2026/12/23/galatasaraydan-o-isme-yeni-sozlesme-teklifi-futbolcunun-transfer-karari"
-  },
-  {
-   "tarih": "2026-12-23T08:04",
-   "gazeteci": "Fabrizio Romano",
-   "kaynak": "GZT",
-   "durum": "yalanlama",
-   "baslik": "Romano: Endrick için görüşme yok",
-   "ozet": "Türk basınındaki pazarlık haberlerine karşı çıkan Romano'ya göre Brezilyalı forvetin aklında yalnızca Milan var.",
-   "url": "https://www.gzt.com/spor/endrick-galatasaray-transfer-hamlesi-galatasaray-ve-real-madrid-endrick-icin-transfer-pazarliginda-italyan-gazeteci-kararini-acikladi-4292393"
-  },
-  {
-   "tarih": "2026-12-23T07:30",
-   "gazeteci": "L'Équipe",
-   "kaynak": "Haber Sarı Kırmızı",
-   "durum": "iddia",
-   "baslik": "Sol stoper için PSG'li Beraldo izleniyor",
-   "ozet": "Galatasaray'ın 23 yaşındaki Brezilyalı Lucas Beraldo'yu yakından takip ettiği aktarıldı. Oyuncu PSG'de istediği süreyi bulamıyor.",
-   "url": "https://habersarikirmizi.com/galatasaray-aradigi-oyuncuyu-psgde-buldu"
   }
  ]
 }
