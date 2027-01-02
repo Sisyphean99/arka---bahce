@@ -1,6 +1,78 @@
 {
- "guncelleme": "2027-01-01T08:00",
+ "guncelleme": "2027-01-02T08:00",
  "haberler": [
+  {
+   "tarih": "2027-01-02T06:50",
+   "gazeteci": "Fotomaç",
+   "kaynak": "Fotomaç",
+   "durum": "iddia",
+   "baslik": "Ilenikhena için Al Ittihad'la görüşme iddiası",
+   "ozet": "Galatasaray'ın George Ilenikhena'yı satın alma opsiyonuyla kiralamak istediği, oyuncunun da Avrupa'ya dönüşe sıcak baktığı yazıldı.",
+   "url": "https://www.fotomac.com.tr/galatasaray/2027/01/02/galatasaraya-ilenikhena-mujdesi-idolunun-yanina-gelmek-istiyor"
+  },
+  {
+   "tarih": "2027-01-02T06:50",
+   "gazeteci": "Fotomaç",
+   "kaynak": "Fotomaç",
+   "durum": "iddia",
+   "baslik": "Özbek'in ocak planı: orta saha ve forvet",
+   "ozet": "Yönetimin hemen oynayacak iki oyuncu hedeflediği, harcama limiti yüzünden birinin kiralık düşünüldüğü öne sürüldü.",
+   "url": "https://www.fotomac.com.tr/galatasaray/2027/01/02/iki-yildiz-gelecek"
+  },
+  {
+   "tarih": "2027-01-02T06:50",
+   "gazeteci": "Fotomaç",
+   "kaynak": "Fotomaç",
+   "durum": "iddia",
+   "baslik": "Jakobs, Joe Willock'u Galatasaray'a çağırdı",
+   "ozet": "İsmail Jakobs sosyal medyada Newcastle'lı Willock'a Galatasaray'a gelmesini yazdı. Jakobs'un kendi sözleşmesinde de büyük ölçüde anlaşıldığı belirtiliyor.",
+   "url": "https://www.fotomac.com.tr/galatasaray/2027/01/02/jakobstan-transfer-hamlesi"
+  },
+  {
+   "tarih": "2027-01-02T06:40",
+   "gazeteci": "Takvim",
+   "kaynak": "A Spor",
+   "durum": "iddia",
+   "baslik": "Kislyak olmazsa Lorient'ten Arthur Avom",
+   "ozet": "CSKA'dan Kislyak için yanıt bekleyen Galatasaray'ın, olumsuz durumda sözleşmesi sezon sonu biten Kamerunlu orta saha Avom'a yöneleceği iddia edildi.",
+   "url": "https://www.aspor.com.tr/galatasaray/2027/01/02/galatasaraydan-orta-sahaya-genc-takviye-kislyak-olmazsa-fransaya-yonelinecek"
+  },
+  {
+   "tarih": "2027-01-01T23:09",
+   "gazeteci": "Galatasaray",
+   "kaynak": "Öğretmenler Sitesi",
+   "durum": "resmi",
+   "baslik": "Konyaspor maçı hazırlıkları 1 Ocak'ta da sürdü",
+   "ozet": "Kulüp, Kemerburgaz'daki antrenmandan fotoğraflar paylaştı. Süper Kupa yarı finali 4 Ocak'ta Adana'da oynanacak.",
+   "url": "https://ogretmenlersitesi.com/haber/galatasaray-konyaspor-mucadelesi-oncesi-hazirliklarini-araliksiz-surduruyor-349637"
+  },
+  {
+   "tarih": "2027-01-01T14:44",
+   "gazeteci": "Fanatik",
+   "kaynak": "Hürriyet",
+   "durum": "iddia",
+   "baslik": "Kader Meite için sezon sonuna kadar kiralama",
+   "ozet": "Galatasaray'ın Al Hilal'in 19 yaşındaki forvetini kiralamayı planladığı ve menajeriyle temas kurduğu yazıldı. Tottenham ile Aston Villa da ilgileniyor.",
+   "url": "https://www.hurriyet.com.tr/sporarena/galatasaray-osimhenin-yanina-19luk-golcu-getiriyor-43434473"
+  },
+  {
+   "tarih": "2027-01-01T12:43",
+   "gazeteci": "Sabah",
+   "kaynak": "Sabah",
+   "durum": "iddia",
+   "baslik": "Abdülkerim Bardakcı'yla 2029'a kadar anlaşma iddiası",
+   "ozet": "Sabah'a göre taraflar yeni sözleşmede el sıkıştı. Yıllık ücretin, lirayla ödenmek üzere 1,5 milyon avro karşılığı olduğu öne sürüldü.",
+   "url": "https://www.sabah.com.tr/spor/futbol/2027/01/01/galatasaray-yildiz-isimle-anlasmaya-vardi-kazanacagi-maas-belli-oldu"
+  },
+  {
+   "tarih": "2027-01-01T07:00",
+   "gazeteci": "Nevzat Dindar",
+   "kaynak": "Milliyet",
+   "durum": "iddia",
+   "baslik": "Dindar: Abdülkerim'e 2+1 yıllık sözleşme",
+   "ozet": "Galatasaray'ın, sözleşmesi sezon sonunda bitecek Abdülkerim Bardakcı ile 2+1 yıllık yeni sözleşme imzalamaya hazırlandığı belirtildi.",
+   "url": "https://www.milliyet.com.tr/skorer/galatasarayda-abdulkerim-bardakci-icin-sozlesme-karari-harekete-gecildi-7836315"
+  },
   {
    "tarih": "2027-01-01T06:50",
    "gazeteci": "Fotomaç",
@@ -378,78 +450,6 @@
    "baslik": "Dursun Özbek, Osimhen'in ayrılığını reddetti",
    "ozet": "Başkan Özbek, Victor Osimhen'in gideceği yönündeki haberlere karşı çıktı ve oyuncunun kulübe bağlılığının tartışılmayacağını söyledi.",
    "url": "https://www.ahaber.com.tr/spor/galatasaray/2026/12/25/galatasarayda-osimhen-bilmecesi-dursun-ozbek-son-noktayi-koydu"
-  },
-  {
-   "tarih": "2026-12-25T18:39",
-   "gazeteci": "Match TV",
-   "kaynak": "Fotomaç",
-   "durum": "iddia",
-   "baslik": "Batrakov'un menajerinden pasaport yorumu",
-   "ozet": "Vladimir Kuzmichev, Rus pasaportunun Aleksey Batrakov'un ileride İngiltere veya Almanya'nın büyük kulüplerine geçişini zorlaştırabileceğini söyledi.",
-   "url": "https://fotomac.com.tr/galatasaray/2026/12/25/aleksey-batrakova-transfer-engeli-menajeri-resmen-acikladi"
-  },
-  {
-   "tarih": "2026-12-25T17:05",
-   "gazeteci": "Ertan Süzgün",
-   "kaynak": "GZT",
-   "durum": "iddia",
-   "baslik": "Süzgün: Arda Ünyay Başakşehir'e yakın",
-   "ozet": "Süzgün'ün haberine göre Başakşehir genç savunmacıyı kiralık değil, bonservisiyle almak istiyor. Transfer henüz resmîleşmedi.",
-   "url": "https://www.gzt.com/spor/galatasaray-arda-unyay-ile-yollari-ayiriyor-basaksehir-galatasaraydan-arda-unyayi-transfer-etmek-uzere-4293295"
-  },
-  {
-   "tarih": "2026-12-25T06:50",
-   "gazeteci": "Fotomaç",
-   "kaynak": "Fotomaç",
-   "durum": "iddia",
-   "baslik": "Stoper için Renato Veiga'ya yeni hamle",
-   "ozet": "Galatasaray'ın Villarreal'le yeniden temas kurmaya hazırlandığı yazıldı. Ugochukwu ve Bitshiabu'nun ayrılığıyla kadroda yer açılması bekleniyor.",
-   "url": "https://www.fotomac.com.tr/galatasaray/2026/12/25/galatasaraydan-renato-veiga-bombasi-teklif-edilecek-rakam"
-  },
-  {
-   "tarih": "2026-12-25T06:40",
-   "gazeteci": "Corriere dello Sport",
-   "kaynak": "A Spor",
-   "durum": "iddia",
-   "baslik": "Fiorentina, Torreira'da ısrarcı",
-   "ozet": "İtalyan basınına göre Fiorentina, Lucas Torreira'yı geri almak istiyor. Menajeri Pablo Bentancur, Güney Amerika'ya dönüşü çok düşük ihtimal görüyor.",
-   "url": "https://aspor.com.tr/galatasaray/2026/12/25/torreira-transferinden-vazgecmiyorlar-yonetim-ne-yapacagini-sasirdi"
-  },
-  {
-   "tarih": "2026-12-24T10:47",
-   "gazeteci": "Sabah",
-   "kaynak": "Fotomaç",
-   "durum": "iddia",
-   "baslik": "Forvet listesinde ilk sıra Felipe Augusto'nun",
-   "ozet": "Sabah, Zenitli oyuncunun listenin başında olduğunu yazdı. Satın alma opsiyonlu kiralama üzerinde durulduğu belirtiliyor.",
-   "url": "https://www.fotomac.com.tr/galatasaray/2026/12/24/galatasaraydan-felipe-augusto-surprizi-okan-buruk-onay-verdi"
-  },
-  {
-   "tarih": "2026-12-24T09:28",
-   "gazeteci": "Transfermarkt",
-   "kaynak": "A Spor",
-   "durum": "iddia",
-   "baslik": "Sörloth için Atletico'yla temas iddiası",
-   "ozet": "Golcü arayan Galatasaray'ın Alexander Sörloth için devreye girdiği öne sürüldü. Fenerbahçe'nin de oyuncuyu istediği yazılıyor.",
-   "url": "https://www.aspor.com.tr/galatasaray/2026/12/24/galatasaraydan-transferde-dev-calim-fenerbahce-istiyordu-cimbom-devreye-girdi"
-  },
-  {
-   "tarih": "2026-12-24T07:26",
-   "gazeteci": "Milliyet",
-   "kaynak": "Milliyet",
-   "durum": "iddia",
-   "baslik": "Gabriel Sara'ya Napoli görüşmesi izni yok",
-   "ozet": "Napoli'nin ilgi mektubu yolladığı, yönetimin ise oyuncunun görüşmesine izin vermediği yazıldı. Sara'nın en az yaza kadar kalması planlanıyor.",
-   "url": "https://www.milliyet.com.tr/skorer/galatasaray-gabriel-sara-icin-son-noktayi-koydu-transfer-gorusmesine-ret-7729130"
-  },
-  {
-   "tarih": "2026-12-24",
-   "gazeteci": "Galatasaray",
-   "kaynak": "Ajansspor",
-   "durum": "resmi",
-   "baslik": "Osimhen ve Leao'nun tedavisi sürüyor",
-   "ozet": "Kulübe göre iki oyuncunun çalışmaları plana uygun ilerliyor. Osimhen Kemerburgaz'da salonda ve sahada, Leao ise Portekiz'de fizyoterapistlerle çalışıyor.",
-   "url": "https://ajansspor.com/haber/osimhen-ve-leaonun-sakatliginda-son-durum-ne-gsaray-acikladi-741944"
   }
  ]
 }
